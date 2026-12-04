@@ -13,8 +13,9 @@
 В репозитории сохраняются компактные raw JSON/CSV и проверки; веса и WAV
 передаются отдельными архивами. Код экспортера воспроизводит bundle с нуля.
 
-Что осталось для окончательной сдачи: публикация в GitHub. Качественные
-A/B-оценки получены: reports/EXPERT_LISTENING.md. На Mac подготовлен artifacts/iphone-cpu-listening.zip; ratings.csv
+Код и отчёты опубликованы в codex/tts-project-plan. При необходимости создать
+PR и слить ветку в main перед сдачей. Качественные A/B-оценки получены:
+reports/EXPERT_LISTENING.md. На Mac подготовлен artifacts/iphone-cpu-listening.zip; ratings.csv
 остался шаблоном; реальные качественные отзывы сохранены отдельно в data/. Нельзя выдавать ASR proxy за экспертное прослушивание.
 
 Повторение замеров: docs/EXECUTORCH.md. Чтобы подписать iOS app при недоступной

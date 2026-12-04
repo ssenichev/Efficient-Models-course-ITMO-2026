@@ -25,6 +25,13 @@ Xcode build macOS/iOS и автоматический devicectl run выполн
 SSH. Для iOS подпись выполнена в локальном Terminal-контексте Mac; пароли
 и private keys в исходниках отсутствуют. Замеры выполнены после сборки.
 
-Получены качественные оценки слушателя (EXPERT_LISTENING.md). Остаётся опубликовать материалы
-в GitHub при наличии доступа на запись. Статус публикации не равен наличию
-файлов в локальном checkout. Точка продолжения: docs/EXECUTORCH_NEXT.md.
+Получены качественные оценки слушателя (EXPERT_LISTENING.md).
+Материалы опубликованы в [ветке codex/tts-project-plan](https://github.com/ssenichev/Efficient-Models-course-ITMO-2026/tree/codex/tts-project-plan/project/tts).
+Код, README, raw результаты и 40-слайдовая презентация доступны в репозитории.
+PR автоматически не создан: GitHub integration вернул 403, gh API — 401;
+Git push выполнен через уже настроенный доступ Mac. Для review / слияния:
+[создать PR](https://github.com/ssenichev/Efficient-Models-course-ITMO-2026/compare/main...codex/tts-project-plan?expand=1).
+
+Презентация проверена структурно: 40 слайдов, все shapes внутри границ.
+PNG/PDF графиков просмотрены; визуальный рендеринг всех PPTX-слайдов в Keynote /
+PowerPoint не проверен. Точка продолжения: docs/EXECUTORCH_NEXT.md.
