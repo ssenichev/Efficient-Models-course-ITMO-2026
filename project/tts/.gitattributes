@@ -1,0 +1,5 @@
+# Preserve exported bytes for provenance hashes, including CSV CRLF.
+reports/data/*.csv -text
+# Upstream metadata is retained byte for byte alongside its SHA receipt.
+apple/Packages/ExecuTorch/.Package.swift/**/dummy.swift -text
+apple/Packages/ExecuTorch/Package.upstream.swift.txt -text
