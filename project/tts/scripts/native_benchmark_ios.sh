@@ -10,14 +10,17 @@ fi
 device="$1"
 presets="${2:-et-fp32,et-int8}"
 repeats="${3:-3}"
+extra_args=("${@:4}")
 app_path="${VOICELAB_APP_PATH:-$project_root/artifacts/DerivedData/Build/Products/Release-iphoneos/VoiceLab.app}"
 test -d "$app_path" || { echo 'Build/sign the Release iOS app in Xcode first.' >&2; exit 1; }
 bundle_id="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app_path/Info.plist")"
 mkdir -p artifacts
 console_file="$project_root/artifacts/native-ios-console.log"
-xcrun devicectl device install app --device "$device" "$app_path"
+if [[ "${VOICELAB_SKIP_INSTALL:-0}" != 1 ]]; then
+  xcrun devicectl device install app --device "$device" "$app_path"
+fi
 xcrun devicectl device process launch --device "$device" --terminate-existing --console \
-  "$bundle_id" -- --benchmark-presets "$presets" --benchmark-repeats "$repeats" --benchmark-exit \
+  "$bundle_id" -- --benchmark-presets "$presets" --benchmark-repeats "$repeats" "${extra_args[@]}" --benchmark-exit \
   | tee "$console_file"
 session_id="$(python3 - "$console_file" <<'PY'
 from pathlib import PurePosixPath, Path

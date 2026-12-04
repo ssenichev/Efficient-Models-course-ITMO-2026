@@ -1,0 +1,452 @@
+[
+  {
+    "id": "short-01",
+    "bucket": "short",
+    "text": "Your morning alarm is set for seven."
+  },
+  {
+    "id": "medium-01",
+    "bucket": "medium",
+    "text": "Your morning alarm is set for seven. You can change the time from the clock menu."
+  },
+  {
+    "id": "long-01",
+    "bucket": "long",
+    "text": "Your morning alarm is set for seven. You can change the time from the clock menu. Before going to sleep, check the volume and leave the phone where you can reach it easily."
+  },
+  {
+    "id": "short-02",
+    "bucket": "short",
+    "text": "The next meeting starts in ten minutes."
+  },
+  {
+    "id": "medium-02",
+    "bucket": "medium",
+    "text": "The next meeting starts in ten minutes. I have added the room and the agenda to your calendar."
+  },
+  {
+    "id": "long-02",
+    "bucket": "long",
+    "text": "The next meeting starts in ten minutes. I have added the room and the agenda to your calendar. Please bring the project notes, review the open questions, and allow enough time to walk to the other building."
+  },
+  {
+    "id": "short-03",
+    "bucket": "short",
+    "text": "I saved the address in your notes."
+  },
+  {
+    "id": "medium-03",
+    "bucket": "medium",
+    "text": "I saved the address in your notes. The new entry is listed under your travel plans."
+  },
+  {
+    "id": "long-03",
+    "bucket": "long",
+    "text": "I saved the address in your notes. The new entry is listed under your travel plans. You can read it again before leaving the house, or copy the details into a message for the rest of the group."
+  },
+  {
+    "id": "short-04",
+    "bucket": "short",
+    "text": "Your train leaves from the second platform."
+  },
+  {
+    "id": "medium-04",
+    "bucket": "medium",
+    "text": "Your train leaves from the second platform. The station is a short walk from the hotel."
+  },
+  {
+    "id": "long-04",
+    "bucket": "long",
+    "text": "Your train leaves from the second platform. The station is a short walk from the hotel. Try to arrive a little early so you have time to find the entrance and check the departure board."
+  },
+  {
+    "id": "short-05",
+    "bucket": "short",
+    "text": "The kitchen timer has five minutes remaining."
+  },
+  {
+    "id": "medium-05",
+    "bucket": "medium",
+    "text": "The kitchen timer has five minutes remaining. I will let you know when the food is ready."
+  },
+  {
+    "id": "long-05",
+    "bucket": "long",
+    "text": "The kitchen timer has five minutes remaining. I will let you know when the food is ready. Keep the oven door closed while you prepare the plates, and remember to use a cloth when taking out the tray."
+  },
+  {
+    "id": "short-06",
+    "bucket": "short",
+    "text": "Tomorrow morning should be clear and sunny."
+  },
+  {
+    "id": "medium-06",
+    "bucket": "medium",
+    "text": "Tomorrow morning should be clear and sunny. The forecast suggests a warmer afternoon with a light breeze."
+  },
+  {
+    "id": "long-06",
+    "bucket": "long",
+    "text": "Tomorrow morning should be clear and sunny. The forecast suggests a warmer afternoon with a light breeze. If you plan to spend the day outside, take some water and check the forecast again before you set off."
+  },
+  {
+    "id": "short-07",
+    "bucket": "short",
+    "text": "I found the file that you requested."
+  },
+  {
+    "id": "medium-07",
+    "bucket": "medium",
+    "text": "I found the file that you requested. It is saved in the folder for the current project."
+  },
+  {
+    "id": "long-07",
+    "bucket": "long",
+    "text": "I found the file that you requested. It is saved in the folder for the current project. The document includes the latest schedule, a short list of changes, and the questions that still need an answer from the team."
+  },
+  {
+    "id": "short-08",
+    "bucket": "short",
+    "text": "The message is ready for your review."
+  },
+  {
+    "id": "medium-08",
+    "bucket": "medium",
+    "text": "The message is ready for your review. Please check the name and the proposed time before sending."
+  },
+  {
+    "id": "long-08",
+    "bucket": "long",
+    "text": "The message is ready for your review. Please check the name and the proposed time before sending. You may want to add a brief explanation of the plan so the recipient has enough context to make a decision."
+  },
+  {
+    "id": "short-09",
+    "bucket": "short",
+    "text": "Playback will resume from the last chapter."
+  },
+  {
+    "id": "medium-09",
+    "bucket": "medium",
+    "text": "Playback will resume from the last chapter. Your place was saved when you closed the reading application."
+  },
+  {
+    "id": "long-09",
+    "bucket": "long",
+    "text": "Playback will resume from the last chapter. Your place was saved when you closed the reading application. You can listen from this point, move back to the previous section, or choose a different chapter from the table of contents."
+  },
+  {
+    "id": "short-10",
+    "bucket": "short",
+    "text": "The new reminder is scheduled for Thursday."
+  },
+  {
+    "id": "medium-10",
+    "bucket": "medium",
+    "text": "The new reminder is scheduled for Thursday. It will appear in the morning with your other tasks."
+  },
+  {
+    "id": "long-10",
+    "bucket": "long",
+    "text": "The new reminder is scheduled for Thursday. It will appear in the morning with your other tasks. If the deadline changes, update the reminder so you have enough time to prepare the materials and contact everyone involved."
+  },
+  {
+    "id": "short-11",
+    "bucket": "short",
+    "text": "Your headphones are connected and ready now."
+  },
+  {
+    "id": "medium-11",
+    "bucket": "medium",
+    "text": "Your headphones are connected and ready now. The phone will use them for the next audio message."
+  },
+  {
+    "id": "long-11",
+    "bucket": "long",
+    "text": "Your headphones are connected and ready now. The phone will use them for the next audio message. You can adjust the volume before playback starts and pause the recording at any time using the controls on the screen."
+  },
+  {
+    "id": "short-12",
+    "bucket": "short",
+    "text": "The shopping list now includes fresh bread."
+  },
+  {
+    "id": "medium-12",
+    "bucket": "medium",
+    "text": "The shopping list now includes fresh bread. I also kept the items that were already on the list."
+  },
+  {
+    "id": "long-12",
+    "bucket": "long",
+    "text": "The shopping list now includes fresh bread. I also kept the items that were already on the list. Before leaving for the store, check the kitchen shelves and mark anything you have already bought so you avoid picking it up again."
+  },
+  {
+    "id": "short-13",
+    "bucket": "short",
+    "text": "The package should arrive later this afternoon."
+  },
+  {
+    "id": "medium-13",
+    "bucket": "medium",
+    "text": "The package should arrive later this afternoon. The delivery details are available in your recent order history."
+  },
+  {
+    "id": "long-13",
+    "bucket": "long",
+    "text": "The package should arrive later this afternoon. The delivery details are available in your recent order history. Make sure the entrance is easy to find and keep your phone nearby in case the driver needs help locating the address."
+  },
+  {
+    "id": "short-14",
+    "bucket": "short",
+    "text": "Your afternoon appointment has moved to Friday."
+  },
+  {
+    "id": "medium-14",
+    "bucket": "medium",
+    "text": "Your afternoon appointment has moved to Friday. The calendar entry now shows the new time and location."
+  },
+  {
+    "id": "long-14",
+    "bucket": "long",
+    "text": "Your afternoon appointment has moved to Friday. The calendar entry now shows the new time and location. Please check whether the change affects your other plans, especially if you need to arrange transport or ask someone to join you."
+  },
+  {
+    "id": "short-15",
+    "bucket": "short",
+    "text": "I have grouped the notes by topic."
+  },
+  {
+    "id": "medium-15",
+    "bucket": "medium",
+    "text": "I have grouped the notes by topic. The first section contains the questions from the previous discussion."
+  },
+  {
+    "id": "long-15",
+    "bucket": "long",
+    "text": "I have grouped the notes by topic. The first section contains the questions from the previous discussion. You can review the summary before the meeting, then open the detailed notes when you want to check a specific point or example."
+  },
+  {
+    "id": "short-16",
+    "bucket": "short",
+    "text": "The download is complete and ready now."
+  },
+  {
+    "id": "medium-16",
+    "bucket": "medium",
+    "text": "The download is complete and ready now. You can open the file from the recent downloads menu."
+  },
+  {
+    "id": "long-16",
+    "bucket": "long",
+    "text": "The download is complete and ready now. You can open the file from the recent downloads menu. If you need to use it during the journey, check that the document opens correctly before you leave a reliable network connection."
+  },
+  {
+    "id": "short-17",
+    "bucket": "short",
+    "text": "Your reading speed is now slightly slower."
+  },
+  {
+    "id": "medium-17",
+    "bucket": "medium",
+    "text": "Your reading speed is now slightly slower. This setting will apply to the next passage you play."
+  },
+  {
+    "id": "long-17",
+    "bucket": "long",
+    "text": "Your reading speed is now slightly slower. This setting will apply to the next passage you play. Try listening to a short section first, then adjust the speed again if you would prefer more time between the words and sentences."
+  },
+  {
+    "id": "short-18",
+    "bucket": "short",
+    "text": "The route passes through the city center."
+  },
+  {
+    "id": "medium-18",
+    "bucket": "medium",
+    "text": "The route passes through the city center. There is another option that follows the road beside the river."
+  },
+  {
+    "id": "long-18",
+    "bucket": "long",
+    "text": "The route passes through the city center. There is another option that follows the road beside the river. Compare the travel times before choosing, and leave a little extra time if you expect to stop for fuel or pick someone up."
+  },
+  {
+    "id": "short-19",
+    "bucket": "short",
+    "text": "I added the question to the agenda."
+  },
+  {
+    "id": "medium-19",
+    "bucket": "medium",
+    "text": "I added the question to the agenda. It will appear after the update on the current experiment."
+  },
+  {
+    "id": "long-19",
+    "bucket": "long",
+    "text": "I added the question to the agenda. It will appear after the update on the current experiment. Please include any measurements that help explain the problem, and bring a concrete example so the group can discuss possible next steps."
+  },
+  {
+    "id": "short-20",
+    "bucket": "short",
+    "text": "The room is booked for tomorrow morning."
+  },
+  {
+    "id": "medium-20",
+    "bucket": "medium",
+    "text": "The room is booked for tomorrow morning. Your reservation includes the projector and the small conference table."
+  },
+  {
+    "id": "long-20",
+    "bucket": "long",
+    "text": "The room is booked for tomorrow morning. Your reservation includes the projector and the small conference table. Before the session begins, test the display connection and open the materials that you plan to show so the discussion can start on time."
+  },
+  {
+    "id": "short-21",
+    "bucket": "short",
+    "text": "The latest report is available for reading."
+  },
+  {
+    "id": "medium-21",
+    "bucket": "medium",
+    "text": "The latest report is available for reading. It contains the measurements collected during the last test session."
+  },
+  {
+    "id": "long-21",
+    "bucket": "long",
+    "text": "The latest report is available for reading. It contains the measurements collected during the last test session. Start with the main table to understand the overall result, then look at the detailed graphs if you want to compare individual requests."
+  },
+  {
+    "id": "short-22",
+    "bucket": "short",
+    "text": "Your phone has finished charging for now."
+  },
+  {
+    "id": "medium-22",
+    "bucket": "medium",
+    "text": "Your phone has finished charging for now. The battery status can be checked from the settings screen."
+  },
+  {
+    "id": "long-22",
+    "bucket": "long",
+    "text": "Your phone has finished charging for now. The battery status can be checked from the settings screen. If you are leaving for a long day, take the charging cable and think about which applications you will need while away from home."
+  },
+  {
+    "id": "short-23",
+    "bucket": "short",
+    "text": "I found a free hour after lunch."
+  },
+  {
+    "id": "medium-23",
+    "bucket": "medium",
+    "text": "I found a free hour after lunch. This gap is long enough for the planning call you mentioned."
+  },
+  {
+    "id": "long-23",
+    "bucket": "long",
+    "text": "I found a free hour after lunch. This gap is long enough for the planning call you mentioned. Check with the other participants before moving any existing appointments, and include a short agenda so they know what to prepare for the discussion."
+  },
+  {
+    "id": "short-24",
+    "bucket": "short",
+    "text": "The draft now contains your latest changes."
+  },
+  {
+    "id": "medium-24",
+    "bucket": "medium",
+    "text": "The draft now contains your latest changes. I kept the previous version in the same project folder."
+  },
+  {
+    "id": "long-24",
+    "bucket": "long",
+    "text": "The draft now contains your latest changes. I kept the previous version in the same project folder. Read the introduction and the final section once more to make sure they describe the same goal and lead the reader to a clear conclusion."
+  },
+  {
+    "id": "short-25",
+    "bucket": "short",
+    "text": "The application is ready to record again."
+  },
+  {
+    "id": "medium-25",
+    "bucket": "medium",
+    "text": "The application is ready to record again. Your previous recording was saved before the session was closed."
+  },
+  {
+    "id": "long-25",
+    "bucket": "long",
+    "text": "The application is ready to record again. Your previous recording was saved before the session was closed. Choose a quiet room and speak at a comfortable distance from the microphone, then listen to a short sample before starting the full recording."
+  },
+  {
+    "id": "short-26",
+    "bucket": "short",
+    "text": "Your walking route is about twenty minutes."
+  },
+  {
+    "id": "medium-26",
+    "bucket": "medium",
+    "text": "Your walking route is about twenty minutes. It follows the main street and avoids the steep steps."
+  },
+  {
+    "id": "long-26",
+    "bucket": "long",
+    "text": "Your walking route is about twenty minutes. It follows the main street and avoids the steep steps. Wear comfortable shoes if you have time to walk, or compare the nearby bus stops if the weather changes before you leave the building."
+  },
+  {
+    "id": "short-27",
+    "bucket": "short",
+    "text": "The project review is scheduled for Monday."
+  },
+  {
+    "id": "medium-27",
+    "bucket": "medium",
+    "text": "The project review is scheduled for Monday. The team will begin with a brief overview of the results."
+  },
+  {
+    "id": "long-27",
+    "bucket": "long",
+    "text": "The project review is scheduled for Monday. The team will begin with a brief overview of the results. Prepare the main findings in advance, keep the original measurements available, and explain which questions remain open so the next experiment has a clear purpose."
+  },
+  {
+    "id": "short-28",
+    "bucket": "short",
+    "text": "I placed the recipe in your collection."
+  },
+  {
+    "id": "medium-28",
+    "bucket": "medium",
+    "text": "I placed the recipe in your collection. The instructions are listed in the order they should be followed."
+  },
+  {
+    "id": "long-28",
+    "bucket": "long",
+    "text": "I placed the recipe in your collection. The instructions are listed in the order they should be followed. Read the whole recipe before you begin, check that all the ingredients are available, and set aside the tools that you will use during preparation."
+  },
+  {
+    "id": "short-29",
+    "bucket": "short",
+    "text": "The first comparison is ready to inspect."
+  },
+  {
+    "id": "medium-29",
+    "bucket": "medium",
+    "text": "The first comparison is ready to inspect. Both runs used the same inputs and the same settings."
+  },
+  {
+    "id": "long-29",
+    "bucket": "long",
+    "text": "The first comparison is ready to inspect. Both runs used the same inputs and the same settings. Look at the time distribution as well as the average, since a few slow requests can affect how responsive the application feels during normal use."
+  },
+  {
+    "id": "short-30",
+    "bucket": "short",
+    "text": "Your next task is ready to start."
+  },
+  {
+    "id": "medium-30",
+    "bucket": "medium",
+    "text": "Your next task is ready to start. The required documents are linked from the project overview page."
+  },
+  {
+    "id": "long-30",
+    "bucket": "long",
+    "text": "Your next task is ready to start. The required documents are linked from the project overview page. Begin with the smallest part that can be checked independently, record the result, and use what you learn to plan the next step of the work."
+  }
+]

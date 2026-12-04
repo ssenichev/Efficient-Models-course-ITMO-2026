@@ -1,490 +1,669 @@
 [
   {
-    "section": "Efficient NN · MVP",
-    "title": "VoiceLab: Kokoro на Mac и iPhone",
+    "section": "Efficient NN · результаты",
+    "title": "VoiceLab: сколько даёт MLX на Apple Silicon",
     "bullets": [
-      "MLX / Metal GPU и ExecuTorch / XNNPACK CPU в одном приложении.",
-      "FP32 и mixed INT8: собственный экспорт, реальный запуск и измерения.",
-      "133 новых WAV, 7 конфигураций, качественная A/B-проверка.",
-      "INT8 уменьшает программу, но портит звучание и не всегда ускоряет."
+      "5 400 измеренных запросов: 90 текстов × 5 проходов × 12 условий.",
+      "Mac и iPhone: MLX F32 / F16 / W8 / W4 и ExecuTorch FP32 / INT8 CPU.",
+      "Mac: MLX / MPS 1.07× по RTF; iPhone: drift F32 1.69×.",
+      "Дополнительно 900 запросов исходной PyTorch FP32: CPU и MPS на Mac."
     ],
+    "notes": "Ratios — медианы парных RTF одинаковых текстов. MPS и MLX используют GPU. На iPhone F32 шёл в nominal/fair, поздние варианты — в serious; backend и нагрев не разделены.",
     "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям.",
     "cover": true
   },
   {
     "section": "Мотивация",
-    "title": "Голосовой интерфейс без TTS API",
+    "title": "Локальному ассистенту нужен быстрый голос",
     "bullets": [
-      "Озвучивание ответа полезно для локального ассистента.",
-      "После подготовки ресурсов речь генерируется на устройстве.",
-      "Интересуют задержка, память и субъективная понятность речи.",
-      "Для первой версии достаточно короткого английского ответа."
+      "Ответ локальной LLM можно озвучить прямо на устройстве.",
+      "Задержка зависит от длины ответа; одного среднего времени недостаточно.",
+      "Память TTS важна для будущего совместного запуска с LLM.",
+      "Проверяем, даёт ли меньшая битность полезный выигрыш на реальном железе."
     ],
-    "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
+    "notes": "LLM, совместная нагрузка и энергопотребление в этот эксперимент не входят. Основной сценарий — английская речь одним голосом.",
+    "sources": []
   },
   {
-    "section": "Текущий scope",
-    "title": "Что реализовано к защите",
+    "section": "План работ",
+    "title": "Собраны приложение, модели и воспроизводимый benchmark",
     "bullets": [
-      "Локальная TTS: MLX GPU и ExecuTorch FP32 / mixed INT8 CPU на Mac и iPhone.",
-      "Ввод текста, воспроизведение, выбор модели и сохранение JSON/CSV/WAV.",
-      "Собственный воспроизводимый PT2E-экспорт, manifest и runtime self-checks.",
-      "CPU FP32 — адаптация графа; неизменённый eager PyTorch отдельно не сравнивался."
+      "Интегрированы MLX/Metal и ExecuTorch/XNNPACK в один SwiftUI app.",
+      "Экспортированы собственные FP32 / dynamic W8A8 .pte; подготовлен MLX F16.",
+      "Корпус расширен с 6 до 90 текстов; добавлены 5 проходов и системные counters.",
+      "Собраны исходные JSON, таблицы, графики и автономная HTML/PDF-презентация."
     ],
-    "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
+    "notes": "Предыдущая экспертная проверка сохранена в reports/EXPERT_LISTENING.md. В новой серии качество повторно не оценивалось.",
+    "sources": []
   },
   {
-    "section": "Практика",
-    "title": "План проведённых работ",
-    "bullets": [
-      "Выбрать английский Kokoro и сначала запустить MLX на Mac / iPhone.",
-      "Зафиксировать версии и формат измерений; проверить storage checkpoint.",
-      "Экспортировать FP32 / INT8 и добавить ExecuTorch в общий Swift app.",
-      "Измерить на устройствах, проверить WAV / ASR, провести A/B и подготовить отчёт."
-    ],
+    "section": "Эксперимент",
+    "title": "Шесть конфигураций повторяются на обоих устройствах",
+    "bullets": [],
+    "notes": "Mac17,2: Apple M5, 16 GiB; iPhone18,3: iPhone 17. Release, Xcode 27.2. CPU/GPU — backend акустической модели. Общий G2P имеет MLX BART fallback; его device отдельно не фиксировался. MLX использует Metal, не ANE.",
     "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
+    "table": {
+      "headers": [
+        "Конфигурация",
+        "Исполнение",
+        "Подготовка весов"
+      ],
+      "rows": [
+        [
+          "MLX F32",
+          "Metal GPU",
+          "original repository bf16: фактически F32"
+        ],
+        [
+          "MLX F16",
+          "Metal GPU",
+          "сохранённая F16-производная original"
+        ],
+        [
+          "MLX mixed W8 / W4",
+          "Metal GPU",
+          "готовые affine-кванты, group size 64"
+        ],
+        [
+          "ExecuTorch FP32",
+          "XNNPACK CPU",
+          "собственный torch.export → .pte"
+        ],
+        [
+          "ExecuTorch mixed W8A8",
+          "XNNPACK CPU",
+          "PT2E dynamic quantization → .pte"
+        ]
+      ]
+    }
   },
   {
     "section": "Стек",
-    "title": "Две реализации, один SwiftUI app",
+    "title": "Один интерфейс вызывает два независимых engine",
     "bullets": [
-      "SwiftUI и AVFoundation; Xcode 27.2, Release для macOS и iOS.",
-      "MLX Audio Swift v0.1.8 / MLX Swift 0.33.0; pinned dependencies.",
-      "PyTorch 2.14.0 / ExecuTorch 1.5.0 / TorchAO 0.18.0; XNNPACK CPU.",
-      "Наш код: app, экспорт, benchmark, SHA manifest, анализ и проверки."
+      "SwiftUI / AVFoundation: ввод текста, выбор модели, звук и экспорт результатов.",
+      "MLX Audio Swift v0.1.8; MLX Swift 0.33.0; Metal GPU.",
+      "PyTorch 2.14.0, ExecuTorch 1.5.0, TorchAO 0.18.0; XNNPACK CPU.",
+      "Наш код: экспорт, app-интеграция, F16-конверсия, corpus runner и анализ."
     ],
+    "notes": "Акустическая модель CPU исполняется в ExecuTorch. Swift G2P содержит словарь/правила и MLX BART fallback для неизвестных слов; frontend включён в timing. Eager PyTorch / MPS — отдельный baseline.",
     "sources": [
-      "https://github.com/Neywa-Labs/mlx-audio-swift/tree/df2a2546705f50ca267037702a34cd63aa6e35a6"
-    ],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
+      "https://github.com/Neywa-Labs/mlx-audio-swift/tree/df2a2546705f50ca267037702a34cd63aa6e35a6",
+      "https://github.com/pytorch/executorch/tree/v1.5.0"
+    ]
   },
   {
     "section": "Модель",
-    "title": "Kokoro-82M",
+    "title": "Kokoro-82M сохраняет общий TTS-сценарий",
     "bullets": [
-      "Компактная TTS-модель с открытыми весами Apache-2.0.",
-      "Основной язык демо — английский, голос af_heart, waveform 24 kHz.",
-      "Original repository имеет имя bf16, но storage dtype проверенных весов — F32.",
-      "Своё обучение или собственный алгоритм квантизации в MVP не входят."
+      "82 млн параметров; открытый checkpoint hexgrad/Kokoro-82M, Apache-2.0.",
+      "Текст → английский G2P → predictor → длительности → vocoder → waveform.",
+      "Общий голос af_heart, speed 1, seed 42, выход 24 kHz.",
+      "Для переносимого CPU-графа адаптированы alignment, RNG и операции vocoder."
     ],
+    "notes": "Kokoro опирается на архитектурные идеи StyleTTS2 / iSTFTNet. Адаптации и разные frontend/chunking входят в сравнение полных реализаций.",
     "sources": [
       "https://huggingface.co/hexgrad/Kokoro-82M",
-      "https://huggingface.co/mlx-community/Kokoro-82M-bf16"
-    ],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "Архитектурный обзор",
-    "title": "StyleTTS 2 и устройство TTS",
-    "bullets": [
-      "Li et al., NeurIPS 2023: style modeling и adversarial обучение.",
-      "Для inference важны текстовые признаки, duration и acoustic/decoder части.",
-      "Kokoro использует производную архитектуру и отличается от полного StyleTTS 2.",
-      "Длительности влияют на ритм; ошибки могут менять произношение и паузы."
-    ],
-    "sources": [
-      "https://arxiv.org/abs/2306.07691"
-    ],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "Архитектурный обзор",
-    "title": "iSTFTNet и выходной waveform",
-    "bullets": [
-      "Kaneko et al., ICASSP 2022: inverse STFT участвует в формировании waveform.",
-      "Часть восстановления сигнала выполняется известным преобразованием.",
-      "В MVP используется существующая реализация Swift/MLX.",
-      "Качество проверяется прослушиванием реального выходного WAV."
-    ],
-    "sources": [
+      "https://arxiv.org/abs/2306.07691",
       "https://arxiv.org/abs/2203.02395"
-    ],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "Обзор статьи · Jacob et al., CVPR 2018",
-    "title": "Integer inference требует реальных kernels",
-    "bullets": [
-      "Affine quantization: x ≈ scale × (q − zero_point).",
-      "Integer матричные операции дополняются масштабированием результата.",
-      "Статья совместно рассматривает quantization и обучение для сохранения accuracy.",
-      "У нас PTQ: округление FP32 весов не заменяет реально исполняемый INT8 backend."
-    ],
-    "notes": "Результаты авторов относятся к vision-моделям. В проекте нет QAT; TTS quality и runtime coverage проверяются отдельно.",
-    "sources": [
-      "https://arxiv.org/abs/1712.05877"
     ]
   },
   {
-    "section": "Обзор статьи · Wu et al., 2020",
-    "title": "PTQ: granularity и workflow проверки качества",
+    "section": "Протокол",
+    "title": "450 запросов на условие позволяют увидеть хвосты",
     "bullets": [
-      "Обзор разбирает scale, zero point, granularity и практический workflow.",
-      "Чувствительные компоненты могут требовать возврата float точности.",
-      "Per-channel веса и контроль результата полезнее одного названия bit width.",
-      "Dynamic activations в нашем варианте отличаются от static calibration."
+      "90 уникальных синтетических английских фраз: по 30 short / medium / long.",
+      "Длины: 7, 16–18 и 33–43 слова; темы — ответы и уведомления ассистента.",
+      "Пять проходов; одинаковое детерминированное перемешивание на каждом pass.",
+      "Новый app-процесс на конфигурацию, 3 warmup, локальные ресурсы, без WAV I/O."
     ],
-    "notes": "Точность исследованных авторами сетей не гарантирует качества Kokoro. Следующий шаг — абляции по компонентам, один изменяемый фактор за эксперимент.",
+    "notes": "Нет 450 независимых запусков устройства: каждый вариант измерен одним процессом. Порядок конфигураций фиксирован. Пилот Mac, пересёкшийся со сном, исключён; итоговый Mac-прогон защищён от сна/App Nap.",
     "sources": [
-      "https://arxiv.org/abs/2004.09602"
+      "Корпус: data/performance_prompts.json · протокол: docs/PERFORMANCE.md"
     ]
   },
   {
-    "section": "Обзор статьи · Park et al., 2026",
-    "title": "Одинаковая битность не гарантирует результат",
+    "section": "Метрики",
+    "title": "Latency и RTF отвечают на разные вопросы",
     "bullets": [
-      "Preprint сравнивает PTQ разных TTS и чувствительность компонентов.",
-      "Staged ablation помогает найти блок, в котором теряется качество.",
-      "UTMOS — предсказанный proxy; реальные kernels имеют hardware-dependent cost.",
-      "В проекте GPTQ не применён; собственные Mac / iPhone результаты измерены отдельно."
+      "Latency: текст → все готовые host samples; p50 / p95 / p99 в миллисекундах.",
+      "RTF = время синтеза / длительность речи; меньше 1 означает быстрее real time.",
+      "CPU time — user + system по потокам; footprint и lifetime peak RSS — отдельно.",
+      "Load time включает локальную загрузку, G2P и SHA; streaming TTFA не измеряется."
     ],
-    "notes": "Submitted to ICASSP 2027, принятие не подтверждено. Работа мотивирует проверку на целевом backend; её цифры не являются результатами нашего эксперимента.",
-    "sources": [
-      "https://arxiv.org/abs/2609.28974"
-    ]
-  },
-  {
-    "section": "MLX",
-    "title": "Что даёт framework Apple",
-    "bullets": [
-      "Операции и модели для Apple Silicon, CPU/GPU backend.",
-      "Unified-memory модель и отложенное выполнение.",
-      "В этом приложении нейросетевая часть направляется в Metal GPU.",
-      "Конкретный выигрыш эффективности устанавливается измерением."
-    ],
-    "sources": [
-      "https://ml-explore.github.io/mlx/"
-    ],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "Разрядность",
-    "title": "Как интерпретируем готовые checkpoint",
-    "bullets": [
-      "Проверены точные snapshots из metadata пользовательских запусков.",
-      "Исходный checkpoint: все 548 tensor entries хранятся в F32.",
-      "8-bit: 87 packed weight tensors, около 16.1% элементов baseline.",
-      "Tensor payload уменьшился на 11.6%; runtime dtype всех операций не профилирован."
-    ],
-    "sources": [
-      "https://huggingface.co/mlx-community/Kokoro-82M-bf16/tree/a71e4d38b236d968966a2002c4c895dbd12b1c3c",
-      "https://huggingface.co/mlx-community/Kokoro-82M-8bit/tree/7e173a214392b1e0cb397e71c9745cbd14c06063"
-    ],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "ExecuTorch CPU",
-    "title": "Работающий FP32 / mixed INT8 CPU pipeline",
-    "bullets": [
-      "PyTorch 2.14.0 / ExecuTorch 1.5.0 / TorchAO 0.18.0; один исходный checkpoint.",
-      "predict → host alignment → vocode; динамическая длина без padding.",
-      "Шесть LSTM в scan-циклах; weight norm запечён, STFT-путь адаптирован.",
-      "Conv1d переписаны в 2D высоты 1; до 256 токенов и 800 кадров на chunk."
-    ],
-    "notes": "Основа адаптации — Apache-2.0 exporter lee-futo, точный commit и изменения указаны в THIRD_PARTY. Наш вклад — workflow, проверки, integration и измерения; не новая архитектура TTS."
-  },
-  {
-    "section": "Схема квантизации",
-    "title": "Почему это mixed W8A8",
-    "bullets": [
-      "PT2E / XNNPACKQuantizer: per-channel INT8 weights, dynamic INT8 activations.",
-      "Round-to-nearest; отдельная representative activation calibration не нужна.",
-      "Style projections, embeddings и recurrent scan sections остаются FP32.",
-      "По 88 quantized weight tensors в predict / vocode; Q/DQ вне XNNPACK отклоняются."
-    ],
-    "notes": "",
+    "notes": "G2P, alignment, RNG и materialization включены в latency. Загрузка, SHA, проверка waveform, запись файла и playback исключены. Aggregate RTF = сумма времени синтеза / сумма длительностей аудио.",
     "sources": []
   },
   {
-    "section": "ExecuTorch артефакты",
-    "title": "INT8 уменьшил программу на 65.6%",
+    "section": "Точность",
+    "title": "Названия 16 / 8 / 4 bit не описывают весь граф",
     "bullets": [
-      "Размер .pte: FP32 310.3 MiB → INT8 106.6 MiB.",
-      "INT8: по 88 quantized weight tensors в predict и vocode.",
-      "В основных графах не осталось Q/DQ вне XNNPACK; scan kernels остаются float.",
-      "Оба файла выполнены через настоящий XNNPACK CPU; SHA и metadata сохранены."
+      "Original checkpoint с именем bf16 содержит F32-веса — это наш baseline.",
+      "F16 получен преобразованием floating tensors и сохранён отдельным safetensors.",
+      "MLX W8/W4 квантизуют часть весов: остальные тензоры остаются F32.",
+      "ExecuTorch W8A8 имеет другое покрытие; dtype всех активаций не профилировался."
     ],
-    "notes": "Размер файлов программы, не память процесса и не доказательство ускорения. Детальная статистика и технические self-check в reports/data/executorch-bundle-manifest.json."
+    "notes": "MLX W8 упаковывает веса, соответствующие 16,1% baseline elements. Поэтому от W4 нельзя ожидать четырёхкратного сокращения всей модели.",
+    "sources": [
+      "reports/CHECKPOINT_COMPARISON.md · reports/data/checkpoint-audit.json · reports/data/mlx4-audit.json"
+    ]
   },
   {
-    "section": "Конвейер",
-    "title": "От нажатия кнопки до аудио",
-    "bullets": [
-      "Загрузка checkpoint, voice embedding и английских G2P-ресурсов.",
-      "Текст → G2P → Kokoro inference → materialized host samples.",
-      "Float32 WAV → AVAudioPlayer.",
-      "После подготовки кэша нужно проверить новый синтез без сети."
-    ],
-    "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "Реализация",
-    "title": "Что умеет VoiceLab",
-    "bullets": [
-      "Ввод английского текста, локальный синтез и воспроизведение.",
-      "Режимы MLX original / 8-bit и ExecuTorch FP32 / mixed INT8 CPU.",
-      "6 тестовых фраз, warmup, до 3 повторов и выгрузка результатов.",
-      "CLI automation использует тот же engine и формат measurement records."
-    ],
-    "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "Практика",
-    "title": "Подтверждён ExecuTorch на iPhone",
-    "bullets": [
-      "Физический iPhone18,3, iOS 27.2.1, Release.",
-      "По 18 фиксированных CPU-запросов в FP32 и INT8; также MLX 8-bit.",
-      "Подпись в локальном Terminal; установка / запуск / выгрузка через devicectl.",
-      "ExecuTorch согласован как замена PyTorch Mobile; .pte реально исполнены."
-    ],
-    "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "ExecuTorch проверка",
-    "title": "Linux smoke test и нативная проверка",
-    "bullets": [
-      "Linux VM: 14 WAV, 12 фиксированных запросов; по 4 потока.",
-      "RTF FP32 0.886, INT8 1.114: VM не прогнозирует производительность iPhone.",
-      "Затем одинаковые .pte выполнены на Mac и iPhone; Apple использует default threadpool.",
-      "FP32 adapted-eager parity: durations совпали, waveform relative L2 0.017–0.018."
-    ],
-    "notes": "Один проход на Linux VM не заменяет замеры на Apple hardware. ASR model facebook/wav2vec2-base-960h pinned revision 22aad52d435eb6dbaf354bdad9b0da84ce7d6156. Это автоматический proxy, не экспертная оценка."
-  },
-  {
-    "section": "Измерения",
-    "title": "6 фраз × 3 повтора в каждом условии",
-    "bullets": [
-      "Короткая фраза, вопрос, числа, имена, средний и длинный ответы.",
-      "4 конфигурации Mac и 3 iPhone: 126 фиксированных измерений + 7 warmup.",
-      "af_heart, speed 1, seed 42, Release; все thermal states nominal.",
-      "Порядок фиксирован; межсессионная вариативность не оценена."
-    ],
-    "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "Измерения",
-    "title": "Latency, RTF и память",
-    "bullets": [
-      "Таймер: текст → готовые host samples; G2P включён.",
-      "Загрузка, запись WAV и playback исключены.",
-      "RTF = время синтеза / длительность аудио; RTF < 1 быстрее real time.",
-      "MLX allocator peak active memory отличается от RAM всего приложения."
-    ],
-    "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "Результаты Mac",
-    "title": "Mac17,2: нативные GPU / CPU результаты",
-    "bullets": [
-      "MLX original: N=18, latency p50 192 ms, aggregate RTF 0.0562.",
-      "MLX mixed 8-bit: N=18, p50 195 ms, RTF 0.0582.",
-      "ExecuTorch FP32 CPU: N=18, p50 264 ms, RTF 0.0764.",
-      "ExecuTorch mixed INT8 CPU: N=18, p50 256 ms, RTF 0.0716."
-    ],
-    "sources": [],
-    "notes": "Фактические результаты из JSON. Warmup, первый синтез и custom исключены. RTF aggregate = sum(synthesis)/sum(audio). При --results таблица заполняется из raw JSON."
-  },
-  {
-    "section": "Результаты iPhone",
-    "title": "iPhone18,3: три нативных конфигурации",
-    "bullets": [
-      "MLX mixed 8-bit: N=18, latency p50 413 ms, aggregate RTF 0.1152.",
-      "ExecuTorch FP32 CPU: N=18, p50 418 ms, RTF 0.1258.",
-      "ExecuTorch mixed INT8 CPU: N=18, p50 469 ms, RTF 0.1425.",
-      "Все конфигурации быстрее real time; original MLX на iPhone не измерен."
-    ],
-    "sources": [],
-    "notes": "Фактические результаты из JSON. Warmup, первый синтез и custom исключены. RTF aggregate = sum(synthesis)/sum(audio). При --results таблица заполняется из raw JSON."
-  },
-  {
-    "section": "Результаты",
-    "title": "Latency и RTF каждой тестовой фразы",
+    "section": "Результаты · macOS",
+    "title": "Mac: точные значения задержки и RTF",
     "bullets": [],
-    "image": "reports/figures/native-results.png",
-    "notes": "Медианы трёх повторов. Standalone PDF в reports/figures позволяет изучить детали. Доверительные интервалы не оценены."
+    "notes": "N=450 на строку, по 5 измерений каждого из 90 текстов. * RAM = медианный phys_footprint на границах запросов; не peak. CPU и GPU относятся к разным backend.",
+    "sources": [
+      "reports/PERFORMANCE_RESULTS.md · reports/data/performance-summary.csv"
+    ],
+    "table": {
+      "headers": [
+        "Конфигурация",
+        "p50, ms",
+        "p95, ms",
+        "p99, ms",
+        "RTF",
+        "RAM*, MiB"
+      ],
+      "rows": [
+        [
+          "MLX F32",
+          "318",
+          "758",
+          "821",
+          "0.0518",
+          "1064"
+        ],
+        [
+          "MLX F16",
+          "362",
+          "871",
+          "901",
+          "0.0522",
+          "809"
+        ],
+        [
+          "MLX mixed W8",
+          "331",
+          "783",
+          "837",
+          "0.0530",
+          "1021"
+        ],
+        [
+          "MLX mixed W4",
+          "334",
+          "803",
+          "907",
+          "0.0540",
+          "1019"
+        ],
+        [
+          "ET FP32 CPU",
+          "467",
+          "1192",
+          "1363",
+          "0.0791",
+          "2227"
+        ],
+        [
+          "ET mixed W8A8 CPU",
+          "427",
+          "1079",
+          "1228",
+          "0.0716",
+          "1781"
+        ]
+      ]
+    }
   },
   {
-    "section": "Сравнение на Mac",
-    "title": "MLX 8-bit не ускорил Mac-прогон",
-    "bullets": [
-      "Aggregate RTF: original 0.05623 → 8-bit 0.05821, выше на 3.5%.",
-      "Максимальный peak active MLX: 1921 → 1890 MiB, снижение около 1.7%.",
-      "Payload checkpoint уменьшился на 11.6%; это не четырёхкратное сжатие всех весов.",
-      "Малые различия требуют независимых сессий; storage dtype не равен скорости."
+    "section": "Результаты · iOS",
+    "title": "iPhone: тот же корпус и шесть конфигураций",
+    "bullets": [],
+    "notes": "N=450 на строку, по 5 измерений каждого из 90 текстов. * RAM = медианный phys_footprint на границах запросов; не peak. CPU и GPU относятся к разным backend. F32: nominal/fair; остальные — преимущественно serious.",
+    "sources": [
+      "reports/PERFORMANCE_RESULTS.md · reports/data/performance-summary.csv"
     ],
-    "notes": "Тексты, голос af_heart, speed 1, seed 42 и Mac17,2 совпадают. Сопоставлены медианы каждой фразы. Сессии и порядок не сбалансированы; причина long-отклонения не установлена. Не делать вывод, что любая 8-bit TTS медленнее."
+    "table": {
+      "headers": [
+        "Конфигурация",
+        "p50, ms",
+        "p95, ms",
+        "p99, ms",
+        "RTF",
+        "RAM*, MiB"
+      ],
+      "rows": [
+        [
+          "MLX F32",
+          "724",
+          "1758",
+          "1958",
+          "0.1161",
+          "914"
+        ],
+        [
+          "MLX F16",
+          "1046",
+          "2545",
+          "2664",
+          "0.1518",
+          "733"
+        ],
+        [
+          "MLX mixed W8",
+          "1112",
+          "2670",
+          "2866",
+          "0.1764",
+          "879"
+        ],
+        [
+          "MLX mixed W4",
+          "1302",
+          "3133",
+          "3385",
+          "0.2080",
+          "862"
+        ],
+        [
+          "ET FP32 CPU",
+          "1213",
+          "2959",
+          "3272",
+          "0.1952",
+          "1577"
+        ],
+        [
+          "ET mixed W8A8 CPU",
+          "1315",
+          "3109",
+          "3505",
+          "0.2100",
+          "1322"
+        ]
+      ]
+    }
   },
   {
-    "section": "Один checkpoint",
-    "title": "Один 8-bit snapshot на Mac и iPhone",
-    "bullets": [
-      "Один snapshot, одинаковые тексты, голос, speed и seed; по 18 запросов.",
-      "Aggregate RTF: Mac 0.0582, iPhone 0.1152.",
-      "Синтез 18 фраз: Mac 5.125 s, iPhone 10.176 s.",
-      "Это сравнение устройств; реализации имеют немного разные длительности waveform."
+    "section": "Измерения",
+    "title": "Медиана и p99 показывают обычный и медленный запрос",
+    "bullets": [],
+    "notes": "Каждая пара столбцов — p50 и p99 по 450 наблюдениям. Более светлый столбец — p99; шкала в секундах. Смешаны три длины, срезы далее.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
     ],
-    "notes": "Snapshot 7e173a214392b1e0cb397e71c9745cbd14c06063. Длительности суммарно 29.35 и 29.45 s. Это сравнение устройств на одном checkpoint; не MLX vs CPU/ONNX и не доказательство побитовой идентичности."
+    "image": "reports/figures/performance-latency.svg"
   },
   {
-    "section": "Обсуждение · Mac CPU",
-    "title": "INT8 дал небольшой выигрыш RTF",
-    "bullets": [
-      "FP32 RTF 0.07638 → INT8 0.07165: снижение на 6.2%.",
-      "Отношение throughput FP32 / INT8 — 1.066×.",
-      "Размер программы сократился намного сильнее, чем время синтеза.",
-      "Три повтора в одной сессии не доказывают устойчивость небольшого выигрыша."
+    "section": "Измерения",
+    "title": "MLX F32: 1.49× / 1.65× к CPU baseline",
+    "bullets": [],
+    "notes": "Mac / iPhone: медиана 90 отношений median RTF текста. 95% bootstrap — по текстам. На iPhone MLX F32: nominal/fair, CPU: преимущественно serious; отношение смешивает backend и нагрев.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
     ],
-    "notes": "",
+    "image": "reports/figures/performance-paired-speedup.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "RTF нормализует задержку на длину готовой речи",
+    "bullets": [],
+    "notes": "Ниже — быстрее. RTF=0,1 означает 10 секунд речи за 1 секунду синтеза. Эти столбцы — перцентили индивидуальных RTF; aggregate RTF в таблицах считается отдельно.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-rtf.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "Одинаковый текст не гарантирует одинаковую длину речи",
+    "bullets": [],
+    "notes": "F16 к F32: суммарное аудио +12.0% на Mac, +10.5% на iPhone. Поэтому latency и RTF могут давать разные выводы. Это измерение длительности, без повторной оценки качества.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-audio-duration.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "ECDF показывает всю задержку, включая редкие выбросы",
+    "bullets": [],
+    "notes": "По оси Y — доля запросов, завершившихся к времени X. Кривая левее означает меньшие задержки на выбранном корпусе. Ступени отражают в том числе три группы длины.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-ecdf-latency.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "После нормализации на аудио распределение меняется",
+    "bullets": [],
+    "notes": "ECDF индивидуального RTF. Различия waveform duration между реализациями учитываются знаменателем; это не оценка качества или одинаковости звучания.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-ecdf-rtf.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "Задержку нужно сравнивать отдельно по длине текста",
+    "bullets": [],
+    "notes": "Медиана на 150 наблюдениях каждой длины: 30 текстов × 5 проходов. Такой срез отделяет обычный короткий ответ от длинного сообщения ассистента.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-length-p50.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "p99 длинных ответов определяет ожидание пользователя",
+    "bullets": [],
+    "notes": "На группу длины только N=150: эмпирический p99 зависит примерно от двух самых медленных запросов. Это наблюдение текущей серии, не гарантированный SLO.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-length-p99.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "Размер входа объясняет часть разброса latency",
+    "bullets": [],
+    "notes": "Одна точка — один синтез. X — символы входного текста, не число фонем и не длительность аудио. Корреляция не устанавливает причину выбросов.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-latency-vs-length.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "Меньший формат сравнивается с исходным MLX F32",
+    "bullets": [],
+    "notes": "Выше 1 — быстрее; ниже 1 — медленнее. Native Mac: nominal. На iPhone F32 nominal/fair, остальные serious: это последовательный sweep, изолированный эффект битности не установлен.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-mlx-precision.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "Размер весов и process RAM — разные величины",
+    "bullets": [],
+    "notes": "Footprint включает учёт памяти процесса, в том числе GPU-ledger; RSS — резидентные страницы. Lifetime peak RSS включает load/warmup. Эти две метрики нельзя вычитать друг из друга.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-memory.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "Скорость и footprint показывают практический компромисс",
+    "bullets": [],
+    "notes": "Левее и ниже — меньше footprint и aggregate RTF; шкалы панелей независимы. Точки характеризуют этот corpus/run. Кратковременный максимум footprint и совместная LLM-нагрузка не измерены.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-memory-speed.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "Модель W4 не обязана быть вдвое меньше W8",
+    "bullets": [],
+    "notes": "Слева — registered tensor payload MLX без voice/cache, справа — compiled PTE (graph + weights). Между панелями разные объекты. Mixed-квантизация оставляет много F32; F16 преобразует все floating weight tensors.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-storage.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "GPU-путь меняет загрузку CPU, а не только latency",
+    "bullets": [],
+    "notes": "Сумма user+system CPU seconds / сумма audio seconds. Учитываются потоки только этого процесса. GPU time, энергопотребление и расход батареи этим графиком не измеряются.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-cpu.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "Подготовка модели — отдельная задержка",
+    "bullets": [],
+    "notes": "Один load на конфигурацию; локальные файлы уже подготовлены. Включены SHA и G2P. Это диагностическая величина, без p99 загрузки и без заявления о cold start.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-load.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "Пять проходов проверяют устойчивость результата",
+    "bullets": [],
+    "notes": "Каждая точка — aggregate RTF отдельного pass по всем 90 текстам. Изменение означает drift в этой серии; его причина требует отдельного эксперимента.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-pass-drift.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "На iPhone условия сравнения менялись из-за нагрева",
+    "bullets": [],
+    "notes": "Состояние снято после каждого запроса. Начальный MLX F32: nominal/fair; поздние условия — преимущественно serious. Это ограничивает CPU/GPU и precision-сравнение; nominal тоже не гарантирует постоянную частоту.",
+    "sources": [
+      "Данные: reports/data/performance-summary.json · полные сессии: reports/data/performance-*.json"
+    ],
+    "image": "reports/figures/performance-thermal.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "Поздний F32: наблюдаемое замедление 1.69×",
+    "bullets": [],
+    "notes": "Тот же iPhone, те же 90 текстов и SHA F32. Начало: 5 повторов, конец: 1. Это парный диагностический контроль, отдельно от main sweep. Время, thermal state и другие изменения состояния не разделены; причинность не установлена.",
+    "sources": [
+      "Данные: reports/data/thermal-recheck-summary.json · raw: reports/data/diagnostics/iphone-late-f32.json"
+    ],
+    "image": "reports/figures/performance-thermal-recheck.svg"
+  },
+  {
+    "section": "Вывод · MLX / CPU",
+    "title": "Насколько MLX лучше — ответ зависит от устройства",
+    "bullets": [
+      "Mac: F32 MLX / GPU даёт 1.49× по paired RTF к ET FP32 / CPU.",
+      "iPhone: GPU/CPU в sweep 1.65×; тот же F32 к концу медленнее в 1.69×.",
+      "Footprint MLX / ET: 1064 / 2227 MiB на Mac; 914 / 1577 MiB на iPhone.",
+      "CPU time / audio: у MLX меньше в 19.2× на Mac и 16.8× на iPhone."
+    ],
+    "notes": "Сравниваются полные реализации с разными backend и адаптациями. Чистый вклад framework этими CPU/GPU отношениями не выделяется; для равной F32-битности используется отдельный eager опыт. Для iPhone преимущество backend не отделено от изменения состояния устройства.",
     "sources": []
   },
   {
-    "section": "Обсуждение · iPhone CPU",
-    "title": "INT8 оказался медленнее и хуже по звучанию",
-    "bullets": [
-      "FP32 RTF 0.12575 → INT8 0.14252: увеличение на 13.3%.",
-      "INT8 содержит неприятные артефакты по оценке слушателя.",
-      "Меньшая .pte полезна для хранения, но текущий компромисс не оправдал себя.",
-      "Результат мотивирует более избирательную квантизацию."
+    "section": "Mac · исходная PyTorch",
+    "title": "Равная F32-битность: добавлены eager CPU и MPS",
+    "bullets": [],
+    "notes": "По 450 запросов. MLX speedup = paired RTF строки / MLX F32. *RAM = медианный endpoint footprint процесса. PyTorch CPU: 4 threads; MPS: штатный real STFT, автоматический CPU fallback отключён. Python / Swift G2P различаются.",
+    "sources": [
+      "reports/PYTORCH_REFERENCE.md · reports/data/pytorch-reference-*.json"
     ],
-    "notes": "",
+    "table": {
+      "headers": [
+        "Конфигурация",
+        "p50, ms",
+        "p99, ms",
+        "RTF",
+        "RAM*, MiB",
+        "MLX speedup"
+      ],
+      "rows": [
+        [
+          "MLX F32 GPU",
+          "318",
+          "821",
+          "0.0518",
+          "1064",
+          "1.00×"
+        ],
+        [
+          "ET FP32 CPU",
+          "467",
+          "1363",
+          "0.0791",
+          "2227",
+          "1.49×"
+        ],
+        [
+          "PyTorch FP32 MPS",
+          "360",
+          "1353",
+          "0.0664",
+          "6084",
+          "1.07×"
+        ],
+        [
+          "PyTorch FP32 CPU",
+          "513",
+          "1427",
+          "0.0854",
+          "3037",
+          "1.64×"
+        ]
+      ]
+    }
+  },
+  {
+    "section": "Измерения",
+    "title": "MLX: 1.07× к PyTorch MPS по RTF",
+    "bullets": [],
+    "notes": "FP32 weights, Mac. MPS* использует upstream disable_complex=True / real STFT. Eager Kokoro не экспортировался. Это полные pipeline с разными frontend / STFT. Aggregate RTF включает первый проход; paired ratio использует медианы текстов.",
+    "sources": [
+      "Данные: reports/data/pytorch-reference-summary.json · raw: reports/data/pytorch-reference-*.json и native Mac F32"
+    ],
+    "image": "reports/figures/performance-pytorch-reference.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "MLX: footprint в 5.7× меньше MPS в этой серии",
+    "bullets": [],
+    "notes": "CPU sec / audio sec: MLX 0.029, MPS 0.015; здесь MPS лучше. MLX recycled-buffer cache ограничен 128 MiB, MPS — defaults. Footprint включает весь процесс; компоненты RAM и энергия не измерялись.",
+    "sources": [
+      "Данные: reports/data/pytorch-reference-summary.json · raw: reports/data/pytorch-reference-*.json и native Mac F32"
+    ],
+    "image": "reports/figures/performance-pytorch-resources.svg"
+  },
+  {
+    "section": "Измерения",
+    "title": "Первый проход и повторные запросы имеют разную цену",
+    "bullets": [],
+    "notes": "Все конфигурации: 3 warmup по одному тексту каждой длины, затем 5 проходов 90 текстов. Изменение RTF по pass наблюдается напрямую; вклад компиляции, кэшей и фоновой нагрузки отдельно не профилировался.",
+    "sources": [
+      "Данные: reports/data/pytorch-reference-summary.json · raw: reports/data/pytorch-reference-*.json и native Mac F32"
+    ],
+    "image": "reports/figures/performance-pytorch-pass-drift.svg"
+  },
+  {
+    "section": "Вывод · битность",
+    "title": "Меньше бит не означает пропорционально быстрее",
+    "bullets": [
+      "Paired RTF относительно MLX F32; больше 1 — быстрее:",
+      "Mac: MLX F16 0.99× · MLX mixed W8 0.99× · MLX mixed W4 0.98×",
+      "iPhone: MLX F16 0.78× · MLX mixed W8 0.67× · MLX mixed W4 0.57×",
+      "Следует выбирать по latency и RAM на целевом устройстве, а не по названию checkpoint."
+    ],
+    "notes": "Ширина весов — один фактор: coverage, kernels и накладные расходы различаются. На iPhone эти ratios смешаны с нагревом и порядком; эффект битности отдельно не установлен.",
     "sources": []
   },
   {
-    "section": "Проверка реализации",
-    "title": "Проверка кода и результатов",
+    "section": "Вывод · CPU",
+    "title": "INT8 даёт компактную программу, скорость проверяется отдельно",
     "bullets": [
-      "Xcode Release compile / link macOS и iOS, реальный CPU inference на устройствах.",
-      "11 общих и 7 exporter tests: отчёты, SHA grouping, LSTM, Conv2D и alignment.",
-      "133 WAV: mono 24 kHz, finite samples, корректные длины, без clipping.",
-      "Pinned Wav2Vec2 дал WER 0 для всех 7 нативных условий на малом наборе."
+      "Размер PTE: 310,3 → 106,6 MiB, сокращение на 65,6%.",
+      "Mac: ET INT8 к FP32 — 1.11× по paired RTF.",
+      "iPhone: ET INT8 к FP32 — 0.92× по paired RTF.",
+      "На Mac INT8 к исходной eager PyTorch FP32 CPU: 1.22× по paired RTF."
     ],
-    "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "Обсуждение · качество",
-    "title": "Распознавание слов и естественность различаются",
-    "bullets": [
-      "WER 0 для всех 7 условий; 18 записей / 243 слова на условие.",
-      "Это 6 уникальных текстов / 81 слово набора, повторённых трижды.",
-      "При seed 42 WAV повторов одинаковы внутри каждого условия.",
-      "Автоматическая разборчивость не заменяет прослушивание и не определяет MOS."
-    ],
-    "notes": "",
+    "notes": "W8A8 — dynamic mixed quantization. Ранее один эксперт предпочёл FP32 во всех 3 A/B-парах; INT8 имел слышимые артефакты. В этой серии качество повторно не измерялось. PyTorch CPU: 4 threads, ET: стандартный pool; frontend/graph также различаются.",
     "sources": []
   },
   {
-    "section": "Качество",
-    "title": "Качественная проверка: FP32 лучше INT8",
+    "section": "Практический выбор",
+    "title": "Для демо выбираем конфигурацию по измеренному профилю",
     "bullets": [
-      "Один слушатель — автор проекта; 3 A/B-пары с одного iPhone.",
-      "Предпочтения: B, B, A. По скрытому ключу во всех трёх случаях это FP32.",
-      "INT8: шумы, искажения, ощущение «реверба / сжатия».",
-      "Числовые оценки не предоставлены; это качественная оценка, не MOS."
+      "Если приоритет — throughput на Mac: MLX F32 в этой серии.",
+      "iPhone: минимальный RTF MLX F32, но thermal state условий различались.",
+      "Для ограниченной RAM сравниваем footprint; для ожидания пользователя — p99 latency.",
+      "Разницу в несколько процентов нужно перепроверить независимыми сессиями."
     ],
-    "sources": [],
-    "notes": "Оба WAV — несжатый Float32 PCM 24 kHz; «сжатие» описывает восприятие, не кодек. Ключ и дословные отзывы сохранены. Один слушатель не даёт популяционной статистики."
-  },
-  {
-    "section": "Первый запуск",
-    "title": "Основной UX-риск: задержка первого синтеза",
-    "bullets": [
-      "Первый синтез на iPhone: 16.415 s для 7.325 s аудио.",
-      "Отдельная подготовка модели: 12.427 s, может включать загрузку из сети.",
-      "После подготовки фиксированные фразы: 0.320–1.534 s на iPhone.",
-      "Прогрев перед демонстрацией переносит стоимость подготовки, но не отменяет её."
-    ],
-    "notes": "Данные этого слайда о первом запуске относятся к раннему MLX-пилоту 3 декабря. Подготовка не входит в прогретые результаты 4 декабря."
-  },
-  {
-    "section": "Ограничения",
-    "title": "Границы выводов",
-    "bullets": [
-      "Нет полной parity с неизменённым eager PyTorch для всей цепочки GPU / CPU.",
-      "6 уникальных английских фраз, один голос и фиксированный порядок режимов.",
-      "Нет энергии, полного process footprint и реальной streaming TTFA.",
-      "Offline после подготовки, 4-bit и original MLX на iPhone отдельно не проверены."
-    ],
-    "notes": "Обобщение результатов ограничено имеющимися данными. Не заявлять превосходство над CPU/ONNX/ANE."
-  },
-  {
-    "section": "Обсуждение",
-    "title": "Практический результат",
-    "bullets": [
-      "Текст → ExecuTorch → XNNPACK CPU → речь работает на Mac и iPhone.",
-      "INT8 уменьшает программу на 65.6%; выигрыш скорости зависит от устройства.",
-      "ASR WER 0 не выявил слышимую деградацию голоса.",
-      "Текущий INT8 не сохраняет качество; для демо выбираем FP32 CPU или MLX."
-    ],
-    "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "Следующие шаги",
-    "title": "Следующие шаги",
-    "bullets": [
-      "Абляция: INT8 encoder / duration predictor с FP32 vocoder.",
-      "Добавлять quantized vocoder blocks по одному, повторяя A/B и замеры.",
-      "Больше фраз, слушателей и независимых сессий, profile delegate / portable kernels.",
-      "Затем streaming, энергия, offline-демо и локальный LLM."
-    ],
-    "sources": [],
-    "notes": "Это план, а не выполненные абляции. Вокодер — гипотеза о чувствительном компоненте; причина артефактов ещё не локализована."
-  },
-  {
-    "section": "Материалы",
-    "title": "Что входит в сдаваемый пакет",
-    "bullets": [
-      "Swift app, exporter/runtime, locks, README, инструкции Mac / iPhone.",
-      "Raw JSON/CSV, PTE SHA / metadata, WAV checks, ASR и качественный протокол.",
-      "Фактические графики, эта презентация и 3 A/B-пары.",
-      "Модели и WAV — отдельные artifacts; экспорт с нуля воспроизводится кодом."
-    ],
-    "sources": [],
-    "notes": "Фактические нативные результаты 4 декабря 2026. Источники JSON/CSV и полный анализ: reports/EXECUTORCH_APPLE_RESULTS.md. GPU/CPU сравнение относится к целым реализациям."
-  },
-  {
-    "section": "Приложение · воспроизводимость",
-    "title": "Повторить нативные замеры",
-    "bullets": [
-      "bash scripts/install_et_assets.sh; bash scripts/mlx_mac.sh.",
-      "Mac: bash scripts/native_benchmark_mac.sh mlx-bf16,mlx-8bit,et-fp32,et-int8 3.",
-      "iPhone: подписать Release; bash scripts/native_benchmark_ios.sh DEVICE et-fp32,et-int8 3.",
-      "Результаты: artifacts/native-mac и artifacts/native-ios; анализ: scripts/analyze_native.py."
-    ],
-    "notes": "",
+    "notes": "Это минимальный наблюдавшийся RTF, без доказательства устойчивого лидерства близких вариантов. Следующие шаги: streaming TTFA, совместный LLM, profiler и энергозамеры.",
     "sources": []
   },
   {
-    "section": "Аудит весов",
-    "title": "Название checkpoint не определяет dtype",
+    "section": "Границы вывода",
+    "title": "Этот benchmark полезен для выбора конфигурации",
     "bullets": [
-      "Repository bf16: 548 F32 тензоров, 81.76 млн скалярных элементов.",
-      "8-bit: 87 packed weight tensors соответствуют 13.15 млн элементов baseline.",
-      "Квантизовано около 16.1% элементов; многие веса остаются F32.",
-      "Payload 311.90 → 275.84 MiB; сокращение 11.6%, не кратное всему bit width."
+      "Один Mac и один iPhone; один процесс на условие; фиксированный порядок условий.",
+      "На iPhone сравнения смешаны с нагревом; пять повторов не равны независимым сессиям.",
+      "G2P fallback может использовать MLX; энергия, LLM-конкуренция и streaming TTFA не измерялись.",
+      "Следующий строгий опыт: независимые сессии, counterbalanced order и профиль операторов."
     ],
-    "notes": "Доказательство: reports/data/checkpoint-headers и checkpoint-audit.json. Это storage inspection; не доля FLOPs и не профиль точности всех операций."
+    "notes": "Новый корпус синтетический, английский, один голос. Метрики не гарантируют производительность другого языка, голоса, backend, устройства или версии библиотек.",
+    "sources": []
   },
   {
-    "section": "Приложение · ограничения сравнения",
-    "title": "Как читать результаты на защите",
+    "section": "Воспроизводимость",
+    "title": "Все числа восстанавливаются из сохранённых JSON",
     "bullets": [
-      "GPU / CPU сравнение включает разные реализации и экспортные адаптации.",
-      "Размер файла не определяет RAM / энергию, MLX allocator не равен process footprint.",
-      "FP32 / INT8 используют общий frontend и noise algorithm внутри Swift app.",
-      "Python / Swift / MLX различаются RNG и графом; побитового равенства между ними нет."
+      "Сборка Mac: bash scripts/mlx_mac.sh; ресурсы CPU — scripts/install_et_assets.sh.",
+      "Замеры: python3 scripts/performance_matrix.py mac | ios --device NAME.",
+      "Анализ: scripts/analyze_performance.py; исходные сессии в reports/data/.",
+      "Презентация: build_performance_deck.py → build_html_slides.py → render_html_slides.py."
     ],
-    "notes": "",
+    "notes": "Полные команды, фиксированные зависимости, подготовка F16 и iPhone cache: README.md / docs/PERFORMANCE.md. В timing нет сетевого скачивания.",
+    "sources": [
+      "https://github.com/ssenichev/Efficient-Models-course-ITMO-2026"
+    ]
+  },
+  {
+    "section": "Приложение · ExecuTorch",
+    "title": "Экспорт разделяет predictor и vocoder",
+    "bullets": [
+      "Kokoro eager → exportable graph; duration alignment и noise — host-side Swift.",
+      "Два метода PTE: predict → duration / features; vocode → waveform.",
+      "XNNPACK делегирует поддержанные узлы; portable kernels выполняют остальные.",
+      "Manifest фиксирует source revision, SHA, shape bounds и runtime version."
+    ],
+    "notes": "Dynamic W8A8 применён к поддерживаемым Linear/Conv; часть recurrent/embedding/style операций остаётся FP32. Это самостоятельная инженерная адаптация открытой модели.",
+    "sources": [
+      "Код: executorch/voicelab_et/export.py · apple/VoiceLab/ETKokoro.swift · docs/EXECUTORCH.md"
+    ]
+  },
+  {
+    "section": "Приложение · статистика",
+    "title": "Перцентили и интервалы имеют явное определение",
+    "bullets": [
+      "p(q): линейная интерполяция сортированного ряда при h=(N−1)×q.",
+      "Speedup текста = median RTF baseline / median RTF candidate.",
+      "Итоговый speedup = медиана 90 парных отношений; 5 000 bootstrap resamples.",
+      "95% интервал описывает вариацию по текстам этого корпуса."
+    ],
+    "notes": "Нельзя трактовать интервал как неопределённость по устройствам или независимым сессиям. Неуспешные provisioning/locked-device попытки не входят в latency; их журналы сохранены отдельно.",
     "sources": []
+  },
+  {
+    "section": "Приложение · источники",
+    "title": "Код, версии и данные позволяют проверить выводы",
+    "bullets": [
+      "Kokoro: checkpoint hexgrad/Kokoro-82M; architecture references StyleTTS2 / iSTFTNet.",
+      "MLX Audio Swift: закреплённый commit; MLX Swift 0.33.0.",
+      "ExecuTorch 1.5.0 / TorchAO 0.18.0; pinned exporter lock и Swift Package.resolved.",
+      "Первичные результаты: performance-*.json, summary JSON/CSV; обзор статей — docs/PAPERS.md."
+    ],
+    "notes": "Подробные версии и SHA: reports/data/performance-build-info.json, checkpoint-audit.json, mlx4-audit.json, executorch-bundle-manifest.json. Историческая проверка качества оставлена в отдельном отчёте.",
+    "sources": [
+      "https://github.com/ssenichev/Efficient-Models-course-ITMO-2026",
+      "https://github.com/ml-explore/mlx",
+      "https://github.com/pytorch/executorch",
+      "https://huggingface.co/hexgrad/Kokoro-82M"
+    ]
   }
 ]

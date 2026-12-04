@@ -1,0 +1,32 @@
+{
+  "mac": {
+    "sessionID": "2026-12-04T13-58-12Z-AED42C",
+    "appVersion": "0.4.0",
+    "technicalSmokePassed": true,
+    "totalRequests": 36,
+    "fixedRequests": 18,
+    "models": [
+      "ExecuTorch FP32 \u00b7 CPU",
+      "ExecuTorch INT8 \u00b7 CPU",
+      "MLX FP16 (derived weights)",
+      "MLX mixed 4-bit",
+      "MLX mixed 8-bit",
+      "MLX original F32"
+    ]
+  },
+  "ios": {
+    "sessionID": "2026-12-04T14-19-45Z-132412",
+    "appVersion": "0.4.0",
+    "technicalSmokePassed": true,
+    "totalRequests": 36,
+    "fixedRequests": 18,
+    "models": [
+      "ExecuTorch FP32 \u00b7 CPU",
+      "ExecuTorch INT8 \u00b7 CPU",
+      "MLX FP16 (derived weights)",
+      "MLX mixed 4-bit",
+      "MLX mixed 8-bit",
+      "MLX original F32"
+    ]
+  }
+}

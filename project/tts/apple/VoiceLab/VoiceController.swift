@@ -31,6 +31,7 @@ final class VoiceController: ObservableObject {
     private var automationStarted = false
     private var automationRequested = false
     private var automationExit = false
+    private var performanceMode = false
 
     var latest: Measurement? { measurements.last(where: { !$0.warmup }) }
 
@@ -63,13 +64,17 @@ final class VoiceController: ObservableObject {
         do {
             guard let plan = try BenchmarkLaunch.parse(CommandLine.arguments) else { return }
             automationRequested = true
+            performanceMode = plan.performanceCorpus
+            console("VOICELAB_SESSION=\(sessionID)")
             start {
                 for preset in plan.presets {
                     self.selectedPreset = preset
                     self.repeats = plan.repeats
                     self.console("VOICELAB_PRESET=\(preset.rawValue)")
-                    try await self.performBenchmark(count: plan.repeats)
+                    if plan.performanceCorpus { try await self.performPerformanceBenchmark(plan: plan) }
+                    else { try await self.performBenchmark(count: plan.repeats) }
                 }
+                _ = try ReportStore.writeReport(sessionID: self.sessionID, measurements: self.measurements)
                 let report = try ReportStore.sessionDirectory(self.sessionID).appendingPathComponent("results.json")
                 self.console("VOICELAB_REPORT=\(report.path)")
                 self.console("VOICELAB_COMPLETE=\(self.measurements.count)")
@@ -79,6 +84,36 @@ final class VoiceController: ObservableObject {
             self.error = error.localizedDescription
             console("VOICELAB_ERROR=\(error.localizedDescription)")
             if automationExit { Darwin.exit(1) }
+        }
+    }
+
+    private func performPerformanceBenchmark(plan: BenchmarkLaunch) async throws {
+        try await ensureModel()
+        var prompts = try PerformanceCorpus.prompts()
+        if let limit = plan.limit { prompts = Array(prompts.prefix(limit)) }
+        guard !prompts.isEmpty else { throw VoiceError.emptyText }
+        for bucket in ["short", "medium", "long"] {
+            if let prompt = prompts.first(where: { $0.bucket == bucket }) {
+                let result = try await engine.synthesize(text: prompt.text, promptID: "warmup-" + bucket,
+                    warmup: true, sessionID: sessionID,
+                    performance: PerformanceContext(pass: -1, requestIndex: -1, bucket: bucket), saveAudio: plan.saveAudio)
+                try accept(result)
+            }
+        }
+        var requestIndex = 0
+        for pass in 0..<plan.repeats {
+            for prompt in PerformanceCorpus.ordered(prompts, pass: pass) {
+                try Task.checkCancellation()
+                console("VOICELAB_REQUEST=\(selectedPreset.rawValue),\(pass),\(prompt.id)")
+                status = "Performance \(pass + 1)/\(plan.repeats) · \(requestIndex + 1)/\(prompts.count * plan.repeats)"
+                let result = try await engine.synthesize(text: prompt.text, promptID: prompt.id,
+                    warmup: false, sessionID: sessionID,
+                    performance: PerformanceContext(pass: pass, requestIndex: requestIndex, bucket: prompt.bucket),
+                    saveAudio: plan.saveAudio)
+                try accept(result)
+                console("VOICELAB_MEASUREMENT=\(selectedPreset.rawValue),\(prompt.id),\(result.measurement.synthesisSeconds),\(result.measurement.audioSeconds)")
+                requestIndex += 1
+            }
         }
     }
 
@@ -166,8 +201,10 @@ final class VoiceController: ObservableObject {
 
     private func accept(_ rendered: RenderedSpeech) throws {
         measurements.append(rendered.measurement)
-        if !rendered.measurement.warmup { latestAudio = rendered.wavURL }
-        exportURLs = try ReportStore.writeReport(sessionID: sessionID, measurements: measurements)
+        if !rendered.measurement.warmup, rendered.measurement.audioSaved != false { latestAudio = rendered.wavURL }
+        if !performanceMode || measurements.count % 10 == 0 {
+            exportURLs = try ReportStore.writeReport(sessionID: sessionID, measurements: measurements)
+        }
     }
 
     private func play(_ url: URL) throws {
@@ -186,10 +223,18 @@ final class VoiceController: ObservableObject {
         busy = true
         player?.stop()
         task = Task { @MainActor in
+            #if os(macOS)
+            // Keep long unattended runs at interactive QoS and out of App Nap.
+            let activity = ProcessInfo.processInfo.beginActivity(
+                options: [.userInitiated, .latencyCritical], reason: "VoiceLab local speech synthesis")
+            #endif
             #if os(iOS)
             UIApplication.shared.isIdleTimerDisabled = true
             #endif
             defer {
+                #if os(macOS)
+                ProcessInfo.processInfo.endActivity(activity)
+                #endif
                 busy = false
                 task = nil
                 #if os(iOS)

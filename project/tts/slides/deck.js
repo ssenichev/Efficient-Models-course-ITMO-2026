@@ -63,6 +63,7 @@
     link.onclick = event => {
       event.preventDefault();
       document.querySelector('#chart-dialog img').src = link.querySelector('img').src;
+      document.querySelector('#chart-dialog .dialog-bar strong').textContent = link.querySelector('img').alt;
       document.getElementById('chart-dialog').showModal();
     };
   });

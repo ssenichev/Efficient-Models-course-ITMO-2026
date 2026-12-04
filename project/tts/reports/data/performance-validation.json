@@ -1,0 +1,84 @@
+{
+  "mainConditions": 14,
+  "mainMeasuredRequests": 6300,
+  "lateDiagnosticRequests": 90,
+  "corpusUniqueTexts": 90,
+  "repeatsPerMainCondition": 5,
+  "rawReports": {
+    "performance-macOS-et32.json": {
+      "sessionID": "2026-12-04T13-23-55Z-B8FE4B",
+      "requests": 450,
+      "sha256": "04844dd453ee60f3a05d320ff71cc3b486dff83439e6bf76e6ce4d12fb94fc54"
+    },
+    "performance-macOS-mlx16.json": {
+      "sessionID": "2026-12-04T13-28-35Z-6D68CC",
+      "requests": 450,
+      "sha256": "7354a1c31f5f58f9bf012ee137a24c807103f66cbfc11dd803f29b95d392a306"
+    },
+    "performance-macOS-mlx4.json": {
+      "sessionID": "2026-12-04T13-39-29Z-377538",
+      "requests": 450,
+      "sha256": "922941193dd0007e099648e6ab9d2f697f19ce97c6935c876cb2179e1036fc75"
+    },
+    "performance-macOS-et8.json": {
+      "sessionID": "2026-12-04T13-32-04Z-D1763E",
+      "requests": 450,
+      "sha256": "95b2814643e7f59486574583c397eaa0245049141104b7e05a7094223dc2c158"
+    },
+    "performance-macOS-mlx8.json": {
+      "sessionID": "2026-12-04T13-36-18Z-7E3610",
+      "requests": 450,
+      "sha256": "4f7d416d12bb8373fc1331203540d6bde3a797361e1c67929b707b7fecac2d71"
+    },
+    "performance-macOS-mlx32.json": {
+      "sessionID": "2026-12-04T13-20-47Z-DD779F",
+      "requests": 450,
+      "sha256": "67079a52011211426776ebee4492c81c3c28196a4774a08517bd146340bc8115"
+    },
+    "performance-iOS-mlx32.json": {
+      "sessionID": "2026-12-04T13-14-42Z-DE4E7D",
+      "requests": 450,
+      "sha256": "00a7fb853d82dc1b268ebbbd369470f2bdd8fcfe01ea3b0f9328c25c68162f26"
+    },
+    "performance-iOS-et32.json": {
+      "sessionID": "2026-12-04T13-21-35Z-DCD0F2",
+      "requests": 450,
+      "sha256": "48a720c83fe10452d0abe4da1855f2f724d14c80e5099258499920a4f6dbeb8c"
+    },
+    "performance-iOS-et8.json": {
+      "sessionID": "2026-12-04T13-42-47Z-7D6285",
+      "requests": 450,
+      "sha256": "81762a0e8d3d0d1f7c133478b33d8368d791ac75d2ea1f8a9fcaec9eeb2c5356"
+    },
+    "performance-iOS-mlx16.json": {
+      "sessionID": "2026-12-04T13-32-57Z-FC42F2",
+      "requests": 450,
+      "sha256": "949b313eb30bc4dca0c27675aa6030c653da5ffeed10a665f0a6e6930792fc68"
+    },
+    "performance-iOS-mlx4.json": {
+      "sessionID": "2026-12-04T14-05-16Z-728257",
+      "requests": 450,
+      "sha256": "4efa22f97be37bf0e5a183f9cb8a287b2db5d76dde7a05e9001d2d7a30dced38"
+    },
+    "performance-iOS-mlx8.json": {
+      "sessionID": "2026-12-04T13-54-59Z-BBCA6F",
+      "requests": 450,
+      "sha256": "d4e942ff5821fb7b274e8a666a31c015ea1638be5c21b77dd50feb21287bc1f5"
+    },
+    "pytorch-reference-ptmps.json": {
+      "sessionID": "2026-12-04T13-44-55Z-8b330f",
+      "requests": 450,
+      "sha256": "5bad8f84083976cdc4b09c71aa875feb938592f4dfa2d7a3597926711b89c767"
+    },
+    "pytorch-reference-ptcpu.json": {
+      "sessionID": "2026-12-04T13-49-02Z-245519",
+      "requests": 450,
+      "sha256": "7526be2a5597f8cd745362af31ed321cc1856b865beb4048ed1d5ecfe5a30ec8"
+    }
+  },
+  "allNativeConditionArtifactSHAMatchAcrossDevices": true,
+  "pythonTestsPassed": 14,
+  "nativeFinalSmokeReceipt": "performance-final-smoke-validation.json",
+  "presentationReceipt": "../../slides/validation.json",
+  "qualityReevaluation": false
+}

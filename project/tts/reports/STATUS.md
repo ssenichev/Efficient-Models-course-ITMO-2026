@@ -1,41 +1,49 @@
-# Статус VoiceLab: 4 декабря 2026
+# VoiceLab: итоговый статус 4 декабря 2026
 
-Реализованы MLX/Metal GPU и ExecuTorch 1.5.0/XNNPACK CPU в одном SwiftUI app.
+Основная матрица завершена: **14 условий × 450 запросов = 6300**.
+Корпус — 90 уникальных английских фраз, 5 проходов. Warmup исключены.
 
-| Компонент | Проверка |
-|---|---|
-| MLX original / mixed 8-bit на Mac | Нативный Release, 18 фиксированных запросов каждого |
-| MLX mixed 8-bit на iPhone | Нативный Release, новый прогон 18 запросов |
-| ExecuTorch FP32 / mixed INT8 на Mac | Нативный Release, 18 запросов каждого |
-| ExecuTorch FP32 / mixed INT8 на iPhone | Нативный Release на физическом устройстве, 18 запросов каждого |
-| Экспорт с нуля | Два реальных .pte, manifest/SHA256, runtime self-checks |
-| Размер программ | 310.324 / 106.625 MiB, INT8 меньше на 65.64% |
-| CPU RTF Mac | FP32 0.0764 / INT8 0.0716 |
-| CPU RTF iPhone | FP32 0.1258 / INT8 0.1425; INT8 медленнее |
-| Проверка нативных WAV | 133 файла, mono 24 kHz, finite, без clipping |
-| ASR proxy | WER 0 на небольшом наборе; не экспертное качество |
-| Человеческое прослушивание | Получены предпочтения 1 слушателя: FP32 во всех 3 парах; INT8 с артефактами |
-| 4-bit / ANE / offline / энергия | Не проверены / ANE не используется |
+| Условие | Mac M5 | iPhone 17 |
+|---|---:|---:|
+| MLX F32 GPU | 450 | 450 |
+| MLX F16 GPU | 450 | 450 |
+| MLX mixed W8 GPU | 450 | 450 |
+| MLX mixed W4 GPU | 450 | 450 |
+| ExecuTorch FP32 CPU | 450 | 450 |
+| ExecuTorch mixed W8A8 CPU | 450 | 450 |
+| Исходная PyTorch FP32 CPU | 450 | — |
+| Исходная PyTorch FP32 MPS | 450 | — |
 
-Полный анализ: [EXECUTORCH_APPLE_RESULTS.md](EXECUTORCH_APPLE_RESULTS.md).
-Все числа основной новой таблицы — нативные Apple-измерения. Linux smoke test
-сохранён отдельно; ранний MLX-пилот 3 декабря — в LOCAL_ANALYSIS.md.
+Нативная main-серия — 5400, дополнительные eager baseline — 900.
+Поздний контроль F32 iPhone — ещё 90 запросов, отдельно от основной матрицы.
+Финальный app v0.4.0 собран для macOS/iOS; все 6 моделей прошли технический
+smoke на обоих устройствах (по 36 синтезов, включая warmup). 14 Python tests
+прошли. Рецепты, SHA, raw JSON и SVG/PNG/PDF графики включены.
 
-Xcode build macOS/iOS и автоматический devicectl run выполнены агентом через
-SSH. Для iOS подпись выполнена в локальном Terminal-контексте Mac; пароли
-и private keys в исходниках отсутствуют. Замеры выполнены после сборки.
+## Основные результаты
 
-Получены качественные оценки слушателя (EXPERT_LISTENING.md).
-Материалы опубликованы в [ветке codex/tts-project-plan](https://github.com/ssenichev/Efficient-Models-course-ITMO-2026/tree/codex/tts-project-plan/project/tts).
-Код, README, raw результаты и 40-слайдовая презентация доступны в репозитории.
-PR автоматически не создан: GitHub integration вернул 403, gh API — 401;
-Git push выполнен через уже настроенный доступ Mac. Для review / слияния:
-[создать PR](https://github.com/ssenichev/Efficient-Models-course-ITMO-2026/compare/main...codex/tts-project-plan?expand=1).
+- Mac: MLX F32 к ExecuTorch FP32 CPU — 1.49× по paired RTF.
+- Mac: MLX F32 к исходной PyTorch MPS — 1.07×; p99 821 / 1353 ms.
+- Mac: endpoint footprint MLX / MPS 1064 / 6084 MiB; cache policy различается.
+  MPS использует меньше CPU time. Энергия не измерялась.
+- PTE INT8 меньше FP32 на 65.6%; к исходной eager CPU даёт 1.22× на Mac,
+  при разных frontend/graph/threadpool. Качество повторно не проверялось.
+- iPhone: initial F32 nominal/fair, поздние варианты serious. Поздний тот же
+  F32 медленнее в 1.69×; изолированный эффект backend / битности не установлен.
 
-Презентация пересобрана в автономный HTML и экспортирована в PDF (40 страниц).
-Все тексты, заметки, источники и порядок сверены с исходником. HTML проверен
-офлайн в Chrome 146.0.7680.76: клавиатура, кнопки, обзор и увеличение графика.
-Каждая PDF-страница отрендерена PyMuPDF 1.26.7 и просмотрена; обрезаний и
-наложений не обнаружено. Протокол: slides/validation.json. PPTX оставлен архивом.
-Замечания к историческим заметкам: slides/REVIEW_NOTES.md.
-Точка продолжения: docs/EXECUTORCH_NEXT.md.
+Полные отчёты: [PERFORMANCE_RESULTS.md](PERFORMANCE_RESULTS.md),
+[PYTORCH_REFERENCE.md](PYTORCH_REFERENCE.md), [THERMAL_RECHECK.md](THERMAL_RECHECK.md).
+Основные определения / ограничения: [PERFORMANCE.md](../docs/PERFORMANCE.md).
+CPU/GPU обозначают backend акустической модели; общий Swift G2P имеет MLX fallback.
+
+## Материалы
+
+- [README](../README.md): установка, воспроизведение и итоговая таблица.
+- [HTML](../slides/project-report.html) / [PDF](../slides/project-report.pdf): 42 слайда, 21 график.
+- [Экспертная проверка](EXPERT_LISTENING.md): прежние 3 A/B-пары одного слушателя;
+  FP32 предпочли во всех трёх, INT8 имел артефакты. Нового quality/ASR benchmark нет.
+- [Протокол проверки презентации](../slides/validation.json).
+- Ветка: [codex/tts-project-plan](https://github.com/ssenichev/Efficient-Models-course-ITMO-2026/tree/codex/tts-project-plan/project/tts).
+
+Ранние отчёты из 6 фраз и архивный PPTX сохранены для истории. Новый scope
+презентации — производительность; пять прежних слайдов 7–11 убраны.

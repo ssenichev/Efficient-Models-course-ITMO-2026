@@ -1,0 +1,50 @@
+{
+  "scope": "Measured native performance binaries, captured before display-label / memory-definition / app-version metadata cleanup; inference/timing code unchanged by cleanup",
+  "sourceSnapshotScope": "Mac working tree after macOS-only activity assertion. iOS was built before that conditional macOS block; per-binary hashes identify tested builds.",
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "macCPU": "Apple M5",
+  "binaries": {
+    "macOS": {
+      "sha256": "211643f8f9c88ba9402750cfdd2b217b027003fa2efd1ca93581c23e81554db6",
+      "bytes": 60909768
+    },
+    "iOS": {
+      "sha256": "365a544d5f1571f260975ac172b7dfcdf3a2b10c00dbb11462eaea1532e269ae",
+      "bytes": 55628240
+    }
+  },
+  "sourceSHA256": {
+    "apple/VoiceLab/BenchmarkLaunch.swift": "cbec2c9604a115430627bbb7e30fc3e9b96d47dd23af3a489ee9a3dff9dcbcf7",
+    "apple/VoiceLab/ContentView.swift": "e0b132335b9c1822dff3e00ec94dfbf4d9a914a318dcc0495c348cf48f78c7c5",
+    "apple/VoiceLab/ETKokoro.swift": "254034ddfd7f8c77502bdc4798089e8250cfd0a0fa7921dc11d5b55b6c370513",
+    "apple/VoiceLab/Experiment.swift": "4ab8b84f89798659e7b6584aa0395c6b41965598209df6e3143dd57d02274d85",
+    "apple/VoiceLab/PerformanceStats.swift": "a5d0cb010d623b0a39e2f8db1665ef559310613c548d309b3fd59f9187e501f5",
+    "apple/VoiceLab/ReportStore.swift": "0abc529013341dc0900d4e11c5bc1472bc57eb36bbd0bb2e67e83915f9990064",
+    "apple/VoiceLab/SpeechEngine.swift": "6cd7b93dcc69546662fb2cd2e3532bb3a0463a5a4b956240b2e51c187b2ad765",
+    "apple/VoiceLab/VoiceController.swift": "09156d245ead439336c47fec7be77586742eea6f9a3c30a7fbf74e7bf8522d1f",
+    "apple/VoiceLab/VoiceLabApp.swift": "4d8660d090821683ae8bdc97237987dddc02d4596cef6586d5ee26d3934f4c56",
+    "apple/project.yml": "3fe759298120c29bd4d4c485579912a1bdfd8e70c7ddf9fcfc9d9d40bf4c9963",
+    "apple/Dependencies/Package.resolved": "64725c7dfb7672df7e22d391a71121ddce685573a637a98a9b1b074a84bf8bb1",
+    "data/performance_prompts.json": "9c74aa629a1838fbea4c05be9fda267fb55defed6696294f673715234bb32b14"
+  },
+  "postMeasurementBuild": {
+    "version": "0.4.0",
+    "macReleaseBuildPassed": true,
+    "iOSReleaseBuildPassed": true,
+    "changesAfterMeasurement": [
+      "Display labels now say original F32 / mixed W8 / mixed W4",
+      "Clarified memory-definition metadata",
+      "Marketing version 0.4.0; acoustic inference/timing unchanged"
+    ],
+    "binaries": {
+      "macOS": {
+        "sha256": "927f0efe482f5af735d8f9c14bb0fd1874855ce6a4e0f6167cad657fb5486149",
+        "bytes": 60909768
+      },
+      "iOS": {
+        "sha256": "052ad07d9f042e1e89fbfa25335479ad2094360fbde68719be268712feeb7d20",
+        "bytes": 55628240
+      }
+    }
+  }
+}

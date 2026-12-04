@@ -1,5 +1,7 @@
 # Kokoro / ExecuTorch / XNNPACK CPU: FP32 и INT8
 
+> Ниже сохранены инструкции экспорта и первого запуска. Актуальная performance-серия: [PERFORMANCE.md](PERFORMANCE.md) и [PERFORMANCE_RESULTS.md](../reports/PERFORMANCE_RESULTS.md).
+
 В VoiceLab добавлены два CPU-варианта: **ExecuTorch FP32 · CPU** и
 **ExecuTorch INT8 · CPU**. Экспорт и text → waveform проверены на Linux и в
 нативной Release-сборке на Mac. Получены 3 прохода 6 фраз для обеих точностей,
@@ -83,7 +85,7 @@ WAV и JSON сохраняются в `artifacts/et-audio`; batch — в отд�
 ExecuTorch **до загрузки программ**. Менять этот пул при живых моделях нельзя.
 В Apple-приложении используется стандартный пул runtime; число потоков не
 приравнивается к Python-замерам. Для сводки CPU JSON подходит
-`scripts/summarize_mlx.py` — он поддерживает схемы 1/2 и разделяет точности/runtime.
+`scripts/summarize_mlx.py` — он поддерживает схемы 1/2/3 и разделяет точности/runtime.
 
 Если Linux монтирует `/tmp` с `noexec`, phonemizer может не загрузить espeak.
 Скрипт подготовки задаёт исполняемый `TMPDIR=artifacts/et-tmp`. Для ручных

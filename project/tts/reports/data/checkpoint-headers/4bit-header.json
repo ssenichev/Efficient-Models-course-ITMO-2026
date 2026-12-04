@@ -1,0 +1,7971 @@
+{
+  "__metadata__": {
+    "format": "mlx"
+  },
+  "bert.embeddings.LayerNorm.bias": {
+    "data_offsets": [
+      282645192,
+      282645704
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "bert.embeddings.LayerNorm.weight": {
+    "data_offsets": [
+      191376232,
+      191376744
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "bert.embeddings.position_embeddings.biases": {
+    "data_offsets": [
+      259923724,
+      259927820
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "bert.embeddings.position_embeddings.scales": {
+    "data_offsets": [
+      259910408,
+      259914504
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "bert.embeddings.position_embeddings.weight": {
+    "data_offsets": [
+      137060132,
+      137092900
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "bert.embeddings.token_type_embeddings.biases": {
+    "data_offsets": [
+      240788904,
+      240788920
+    ],
+    "dtype": "F32",
+    "shape": [
+      2,
+      2
+    ]
+  },
+  "bert.embeddings.token_type_embeddings.scales": {
+    "data_offsets": [
+      258997944,
+      258997960
+    ],
+    "dtype": "F32",
+    "shape": [
+      2,
+      2
+    ]
+  },
+  "bert.embeddings.token_type_embeddings.weight": {
+    "data_offsets": [
+      153191396,
+      153191524
+    ],
+    "dtype": "U32",
+    "shape": [
+      2,
+      16
+    ]
+  },
+  "bert.embeddings.word_embeddings.biases": {
+    "data_offsets": [
+      178725316,
+      178726740
+    ],
+    "dtype": "F32",
+    "shape": [
+      178,
+      2
+    ]
+  },
+  "bert.embeddings.word_embeddings.scales": {
+    "data_offsets": [
+      55045808,
+      55047232
+    ],
+    "dtype": "F32",
+    "shape": [
+      178,
+      2
+    ]
+  },
+  "bert.embeddings.word_embeddings.weight": {
+    "data_offsets": [
+      262642700,
+      262654092
+    ],
+    "dtype": "U32",
+    "shape": [
+      178,
+      16
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.LayerNorm.bias": {
+    "data_offsets": [
+      240994488,
+      240997560
+    ],
+    "dtype": "F32",
+    "shape": [
+      768
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.LayerNorm.weight": {
+    "data_offsets": [
+      134808100,
+      134811172
+    ],
+    "dtype": "F32",
+    "shape": [
+      768
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.dense.bias": {
+    "data_offsets": [
+      185023848,
+      185026920
+    ],
+    "dtype": "F32",
+    "shape": [
+      768
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.dense.biases": {
+    "data_offsets": [
+      216099688,
+      216136552
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      12
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.dense.scales": {
+    "data_offsets": [
+      157277092,
+      157313956
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      12
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.dense.weight": {
+    "data_offsets": [
+      237866856,
+      238161768
+    ],
+    "dtype": "U32",
+    "shape": [
+      768,
+      96
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.key.bias": {
+    "data_offsets": [
+      73748848,
+      73751920
+    ],
+    "dtype": "F32",
+    "shape": [
+      768
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.key.biases": {
+    "data_offsets": [
+      258961080,
+      258997944
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      12
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.key.scales": {
+    "data_offsets": [
+      259802312,
+      259839176
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      12
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.key.weight": {
+    "data_offsets": [
+      74675616,
+      74970528
+    ],
+    "dtype": "U32",
+    "shape": [
+      768,
+      96
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.query.bias": {
+    "data_offsets": [
+      212534120,
+      212537192
+    ],
+    "dtype": "F32",
+    "shape": [
+      768
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.query.biases": {
+    "data_offsets": [
+      142359332,
+      142396196
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      12
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.query.scales": {
+    "data_offsets": [
+      259873544,
+      259910408
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      12
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.query.weight": {
+    "data_offsets": [
+      184723816,
+      185018728
+    ],
+    "dtype": "U32",
+    "shape": [
+      768,
+      96
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.value.bias": {
+    "data_offsets": [
+      216136552,
+      216139624
+    ],
+    "dtype": "F32",
+    "shape": [
+      768
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.value.biases": {
+    "data_offsets": [
+      161997732,
+      162034596
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      12
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.value.scales": {
+    "data_offsets": [
+      174322084,
+      174358948
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      12
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.attention.value.weight": {
+    "data_offsets": [
+      258596536,
+      258891448
+    ],
+    "dtype": "U32",
+    "shape": [
+      768,
+      96
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.ffn.bias": {
+    "data_offsets": [
+      174384548,
+      174392740
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.ffn.biases": {
+    "data_offsets": [
+      258486968,
+      258585272
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048,
+      12
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.ffn.scales": {
+    "data_offsets": [
+      172311460,
+      172409764
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048,
+      12
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.ffn.weight": {
+    "data_offsets": [
+      214256488,
+      215042920
+    ],
+    "dtype": "U32",
+    "shape": [
+      2048,
+      96
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.ffn_output.bias": {
+    "data_offsets": [
+      159043492,
+      159046564
+    ],
+    "dtype": "F32",
+    "shape": [
+      768
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.ffn_output.biases": {
+    "data_offsets": [
+      243883704,
+      243982008
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      32
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.ffn_output.scales": {
+    "data_offsets": [
+      213101416,
+      213199720
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      32
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.ffn_output.weight": {
+    "data_offsets": [
+      171522980,
+      172309412
+    ],
+    "dtype": "U32",
+    "shape": [
+      768,
+      256
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.full_layer_layer_norm.bias": {
+    "data_offsets": [
+      258585272,
+      258588344
+    ],
+    "dtype": "F32",
+    "shape": [
+      768
+    ]
+  },
+  "bert.encoder.albert_layer_groups.0.albert_layers.0.full_layer_layer_norm.weight": {
+    "data_offsets": [
+      282642120,
+      282645192
+    ],
+    "dtype": "F32",
+    "shape": [
+      768
+    ]
+  },
+  "bert.encoder.embedding_hidden_mapping_in.bias": {
+    "data_offsets": [
+      147939744,
+      147942816
+    ],
+    "dtype": "F32",
+    "shape": [
+      768
+    ]
+  },
+  "bert.encoder.embedding_hidden_mapping_in.biases": {
+    "data_offsets": [
+      259008712,
+      259014856
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      2
+    ]
+  },
+  "bert.encoder.embedding_hidden_mapping_in.scales": {
+    "data_offsets": [
+      278676632,
+      278682776
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      2
+    ]
+  },
+  "bert.encoder.embedding_hidden_mapping_in.weight": {
+    "data_offsets": [
+      258891448,
+      258940600
+    ],
+    "dtype": "U32",
+    "shape": [
+      768,
+      16
+    ]
+  },
+  "bert.pooler.bias": {
+    "data_offsets": [
+      39456888,
+      39459960
+    ],
+    "dtype": "F32",
+    "shape": [
+      768
+    ]
+  },
+  "bert.pooler.biases": {
+    "data_offsets": [
+      244810424,
+      244847288
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      12
+    ]
+  },
+  "bert.pooler.scales": {
+    "data_offsets": [
+      27508312,
+      27545176
+    ],
+    "dtype": "F32",
+    "shape": [
+      768,
+      12
+    ]
+  },
+  "bert.pooler.weight": {
+    "data_offsets": [
+      173202852,
+      173497764
+    ],
+    "dtype": "U32",
+    "shape": [
+      768,
+      96
+    ]
+  },
+  "bert_encoder.bias": {
+    "data_offsets": [
+      156903012,
+      156905060
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "bert_encoder.biases": {
+    "data_offsets": [
+      216170344,
+      216194920
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      12
+    ]
+  },
+  "bert_encoder.scales": {
+    "data_offsets": [
+      174358948,
+      174383524
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      12
+    ]
+  },
+  "bert_encoder.weight": {
+    "data_offsets": [
+      193229672,
+      193426280
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      96
+    ]
+  },
+  "decoder.F0_conv.bias": {
+    "data_offsets": [
+      111979760,
+      111979764
+    ],
+    "dtype": "F32",
+    "shape": [
+      1
+    ]
+  },
+  "decoder.F0_conv.weight_g": {
+    "data_offsets": [
+      44551588,
+      44551592
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      1,
+      1
+    ]
+  },
+  "decoder.F0_conv.weight_v": {
+    "data_offsets": [
+      278676620,
+      278676632
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      3,
+      1
+    ]
+  },
+  "decoder.N_conv.bias": {
+    "data_offsets": [
+      179567444,
+      179567448
+    ],
+    "dtype": "F32",
+    "shape": [
+      1
+    ]
+  },
+  "decoder.N_conv.weight_g": {
+    "data_offsets": [
+      87553440,
+      87553444
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      1,
+      1
+    ]
+  },
+  "decoder.N_conv.weight_v": {
+    "data_offsets": [
+      111769540,
+      111769552
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      3,
+      1
+    ]
+  },
+  "decoder.asr_res.0.bias": {
+    "data_offsets": [
+      262557452,
+      262557708
+    ],
+    "dtype": "F32",
+    "shape": [
+      64
+    ]
+  },
+  "decoder.asr_res.0.weight_g": {
+    "data_offsets": [
+      55047232,
+      55047488
+    ],
+    "dtype": "F32",
+    "shape": [
+      64,
+      1,
+      1
+    ]
+  },
+  "decoder.asr_res.0.weight_v": {
+    "data_offsets": [
+      43961764,
+      44092836
+    ],
+    "dtype": "F32",
+    "shape": [
+      64,
+      1,
+      512
+    ]
+  },
+  "decoder.decode.0.conv1.bias": {
+    "data_offsets": [
+      142353188,
+      142357284
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "decoder.decode.0.conv1.weight_g": {
+    "data_offsets": [
+      112177396,
+      112181492
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.0.conv1.weight_v": {
+    "data_offsets": [
+      193426280,
+      206820200
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      3,
+      1090
+    ]
+  },
+  "decoder.decode.0.conv1x1.weight_g": {
+    "data_offsets": [
+      156892772,
+      156896868
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.0.conv1x1.weight_v": {
+    "data_offsets": [
+      114305780,
+      118770420
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1090
+    ]
+  },
+  "decoder.decode.0.conv2.bias": {
+    "data_offsets": [
+      240965816,
+      240969912
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "decoder.decode.0.conv2.weight_g": {
+    "data_offsets": [
+      157261220,
+      157265316
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.0.conv2.weight_v": {
+    "data_offsets": [
+      245896888,
+      258479800
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      3,
+      1024
+    ]
+  },
+  "decoder.decode.0.norm1.fc.bias": {
+    "data_offsets": [
+      183925392,
+      183934112
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180
+    ]
+  },
+  "decoder.decode.0.norm1.fc.biases": {
+    "data_offsets": [
+      57300800,
+      57318240
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180,
+      2
+    ]
+  },
+  "decoder.decode.0.norm1.fc.scales": {
+    "data_offsets": [
+      282623656,
+      282641096
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180,
+      2
+    ]
+  },
+  "decoder.decode.0.norm1.fc.weight": {
+    "data_offsets": [
+      156924004,
+      157063524
+    ],
+    "dtype": "U32",
+    "shape": [
+      2180,
+      16
+    ]
+  },
+  "decoder.decode.0.norm2.fc.bias": {
+    "data_offsets": [
+      111930608,
+      111938800
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048
+    ]
+  },
+  "decoder.decode.0.norm2.fc.biases": {
+    "data_offsets": [
+      111938800,
+      111955184
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048,
+      2
+    ]
+  },
+  "decoder.decode.0.norm2.fc.scales": {
+    "data_offsets": [
+      111955184,
+      111971568
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048,
+      2
+    ]
+  },
+  "decoder.decode.0.norm2.fc.weight": {
+    "data_offsets": [
+      112045300,
+      112176372
+    ],
+    "dtype": "U32",
+    "shape": [
+      2048,
+      16
+    ]
+  },
+  "decoder.decode.1.conv1.bias": {
+    "data_offsets": [
+      111926512,
+      111930608
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "decoder.decode.1.conv1.weight_g": {
+    "data_offsets": [
+      258940600,
+      258944696
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.1.conv1.weight_v": {
+    "data_offsets": [
+      262656140,
+      276050060
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      3,
+      1090
+    ]
+  },
+  "decoder.decode.1.conv1x1.weight_g": {
+    "data_offsets": [
+      111207876,
+      111211972
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.1.conv1x1.weight_v": {
+    "data_offsets": [
+      103594436,
+      108059076
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1090
+    ]
+  },
+  "decoder.decode.1.conv2.bias": {
+    "data_offsets": [
+      156919908,
+      156924004
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "decoder.decode.1.conv2.weight_g": {
+    "data_offsets": [
+      161611172,
+      161615268
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.1.conv2.weight_v": {
+    "data_offsets": [
+      218861416,
+      231444328
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      3,
+      1024
+    ]
+  },
+  "decoder.decode.1.norm1.fc.bias": {
+    "data_offsets": [
+      282614936,
+      282623656
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180
+    ]
+  },
+  "decoder.decode.1.norm1.fc.biases": {
+    "data_offsets": [
+      111769552,
+      111786992
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180,
+      2
+    ]
+  },
+  "decoder.decode.1.norm1.fc.scales": {
+    "data_offsets": [
+      37596760,
+      37614200
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180,
+      2
+    ]
+  },
+  "decoder.decode.1.norm1.fc.weight": {
+    "data_offsets": [
+      111786992,
+      111926512
+    ],
+    "dtype": "U32",
+    "shape": [
+      2180,
+      16
+    ]
+  },
+  "decoder.decode.1.norm2.fc.bias": {
+    "data_offsets": [
+      111216068,
+      111224260
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048
+    ]
+  },
+  "decoder.decode.1.norm2.fc.biases": {
+    "data_offsets": [
+      161974692,
+      161991076
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048,
+      2
+    ]
+  },
+  "decoder.decode.1.norm2.fc.scales": {
+    "data_offsets": [
+      111715780,
+      111732164
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048,
+      2
+    ]
+  },
+  "decoder.decode.1.norm2.fc.weight": {
+    "data_offsets": [
+      31910488,
+      32041560
+    ],
+    "dtype": "U32",
+    "shape": [
+      2048,
+      16
+    ]
+  },
+  "decoder.decode.2.conv1.bias": {
+    "data_offsets": [
+      184714400,
+      184718496
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "decoder.decode.2.conv1.weight_g": {
+    "data_offsets": [
+      103572900,
+      103576996
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.2.conv1.weight_v": {
+    "data_offsets": [
+      87553444,
+      100947364
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      3,
+      1090
+    ]
+  },
+  "decoder.decode.2.conv1x1.weight_g": {
+    "data_offsets": [
+      215044968,
+      215049064
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.2.conv1x1.weight_v": {
+    "data_offsets": [
+      69275504,
+      73740144
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1090
+    ]
+  },
+  "decoder.decode.2.conv2.bias": {
+    "data_offsets": [
+      174317988,
+      174322084
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "decoder.decode.2.conv2.weight_g": {
+    "data_offsets": [
+      179527508,
+      179531604
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.2.conv2.weight_v": {
+    "data_offsets": [
+      74970528,
+      87553440
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      3,
+      1024
+    ]
+  },
+  "decoder.decode.2.norm1.fc.bias": {
+    "data_offsets": [
+      74648944,
+      74657664
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180
+    ]
+  },
+  "decoder.decode.2.norm1.fc.biases": {
+    "data_offsets": [
+      74658176,
+      74675616
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180,
+      2
+    ]
+  },
+  "decoder.decode.2.norm1.fc.scales": {
+    "data_offsets": [
+      174917028,
+      174934468
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180,
+      2
+    ]
+  },
+  "decoder.decode.2.norm1.fc.weight": {
+    "data_offsets": [
+      136920612,
+      137060132
+    ],
+    "dtype": "U32",
+    "shape": [
+      2180,
+      16
+    ]
+  },
+  "decoder.decode.2.norm2.fc.bias": {
+    "data_offsets": [
+      73751920,
+      73760112
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048
+    ]
+  },
+  "decoder.decode.2.norm2.fc.biases": {
+    "data_offsets": [
+      73760112,
+      73776496
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048,
+      2
+    ]
+  },
+  "decoder.decode.2.norm2.fc.scales": {
+    "data_offsets": [
+      55047488,
+      55063872
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048,
+      2
+    ]
+  },
+  "decoder.decode.2.norm2.fc.weight": {
+    "data_offsets": [
+      74517872,
+      74648944
+    ],
+    "dtype": "U32",
+    "shape": [
+      2048,
+      16
+    ]
+  },
+  "decoder.decode.3.conv1.bias": {
+    "data_offsets": [
+      157265316,
+      157267364
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.decode.3.conv1.weight_g": {
+    "data_offsets": [
+      69273456,
+      69275504
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.3.conv1.weight_v": {
+    "data_offsets": [
+      60479344,
+      67176304
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      3,
+      1090
+    ]
+  },
+  "decoder.decode.3.conv1x1.weight_g": {
+    "data_offsets": [
+      184667296,
+      184669344
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.3.conv1x1.weight_v": {
+    "data_offsets": [
+      55063872,
+      57296192
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1090
+    ]
+  },
+  "decoder.decode.3.conv2.bias": {
+    "data_offsets": [
+      57331568,
+      57333616
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.decode.3.conv2.weight_g": {
+    "data_offsets": [
+      142692768,
+      142694816
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.3.conv2.weight_v": {
+    "data_offsets": [
+      57333616,
+      60479344
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      3,
+      512
+    ]
+  },
+  "decoder.decode.3.norm1.fc.bias": {
+    "data_offsets": [
+      57318240,
+      57326960
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180
+    ]
+  },
+  "decoder.decode.3.norm1.fc.biases": {
+    "data_offsets": [
+      103576996,
+      103594436
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180,
+      2
+    ]
+  },
+  "decoder.decode.3.norm1.fc.scales": {
+    "data_offsets": [
+      131445764,
+      131463204
+    ],
+    "dtype": "F32",
+    "shape": [
+      2180,
+      2
+    ]
+  },
+  "decoder.decode.3.norm1.fc.weight": {
+    "data_offsets": [
+      240789432,
+      240928952
+    ],
+    "dtype": "U32",
+    "shape": [
+      2180,
+      16
+    ]
+  },
+  "decoder.decode.3.norm2.fc.bias": {
+    "data_offsets": [
+      218846056,
+      218850152
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "decoder.decode.3.norm2.fc.biases": {
+    "data_offsets": [
+      157106596,
+      157114788
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "decoder.decode.3.norm2.fc.scales": {
+    "data_offsets": [
+      240978104,
+      240986296
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "decoder.decode.3.norm2.fc.weight": {
+    "data_offsets": [
+      158977956,
+      159043492
+    ],
+    "dtype": "U32",
+    "shape": [
+      1024,
+      16
+    ]
+  },
+  "decoder.decode.3.pool.bias": {
+    "data_offsets": [
+      44551592,
+      44555952
+    ],
+    "dtype": "F32",
+    "shape": [
+      1090
+    ]
+  },
+  "decoder.decode.3.pool.weight_g": {
+    "data_offsets": [
+      42088568,
+      42092928
+    ],
+    "dtype": "F32",
+    "shape": [
+      1090,
+      1,
+      1
+    ]
+  },
+  "decoder.decode.3.pool.weight_v": {
+    "data_offsets": [
+      180697944,
+      180711024
+    ],
+    "dtype": "F32",
+    "shape": [
+      1090,
+      3,
+      1
+    ]
+  },
+  "decoder.encode.conv1.bias": {
+    "data_offsets": [
+      131441668,
+      131445764
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "decoder.encode.conv1.weight_g": {
+    "data_offsets": [
+      157268900,
+      157272996
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.encode.conv1.weight_v": {
+    "data_offsets": [
+      185060200,
+      191376232
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      3,
+      514
+    ]
+  },
+  "decoder.encode.conv1x1.weight_g": {
+    "data_offsets": [
+      243983032,
+      243987128
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.encode.conv1x1.weight_v": {
+    "data_offsets": [
+      112183540,
+      114288884
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      514
+    ]
+  },
+  "decoder.encode.conv2.bias": {
+    "data_offsets": [
+      153195620,
+      153199716
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "decoder.encode.conv2.weight_g": {
+    "data_offsets": [
+      240928952,
+      240933048
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      1,
+      1
+    ]
+  },
+  "decoder.encode.conv2.weight_v": {
+    "data_offsets": [
+      118858756,
+      131441668
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      3,
+      1024
+    ]
+  },
+  "decoder.encode.norm1.fc.bias": {
+    "data_offsets": [
+      118770420,
+      118774532
+    ],
+    "dtype": "F32",
+    "shape": [
+      1028
+    ]
+  },
+  "decoder.encode.norm1.fc.biases": {
+    "data_offsets": [
+      180771440,
+      180779664
+    ],
+    "dtype": "F32",
+    "shape": [
+      1028,
+      2
+    ]
+  },
+  "decoder.encode.norm1.fc.scales": {
+    "data_offsets": [
+      142684032,
+      142692256
+    ],
+    "dtype": "F32",
+    "shape": [
+      1028,
+      2
+    ]
+  },
+  "decoder.encode.norm1.fc.weight": {
+    "data_offsets": [
+      118790916,
+      118856708
+    ],
+    "dtype": "U32",
+    "shape": [
+      1028,
+      16
+    ]
+  },
+  "decoder.encode.norm2.fc.bias": {
+    "data_offsets": [
+      111971568,
+      111979760
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048
+    ]
+  },
+  "decoder.encode.norm2.fc.biases": {
+    "data_offsets": [
+      114289396,
+      114305780
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048,
+      2
+    ]
+  },
+  "decoder.encode.norm2.fc.scales": {
+    "data_offsets": [
+      171506596,
+      171522980
+    ],
+    "dtype": "F32",
+    "shape": [
+      2048,
+      2
+    ]
+  },
+  "decoder.encode.norm2.fc.weight": {
+    "data_offsets": [
+      234065768,
+      234196840
+    ],
+    "dtype": "U32",
+    "shape": [
+      2048,
+      16
+    ]
+  },
+  "decoder.generator.conv_post.bias": {
+    "data_offsets": [
+      142485288,
+      142485376
+    ],
+    "dtype": "F32",
+    "shape": [
+      22
+    ]
+  },
+  "decoder.generator.conv_post.weight_g": {
+    "data_offsets": [
+      78848,
+      78936
+    ],
+    "dtype": "F32",
+    "shape": [
+      22,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.conv_post.weight_v": {
+    "data_offsets": [
+      0,
+      78848
+    ],
+    "dtype": "F32",
+    "shape": [
+      22,
+      7,
+      128
+    ]
+  },
+  "decoder.generator.m_source.l_linear.bias": {
+    "data_offsets": [
+      142463780,
+      142463784
+    ],
+    "dtype": "F32",
+    "shape": [
+      1
+    ]
+  },
+  "decoder.generator.m_source.l_linear.weight": {
+    "data_offsets": [
+      43961728,
+      43961764
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      9
+    ]
+  },
+  "decoder.generator.noise_convs.0.bias": {
+    "data_offsets": [
+      43960704,
+      43961728
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_convs.0.weight": {
+    "data_offsets": [
+      161704356,
+      161974692
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      12,
+      22
+    ]
+  },
+  "decoder.generator.noise_convs.1.bias": {
+    "data_offsets": [
+      259000008,
+      259000520
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.noise_convs.1.weight": {
+    "data_offsets": [
+      161690020,
+      161701284
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      22
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.0.fc.bias": {
+    "data_offsets": [
+      262625292,
+      262627340
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.0.fc.biases": {
+    "data_offsets": [
+      258944696,
+      258948792
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.0.fc.scales": {
+    "data_offsets": [
+      262551308,
+      262555404
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.0.fc.weight": {
+    "data_offsets": [
+      111732676,
+      111765444
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.1.fc.bias": {
+    "data_offsets": [
+      32082520,
+      32084568
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.1.fc.biases": {
+    "data_offsets": [
+      32084568,
+      32088664
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.1.fc.scales": {
+    "data_offsets": [
+      57327472,
+      57331568
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.1.fc.weight": {
+    "data_offsets": [
+      43927936,
+      43960704
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.2.fc.bias": {
+    "data_offsets": [
+      100949412,
+      100951460
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.2.fc.biases": {
+    "data_offsets": [
+      31184472,
+      31188568
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.2.fc.scales": {
+    "data_offsets": [
+      73744752,
+      73748848
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain1.2.fc.weight": {
+    "data_offsets": [
+      32041560,
+      32074328
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.0.fc.bias": {
+    "data_offsets": [
+      172309412,
+      172311460
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.0.fc.biases": {
+    "data_offsets": [
+      28558936,
+      28563032
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.0.fc.scales": {
+    "data_offsets": [
+      55041712,
+      55045808
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.0.fc.weight": {
+    "data_offsets": [
+      175705540,
+      175738308
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.1.fc.bias": {
+    "data_offsets": [
+      108060100,
+      108062148
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.1.fc.biases": {
+    "data_offsets": [
+      28500568,
+      28504664
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.1.fc.scales": {
+    "data_offsets": [
+      28504664,
+      28508760
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.1.fc.weight": {
+    "data_offsets": [
+      213068648,
+      213101416
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.2.fc.bias": {
+    "data_offsets": [
+      278672524,
+      278674572
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.2.fc.biases": {
+    "data_offsets": [
+      32078424,
+      32082520
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.2.fc.scales": {
+    "data_offsets": [
+      172409764,
+      172413860
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.0.adain2.2.fc.weight": {
+    "data_offsets": [
+      28465752,
+      28498520
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.0.alpha1.0": {
+    "data_offsets": [
+      262637580,
+      262638604
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.alpha1.1": {
+    "data_offsets": [
+      28541528,
+      28542552
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.alpha1.2": {
+    "data_offsets": [
+      178739028,
+      178740052
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.alpha2.0": {
+    "data_offsets": [
+      28462680,
+      28463704
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.alpha2.1": {
+    "data_offsets": [
+      183944352,
+      183945376
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.alpha2.2": {
+    "data_offsets": [
+      216201576,
+      216202600
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.convs1.0.bias": {
+    "data_offsets": [
+      41360504,
+      41361528
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.0.convs1.0.weight_g": {
+    "data_offsets": [
+      184666272,
+      184667296
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.convs1.0.weight_v": {
+    "data_offsets": [
+      42092928,
+      43927936
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.noise_res.0.convs1.1.bias": {
+    "data_offsets": [
+      156918884,
+      156919908
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.0.convs1.1.weight_g": {
+    "data_offsets": [
+      41350264,
+      41351288
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.convs1.1.weight_v": {
+    "data_offsets": [
+      39505528,
+      41340536
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.noise_res.0.convs1.2.bias": {
+    "data_offsets": [
+      37620344,
+      37621368
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.0.convs1.2.weight_g": {
+    "data_offsets": [
+      174934468,
+      174935492
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.convs1.2.weight_v": {
+    "data_offsets": [
+      37621880,
+      39456888
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.noise_res.0.convs2.0.bias": {
+    "data_offsets": [
+      208591720,
+      208592744
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.0.convs2.0.weight_g": {
+    "data_offsets": [
+      37614200,
+      37615224
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.convs2.0.weight_v": {
+    "data_offsets": [
+      35761752,
+      37596760
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.noise_res.0.convs2.1.bias": {
+    "data_offsets": [
+      35760728,
+      35761752
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.0.convs2.1.weight_g": {
+    "data_offsets": [
+      208590696,
+      208591720
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.convs2.1.weight_v": {
+    "data_offsets": [
+      159046564,
+      160881572
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.noise_res.0.convs2.2.bias": {
+    "data_offsets": [
+      41355384,
+      41356408
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.0.convs2.2.weight_g": {
+    "data_offsets": [
+      33923672,
+      33924696
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.0.convs2.2.weight_v": {
+    "data_offsets": [
+      32088664,
+      33923672
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.0.fc.bias": {
+    "data_offsets": [
+      24874072,
+      24875096
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.0.fc.biases": {
+    "data_offsets": [
+      24875096,
+      24877144
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.0.fc.scales": {
+    "data_offsets": [
+      24878168,
+      24880216
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.0.fc.weight": {
+    "data_offsets": [
+      74499440,
+      74515824
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.1.fc.bias": {
+    "data_offsets": [
+      178727764,
+      178728788
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.1.fc.biases": {
+    "data_offsets": [
+      112181492,
+      112183540
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.1.fc.scales": {
+    "data_offsets": [
+      178728788,
+      178730836
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.1.fc.weight": {
+    "data_offsets": [
+      24857688,
+      24874072
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.2.fc.bias": {
+    "data_offsets": [
+      259801288,
+      259802312
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.2.fc.biases": {
+    "data_offsets": [
+      24837208,
+      24839256
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.2.fc.scales": {
+    "data_offsets": [
+      24839256,
+      24841304
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain1.2.fc.weight": {
+    "data_offsets": [
+      24841304,
+      24857688
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.0.fc.bias": {
+    "data_offsets": [
+      142352164,
+      142353188
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.0.fc.biases": {
+    "data_offsets": [
+      262654092,
+      262656140
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.0.fc.scales": {
+    "data_offsets": [
+      24835160,
+      24837208
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.0.fc.weight": {
+    "data_offsets": [
+      24818776,
+      24835160
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.1.fc.bias": {
+    "data_offsets": [
+      161701284,
+      161702308
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.1.fc.biases": {
+    "data_offsets": [
+      24783960,
+      24786008
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.1.fc.scales": {
+    "data_offsets": [
+      243881656,
+      243883704
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.1.fc.weight": {
+    "data_offsets": [
+      28542552,
+      28558936
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.2.fc.bias": {
+    "data_offsets": [
+      24761944,
+      24762968
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.2.fc.biases": {
+    "data_offsets": [
+      24762968,
+      24765016
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.2.fc.scales": {
+    "data_offsets": [
+      24765528,
+      24767576
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.noise_res.1.adain2.2.fc.weight": {
+    "data_offsets": [
+      24767576,
+      24783960
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.noise_res.1.alpha1.0": {
+    "data_offsets": [
+      156906084,
+      156906596
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.alpha1.1": {
+    "data_offsets": [
+      24761432,
+      24761944
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.alpha1.2": {
+    "data_offsets": [
+      24760920,
+      24761432
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.alpha2.0": {
+    "data_offsets": [
+      24759384,
+      24759896
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.alpha2.1": {
+    "data_offsets": [
+      24758872,
+      24759384
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.alpha2.2": {
+    "data_offsets": [
+      26720344,
+      26720856
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.convs1.0.bias": {
+    "data_offsets": [
+      57296192,
+      57296704
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.noise_res.1.convs1.0.weight_g": {
+    "data_offsets": [
+      133757988,
+      133758500
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.convs1.0.weight_v": {
+    "data_offsets": [
+      27545176,
+      28266072
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.noise_res.1.convs1.1.bias": {
+    "data_offsets": [
+      74657664,
+      74658176
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.noise_res.1.convs1.1.weight_g": {
+    "data_offsets": [
+      27507800,
+      27508312
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.convs1.1.weight_v": {
+    "data_offsets": [
+      41367672,
+      42088568
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.noise_res.1.convs1.2.bias": {
+    "data_offsets": [
+      35759704,
+      35760216
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.noise_res.1.convs1.2.weight_g": {
+    "data_offsets": [
+      26720856,
+      26721368
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.convs1.2.weight_v": {
+    "data_offsets": [
+      31188568,
+      31909464
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.noise_res.1.convs2.0.bias": {
+    "data_offsets": [
+      24884824,
+      24885336
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.noise_res.1.convs2.0.weight_g": {
+    "data_offsets": [
+      216195944,
+      216196456
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.convs2.0.weight_v": {
+    "data_offsets": [
+      160881572,
+      161602468
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.noise_res.1.convs2.1.bias": {
+    "data_offsets": [
+      41348728,
+      41349240
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.noise_res.1.convs2.1.weight_g": {
+    "data_offsets": [
+      24880216,
+      24880728
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.convs2.1.weight_v": {
+    "data_offsets": [
+      155058276,
+      155779172
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.noise_res.1.convs2.2.bias": {
+    "data_offsets": [
+      111732164,
+      111732676
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.noise_res.1.convs2.2.weight_g": {
+    "data_offsets": [
+      161602468,
+      161602980
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.noise_res.1.convs2.2.weight_v": {
+    "data_offsets": [
+      131463204,
+      132184100
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.0.fc.bias": {
+    "data_offsets": [
+      20003416,
+      20005464
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.0.fc.biases": {
+    "data_offsets": [
+      20021848,
+      20025944
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.0.fc.scales": {
+    "data_offsets": [
+      20025944,
+      20030040
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.0.fc.weight": {
+    "data_offsets": [
+      180730480,
+      180763248
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.1.fc.bias": {
+    "data_offsets": [
+      19958360,
+      19960408
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.1.fc.biases": {
+    "data_offsets": [
+      19962456,
+      19966552
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.1.fc.scales": {
+    "data_offsets": [
+      19966552,
+      19970648
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.1.fc.weight": {
+    "data_offsets": [
+      19970648,
+      20003416
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.2.fc.bias": {
+    "data_offsets": [
+      19931736,
+      19933784
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.2.fc.biases": {
+    "data_offsets": [
+      19950168,
+      19954264
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.2.fc.scales": {
+    "data_offsets": [
+      19954264,
+      19958360
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain1.2.fc.weight": {
+    "data_offsets": [
+      111683012,
+      111715780
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.0.fc.bias": {
+    "data_offsets": [
+      258997960,
+      259000008
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.0.fc.biases": {
+    "data_offsets": [
+      17007192,
+      17011288
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.0.fc.scales": {
+    "data_offsets": [
+      17011288,
+      17015384
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.0.fc.weight": {
+    "data_offsets": [
+      19898968,
+      19931736
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.1.fc.bias": {
+    "data_offsets": [
+      16996952,
+      16999000
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.1.fc.biases": {
+    "data_offsets": [
+      16999000,
+      17003096
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.1.fc.scales": {
+    "data_offsets": [
+      17003096,
+      17007192
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.1.fc.weight": {
+    "data_offsets": [
+      240933048,
+      240965816
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.2.fc.bias": {
+    "data_offsets": [
+      16958040,
+      16960088
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.2.fc.biases": {
+    "data_offsets": [
+      24880728,
+      24884824
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.2.fc.scales": {
+    "data_offsets": [
+      16960088,
+      16964184
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.0.adain2.2.fc.weight": {
+    "data_offsets": [
+      16964184,
+      16996952
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.0.alpha1.0": {
+    "data_offsets": [
+      16957016,
+      16958040
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.alpha1.1": {
+    "data_offsets": [
+      276050060,
+      276051084
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.alpha1.2": {
+    "data_offsets": [
+      155044964,
+      155045988
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.alpha2.0": {
+    "data_offsets": [
+      16939608,
+      16940632
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.alpha2.1": {
+    "data_offsets": [
+      16938584,
+      16939608
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.alpha2.2": {
+    "data_offsets": [
+      16935512,
+      16936536
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.convs1.0.bias": {
+    "data_offsets": [
+      22395992,
+      22397016
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.0.convs1.0.weight_g": {
+    "data_offsets": [
+      184718696,
+      184719720
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.convs1.0.weight_v": {
+    "data_offsets": [
+      22397016,
+      23183448
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.0.convs1.1.bias": {
+    "data_offsets": [
+      24759896,
+      24760920
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.0.convs1.1.weight_g": {
+    "data_offsets": [
+      216098664,
+      216099688
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.convs1.1.weight_v": {
+    "data_offsets": [
+      259014856,
+      259801288
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.0.convs1.2.bias": {
+    "data_offsets": [
+      21607512,
+      21608536
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.0.convs1.2.weight_g": {
+    "data_offsets": [
+      22394968,
+      22395992
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.convs1.2.weight_v": {
+    "data_offsets": [
+      21608536,
+      22394968
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.0.convs2.0.bias": {
+    "data_offsets": [
+      21604952,
+      21605976
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.0.convs2.0.weight_g": {
+    "data_offsets": [
+      21605976,
+      21607000
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.convs2.0.weight_v": {
+    "data_offsets": [
+      192443240,
+      193229672
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.0.convs2.1.bias": {
+    "data_offsets": [
+      157129124,
+      157130148
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.0.convs2.1.weight_g": {
+    "data_offsets": [
+      24877144,
+      24878168
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.convs2.1.weight_v": {
+    "data_offsets": [
+      20818520,
+      21604952
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.0.convs2.2.bias": {
+    "data_offsets": [
+      20030040,
+      20031064
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.0.convs2.2.weight_g": {
+    "data_offsets": [
+      20817496,
+      20818520
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.0.convs2.2.weight_v": {
+    "data_offsets": [
+      20031064,
+      20817496
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.0.fc.bias": {
+    "data_offsets": [
+      13202008,
+      13204056
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.0.fc.biases": {
+    "data_offsets": [
+      153201764,
+      153205860
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.0.fc.scales": {
+    "data_offsets": [
+      153205860,
+      153209956
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.0.fc.weight": {
+    "data_offsets": [
+      13204056,
+      13236824
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.1.fc.bias": {
+    "data_offsets": [
+      13166680,
+      13168728
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.1.fc.biases": {
+    "data_offsets": [
+      41351288,
+      41355384
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.1.fc.scales": {
+    "data_offsets": [
+      240986296,
+      240990392
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.1.fc.weight": {
+    "data_offsets": [
+      13169240,
+      13202008
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.2.fc.bias": {
+    "data_offsets": [
+      218850152,
+      218852200
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.2.fc.biases": {
+    "data_offsets": [
+      12699736,
+      12703832
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.2.fc.scales": {
+    "data_offsets": [
+      13162584,
+      13166680
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain1.2.fc.weight": {
+    "data_offsets": [
+      185027432,
+      185060200
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.0.fc.bias": {
+    "data_offsets": [
+      12660312,
+      12662360
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.0.fc.biases": {
+    "data_offsets": [
+      12662360,
+      12666456
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.0.fc.scales": {
+    "data_offsets": [
+      192435048,
+      192439144
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.0.fc.weight": {
+    "data_offsets": [
+      12666456,
+      12699224
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.1.fc.bias": {
+    "data_offsets": [
+      12653144,
+      12655192
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.1.fc.biases": {
+    "data_offsets": [
+      157120932,
+      157125028
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.1.fc.scales": {
+    "data_offsets": [
+      12655192,
+      12659288
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.1.fc.weight": {
+    "data_offsets": [
+      244777656,
+      244810424
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.2.fc.bias": {
+    "data_offsets": [
+      12647000,
+      12649048
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.2.fc.biases": {
+    "data_offsets": [
+      12649048,
+      12653144
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.2.fc.scales": {
+    "data_offsets": [
+      216207720,
+      216211816
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.1.adain2.2.fc.weight": {
+    "data_offsets": [
+      28508760,
+      28541528
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.1.alpha1.0": {
+    "data_offsets": [
+      12645976,
+      12647000
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.alpha1.1": {
+    "data_offsets": [
+      112176372,
+      112177396
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.alpha1.2": {
+    "data_offsets": [
+      12644952,
+      12645976
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.alpha2.0": {
+    "data_offsets": [
+      12643928,
+      12644952
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.alpha2.1": {
+    "data_offsets": [
+      41349240,
+      41350264
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.alpha2.2": {
+    "data_offsets": [
+      12642904,
+      12643928
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.convs1.0.bias": {
+    "data_offsets": [
+      16932440,
+      16933464
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.convs1.0.weight_g": {
+    "data_offsets": [
+      16934488,
+      16935512
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.convs1.0.weight_v": {
+    "data_offsets": [
+      153209956,
+      155044964
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.convs1.1.bias": {
+    "data_offsets": [
+      15095384,
+      15096408
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.convs1.1.weight_g": {
+    "data_offsets": [
+      16931416,
+      16932440
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.convs1.1.weight_v": {
+    "data_offsets": [
+      15096408,
+      16931416
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.convs1.2.bias": {
+    "data_offsets": [
+      132184100,
+      132185124
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.convs1.2.weight_g": {
+    "data_offsets": [
+      15092312,
+      15093336
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.convs1.2.weight_v": {
+    "data_offsets": [
+      240998072,
+      242833080
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.convs2.0.bias": {
+    "data_offsets": [
+      15090264,
+      15091288
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.convs2.0.weight_g": {
+    "data_offsets": [
+      206820200,
+      206821224
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.convs2.0.weight_v": {
+    "data_offsets": [
+      24885336,
+      26720344
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.convs2.1.bias": {
+    "data_offsets": [
+      15089240,
+      15090264
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.convs2.1.weight_g": {
+    "data_offsets": [
+      153199716,
+      153200740
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.convs2.1.weight_v": {
+    "data_offsets": [
+      33924696,
+      35759704
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.convs2.2.bias": {
+    "data_offsets": [
+      13253208,
+      13254232
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.1.convs2.2.weight_g": {
+    "data_offsets": [
+      16933464,
+      16934488
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.1.convs2.2.weight_v": {
+    "data_offsets": [
+      13254232,
+      15089240
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      7,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.0.fc.bias": {
+    "data_offsets": [
+      3909720,
+      3911768
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.0.fc.biases": {
+    "data_offsets": [
+      258948792,
+      258952888
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.0.fc.scales": {
+    "data_offsets": [
+      3911768,
+      3915864
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.0.fc.weight": {
+    "data_offsets": [
+      3949144,
+      3981912
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.1.fc.bias": {
+    "data_offsets": [
+      3864664,
+      3866712
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.1.fc.biases": {
+    "data_offsets": [
+      3866712,
+      3870808
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.1.fc.scales": {
+    "data_offsets": [
+      3872856,
+      3876952
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.1.fc.weight": {
+    "data_offsets": [
+      3876952,
+      3909720
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.2.fc.bias": {
+    "data_offsets": [
+      3858520,
+      3860568
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.2.fc.biases": {
+    "data_offsets": [
+      156898916,
+      156903012
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.2.fc.scales": {
+    "data_offsets": [
+      3860568,
+      3864664
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain1.2.fc.weight": {
+    "data_offsets": [
+      24786008,
+      24818776
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.0.fc.bias": {
+    "data_offsets": [
+      3852376,
+      3854424
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.0.fc.biases": {
+    "data_offsets": [
+      175739332,
+      175743428
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.0.fc.scales": {
+    "data_offsets": [
+      3854424,
+      3858520
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.0.fc.weight": {
+    "data_offsets": [
+      3916376,
+      3949144
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.1.fc.bias": {
+    "data_offsets": [
+      3846232,
+      3848280
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.1.fc.biases": {
+    "data_offsets": [
+      37616248,
+      37620344
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.1.fc.scales": {
+    "data_offsets": [
+      3848280,
+      3852376
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.1.fc.weight": {
+    "data_offsets": [
+      259839176,
+      259871944
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.2.fc.bias": {
+    "data_offsets": [
+      3870808,
+      3872856
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.2.fc.biases": {
+    "data_offsets": [
+      183936160,
+      183940256
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.2.fc.scales": {
+    "data_offsets": [
+      157272996,
+      157277092
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.2.adain2.2.fc.weight": {
+    "data_offsets": [
+      179531604,
+      179564372
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.2.alpha1.0": {
+    "data_offsets": [
+      108059076,
+      108060100
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.alpha1.1": {
+    "data_offsets": [
+      3845208,
+      3846232
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.alpha1.2": {
+    "data_offsets": [
+      258479800,
+      258480824
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.alpha2.0": {
+    "data_offsets": [
+      3844184,
+      3845208
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.alpha2.1": {
+    "data_offsets": [
+      179566420,
+      179567444
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.alpha2.2": {
+    "data_offsets": [
+      245895864,
+      245896888
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      256,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.convs1.0.bias": {
+    "data_offsets": [
+      185018728,
+      185019752
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.convs1.0.weight_g": {
+    "data_offsets": [
+      12641880,
+      12642904
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.convs1.0.weight_v": {
+    "data_offsets": [
+      9758296,
+      12641880
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      11,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.convs1.1.bias": {
+    "data_offsets": [
+      156917860,
+      156918884
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.convs1.1.weight_g": {
+    "data_offsets": [
+      9757272,
+      9758296
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.convs1.1.weight_v": {
+    "data_offsets": [
+      208597864,
+      211481448
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      11,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.convs1.2.bias": {
+    "data_offsets": [
+      12659288,
+      12660312
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.convs1.2.weight_g": {
+    "data_offsets": [
+      9754200,
+      9755224
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.convs1.2.weight_v": {
+    "data_offsets": [
+      6870616,
+      9754200
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      11,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.convs2.0.bias": {
+    "data_offsets": [
+      6868568,
+      6869592
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.convs2.0.weight_g": {
+    "data_offsets": [
+      6869592,
+      6870616
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.convs2.0.weight_v": {
+    "data_offsets": [
+      175776196,
+      178659780
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      11,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.convs2.1.bias": {
+    "data_offsets": [
+      31909464,
+      31910488
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.convs2.1.weight_g": {
+    "data_offsets": [
+      6867544,
+      6868568
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.convs2.1.weight_v": {
+    "data_offsets": [
+      3983960,
+      6867544
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      11,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.convs2.2.bias": {
+    "data_offsets": [
+      216200552,
+      216201576
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.2.convs2.2.weight_g": {
+    "data_offsets": [
+      133758500,
+      133759524
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.2.convs2.2.weight_v": {
+    "data_offsets": [
+      17015384,
+      19898968
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      11,
+      256
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.0.fc.bias": {
+    "data_offsets": [
+      9756248,
+      9757272
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.0.fc.biases": {
+    "data_offsets": [
+      19960408,
+      19962456
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.0.fc.scales": {
+    "data_offsets": [
+      3051096,
+      3053144
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.0.fc.weight": {
+    "data_offsets": [
+      142335780,
+      142352164
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.1.fc.bias": {
+    "data_offsets": [
+      3048024,
+      3049048
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.1.fc.biases": {
+    "data_offsets": [
+      216156008,
+      216158056
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.1.fc.scales": {
+    "data_offsets": [
+      3049048,
+      3051096
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.1.fc.weight": {
+    "data_offsets": [
+      13236824,
+      13253208
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.2.fc.bias": {
+    "data_offsets": [
+      216202600,
+      216203624
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.2.fc.biases": {
+    "data_offsets": [
+      3043928,
+      3045976
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.2.fc.scales": {
+    "data_offsets": [
+      3448920,
+      3450968
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain1.2.fc.weight": {
+    "data_offsets": [
+      175751620,
+      175768004
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.0.fc.bias": {
+    "data_offsets": [
+      3024472,
+      3025496
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.0.fc.biases": {
+    "data_offsets": [
+      3025496,
+      3027544
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.0.fc.scales": {
+    "data_offsets": [
+      258484920,
+      258486968
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.0.fc.weight": {
+    "data_offsets": [
+      3027544,
+      3043928
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.1.fc.bias": {
+    "data_offsets": [
+      142482216,
+      142483240
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.1.fc.biases": {
+    "data_offsets": [
+      3020376,
+      3022424
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.1.fc.scales": {
+    "data_offsets": [
+      3022424,
+      3024472
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.1.fc.weight": {
+    "data_offsets": [
+      155780708,
+      155797092
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.2.fc.bias": {
+    "data_offsets": [
+      243982008,
+      243983032
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.2.fc.biases": {
+    "data_offsets": [
+      3017816,
+      3019864
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.2.fc.scales": {
+    "data_offsets": [
+      262623244,
+      262625292
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.3.adain2.2.fc.weight": {
+    "data_offsets": [
+      180711536,
+      180727920
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.3.alpha1.0": {
+    "data_offsets": [
+      185026920,
+      185027432
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.alpha1.1": {
+    "data_offsets": [
+      3017304,
+      3017816
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.alpha1.2": {
+    "data_offsets": [
+      24765016,
+      24765528
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.alpha2.0": {
+    "data_offsets": [
+      3915864,
+      3916376
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.alpha2.1": {
+    "data_offsets": [
+      2295896,
+      2296408
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.alpha2.2": {
+    "data_offsets": [
+      2295384,
+      2295896
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.convs1.0.bias": {
+    "data_offsets": [
+      240788920,
+      240789432
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.3.convs1.0.weight_g": {
+    "data_offsets": [
+      157101988,
+      157102500
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.convs1.0.weight_v": {
+    "data_offsets": [
+      3647576,
+      3844184
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      3,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.3.convs1.1.bias": {
+    "data_offsets": [
+      208592744,
+      208593256
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.3.convs1.1.weight_g": {
+    "data_offsets": [
+      37621368,
+      37621880
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.convs1.1.weight_v": {
+    "data_offsets": [
+      3450968,
+      3647576
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      3,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.3.convs1.2.bias": {
+    "data_offsets": [
+      3448408,
+      3448920
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.3.convs1.2.weight_g": {
+    "data_offsets": [
+      240997560,
+      240998072
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.convs1.2.weight_v": {
+    "data_offsets": [
+      28266072,
+      28462680
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      3,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.3.convs2.0.bias": {
+    "data_offsets": [
+      3251288,
+      3251800
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.3.convs2.0.weight_g": {
+    "data_offsets": [
+      155779172,
+      155779684
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.convs2.0.weight_v": {
+    "data_offsets": [
+      3251800,
+      3448408
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      3,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.3.convs2.1.bias": {
+    "data_offsets": [
+      3250264,
+      3250776
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.3.convs2.1.weight_g": {
+    "data_offsets": [
+      3250776,
+      3251288
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.convs2.1.weight_v": {
+    "data_offsets": [
+      142487424,
+      142684032
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      3,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.3.convs2.2.bias": {
+    "data_offsets": [
+      3053144,
+      3053656
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.3.convs2.2.weight_g": {
+    "data_offsets": [
+      73740144,
+      73740656
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.3.convs2.2.weight_v": {
+    "data_offsets": [
+      3053656,
+      3250264
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      3,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.0.fc.bias": {
+    "data_offsets": [
+      216097640,
+      216098664
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.0.fc.biases": {
+    "data_offsets": [
+      173144,
+      175192
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.0.fc.scales": {
+    "data_offsets": [
+      175192,
+      177240
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.0.fc.weight": {
+    "data_offsets": [
+      177240,
+      193624
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.1.fc.bias": {
+    "data_offsets": [
+      37615224,
+      37616248
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.1.fc.biases": {
+    "data_offsets": [
+      262635532,
+      262637580
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.1.fc.scales": {
+    "data_offsets": [
+      161995684,
+      161997732
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.1.fc.weight": {
+    "data_offsets": [
+      157314980,
+      157331364
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.2.fc.bias": {
+    "data_offsets": [
+      15091288,
+      15092312
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.2.fc.biases": {
+    "data_offsets": [
+      171096,
+      173144
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.2.fc.scales": {
+    "data_offsets": [
+      28498520,
+      28500568
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain1.2.fc.weight": {
+    "data_offsets": [
+      118774532,
+      118790916
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.0.fc.bias": {
+    "data_offsets": [
+      9755224,
+      9756248
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.0.fc.biases": {
+    "data_offsets": [
+      167000,
+      169048
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.0.fc.scales": {
+    "data_offsets": [
+      169048,
+      171096
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.0.fc.weight": {
+    "data_offsets": [
+      16940632,
+      16957016
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.1.fc.bias": {
+    "data_offsets": [
+      259922696,
+      259923720
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.1.fc.biases": {
+    "data_offsets": [
+      148568,
+      150616
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.1.fc.scales": {
+    "data_offsets": [
+      259927820,
+      259929868
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.1.fc.weight": {
+    "data_offsets": [
+      150616,
+      167000
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.2.fc.bias": {
+    "data_offsets": [
+      157267876,
+      157268900
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.2.fc.biases": {
+    "data_offsets": [
+      282662088,
+      282664136
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.2.fc.scales": {
+    "data_offsets": [
+      215042920,
+      215044968
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.4.adain2.2.fc.weight": {
+    "data_offsets": [
+      20005464,
+      20021848
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.4.alpha1.0": {
+    "data_offsets": [
+      148056,
+      148568
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.alpha1.1": {
+    "data_offsets": [
+      147544,
+      148056
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.alpha1.2": {
+    "data_offsets": [
+      192434536,
+      192435048
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.alpha2.0": {
+    "data_offsets": [
+      35760216,
+      35760728
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.alpha2.1": {
+    "data_offsets": [
+      13168728,
+      13169240
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.alpha2.2": {
+    "data_offsets": [
+      147032,
+      147544
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.convs1.0.bias": {
+    "data_offsets": [
+      142692256,
+      142692768
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.convs1.0.weight_g": {
+    "data_offsets": [
+      2294872,
+      2295384
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.convs1.0.weight_v": {
+    "data_offsets": [
+      1836120,
+      2294872
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      7,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.convs1.1.bias": {
+    "data_offsets": [
+      12699224,
+      12699736
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.convs1.1.weight_g": {
+    "data_offsets": [
+      173202340,
+      173202852
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.convs1.1.weight_v": {
+    "data_offsets": [
+      1375320,
+      1834072
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      7,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.convs1.2.bias": {
+    "data_offsets": [
+      208597352,
+      208597864
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.convs1.2.weight_g": {
+    "data_offsets": [
+      57326960,
+      57327472
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.convs1.2.weight_v": {
+    "data_offsets": [
+      44092836,
+      44551588
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      7,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.convs2.0.bias": {
+    "data_offsets": [
+      1374808,
+      1375320
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.convs2.0.weight_g": {
+    "data_offsets": [
+      180711024,
+      180711536
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.convs2.0.weight_v": {
+    "data_offsets": [
+      111224260,
+      111683012
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      7,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.convs2.1.bias": {
+    "data_offsets": [
+      652888,
+      653400
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.convs2.1.weight_g": {
+    "data_offsets": [
+      653400,
+      653912
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.convs2.1.weight_v": {
+    "data_offsets": [
+      12703832,
+      13162584
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      7,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.convs2.2.bias": {
+    "data_offsets": [
+      193624,
+      194136
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.4.convs2.2.weight_g": {
+    "data_offsets": [
+      21607000,
+      21607512
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.4.convs2.2.weight_v": {
+    "data_offsets": [
+      194136,
+      652888
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      7,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.0.fc.bias": {
+    "data_offsets": [
+      157313956,
+      157314980
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.0.fc.biases": {
+    "data_offsets": [
+      3045976,
+      3048024
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.0.fc.scales": {
+    "data_offsets": [
+      258482872,
+      258484920
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.0.fc.weight": {
+    "data_offsets": [
+      142465832,
+      142482216
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.1.fc.bias": {
+    "data_offsets": [
+      140888,
+      141912
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.1.fc.biases": {
+    "data_offsets": [
+      141912,
+      143960
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.1.fc.scales": {
+    "data_offsets": [
+      262555404,
+      262557452
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.1.fc.weight": {
+    "data_offsets": [
+      19933784,
+      19950168
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.2.fc.bias": {
+    "data_offsets": [
+      137816,
+      138840
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.2.fc.biases": {
+    "data_offsets": [
+      262633484,
+      262635532
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.2.fc.scales": {
+    "data_offsets": [
+      138840,
+      140888
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain1.2.fc.weight": {
+    "data_offsets": [
+      216139624,
+      216156008
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.0.fc.bias": {
+    "data_offsets": [
+      120408,
+      121432
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.0.fc.biases": {
+    "data_offsets": [
+      1834072,
+      1836120
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.0.fc.scales": {
+    "data_offsets": [
+      3981912,
+      3983960
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.0.fc.weight": {
+    "data_offsets": [
+      121432,
+      137816
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.1.fc.bias": {
+    "data_offsets": [
+      100952,
+      101976
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.1.fc.biases": {
+    "data_offsets": [
+      15093336,
+      15095384
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.1.fc.scales": {
+    "data_offsets": [
+      101976,
+      104024
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.1.fc.weight": {
+    "data_offsets": [
+      104024,
+      120408
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.2.fc.bias": {
+    "data_offsets": [
+      81496,
+      82520
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.2.fc.biases": {
+    "data_offsets": [
+      82520,
+      84568
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.2.fc.scales": {
+    "data_offsets": [
+      16936536,
+      16938584
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      2
+    ]
+  },
+  "decoder.generator.resblocks.5.adain2.2.fc.weight": {
+    "data_offsets": [
+      84568,
+      100952
+    ],
+    "dtype": "U32",
+    "shape": [
+      256,
+      16
+    ]
+  },
+  "decoder.generator.resblocks.5.alpha1.0": {
+    "data_offsets": [
+      3019864,
+      3020376
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.alpha1.1": {
+    "data_offsets": [
+      80984,
+      81496
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.alpha1.2": {
+    "data_offsets": [
+      80472,
+      80984
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.alpha2.0": {
+    "data_offsets": [
+      79960,
+      80472
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.alpha2.1": {
+    "data_offsets": [
+      79448,
+      79960
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.alpha2.2": {
+    "data_offsets": [
+      78936,
+      79448
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      128,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.convs1.0.bias": {
+    "data_offsets": [
+      192434024,
+      192434536
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.convs1.0.weight_g": {
+    "data_offsets": [
+      180729968,
+      180730480
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.convs1.0.weight_v": {
+    "data_offsets": [
+      653912,
+      1374808
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.convs1.1.bias": {
+    "data_offsets": [
+      146008,
+      146520
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.convs1.1.weight_g": {
+    "data_offsets": [
+      146520,
+      147032
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.convs1.1.weight_v": {
+    "data_offsets": [
+      2296408,
+      3017304
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.convs1.2.bias": {
+    "data_offsets": [
+      144984,
+      145496
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.convs1.2.weight_g": {
+    "data_offsets": [
+      145496,
+      146008
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.convs1.2.weight_v": {
+    "data_offsets": [
+      183945376,
+      184666272
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.convs2.0.bias": {
+    "data_offsets": [
+      192433512,
+      192434024
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.convs2.0.weight_g": {
+    "data_offsets": [
+      161993124,
+      161993636
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.convs2.0.weight_v": {
+    "data_offsets": [
+      174935492,
+      175656388
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.convs2.1.bias": {
+    "data_offsets": [
+      114288884,
+      114289396
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.convs2.1.weight_g": {
+    "data_offsets": [
+      144472,
+      144984
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.convs2.1.weight_v": {
+    "data_offsets": [
+      73776496,
+      74497392
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.convs2.2.bias": {
+    "data_offsets": [
+      143960,
+      144472
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.resblocks.5.convs2.2.weight_g": {
+    "data_offsets": [
+      157267364,
+      157267876
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.resblocks.5.convs2.2.weight_v": {
+    "data_offsets": [
+      207869800,
+      208590696
+    ],
+    "dtype": "F32",
+    "shape": [
+      128,
+      11,
+      128
+    ]
+  },
+  "decoder.generator.ups.0.bias": {
+    "data_offsets": [
+      24757848,
+      24758872
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "decoder.generator.ups.0.weight_g": {
+    "data_offsets": [
+      118856708,
+      118858756
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.ups.0.weight_v": {
+    "data_offsets": [
+      44555952,
+      55041712
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      20,
+      256
+    ]
+  },
+  "decoder.generator.ups.1.bias": {
+    "data_offsets": [
+      23183448,
+      23183960
+    ],
+    "dtype": "F32",
+    "shape": [
+      128
+    ]
+  },
+  "decoder.generator.ups.1.weight_g": {
+    "data_offsets": [
+      24756824,
+      24757848
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "decoder.generator.ups.1.weight_v": {
+    "data_offsets": [
+      23183960,
+      24756824
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      12,
+      128
+    ]
+  },
+  "predictor.F0.0.conv1.bias": {
+    "data_offsets": [
+      74497392,
+      74499440
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.F0.0.conv1.weight_g": {
+    "data_offsets": [
+      183934112,
+      183936160
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "predictor.F0.0.conv1.weight_v": {
+    "data_offsets": [
+      180779664,
+      183925392
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      3,
+      512
+    ]
+  },
+  "predictor.F0.0.conv2.bias": {
+    "data_offsets": [
+      180727920,
+      180729968
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.F0.0.conv2.weight_g": {
+    "data_offsets": [
+      161702308,
+      161704356
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "predictor.F0.0.conv2.weight_v": {
+    "data_offsets": [
+      108062148,
+      111207876
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      3,
+      512
+    ]
+  },
+  "predictor.F0.0.norm1.fc.bias": {
+    "data_offsets": [
+      258952888,
+      258956984
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.F0.0.norm1.fc.biases": {
+    "data_offsets": [
+      180689752,
+      180697944
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.F0.0.norm1.fc.scales": {
+    "data_offsets": [
+      218853224,
+      218861416
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.F0.0.norm1.fc.weight": {
+    "data_offsets": [
+      142398244,
+      142463780
+    ],
+    "dtype": "U32",
+    "shape": [
+      1024,
+      16
+    ]
+  },
+  "predictor.F0.0.norm2.fc.bias": {
+    "data_offsets": [
+      180620120,
+      180624216
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.F0.0.norm2.fc.biases": {
+    "data_offsets": [
+      180763248,
+      180771440
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.F0.0.norm2.fc.scales": {
+    "data_offsets": [
+      213199720,
+      213207912
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.F0.0.norm2.fc.weight": {
+    "data_offsets": [
+      180624216,
+      180689752
+    ],
+    "dtype": "U32",
+    "shape": [
+      1024,
+      16
+    ]
+  },
+  "predictor.F0.1.conv1.bias": {
+    "data_offsets": [
+      179565396,
+      179566420
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "predictor.F0.1.conv1.weight_g": {
+    "data_offsets": [
+      282641096,
+      282642120
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "predictor.F0.1.conv1.weight_v": {
+    "data_offsets": [
+      132185124,
+      133757988
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      512
+    ]
+  },
+  "predictor.F0.1.conv1x1.weight_g": {
+    "data_offsets": [
+      175656388,
+      175657412
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "predictor.F0.1.conv1x1.weight_v": {
+    "data_offsets": [
+      174392740,
+      174917028
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      512
+    ]
+  },
+  "predictor.F0.1.conv2.bias": {
+    "data_offsets": [
+      178726740,
+      178727764
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "predictor.F0.1.conv2.weight_g": {
+    "data_offsets": [
+      179526484,
+      179527508
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "predictor.F0.1.conv2.weight_v": {
+    "data_offsets": [
+      172413860,
+      173200292
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "predictor.F0.1.norm1.fc.bias": {
+    "data_offsets": [
+      32074328,
+      32078424
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.F0.1.norm1.fc.biases": {
+    "data_offsets": [
+      175743428,
+      175751620
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.F0.1.norm1.fc.scales": {
+    "data_offsets": [
+      156906596,
+      156914788
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.F0.1.norm1.fc.weight": {
+    "data_offsets": [
+      178659780,
+      178725316
+    ],
+    "dtype": "U32",
+    "shape": [
+      1024,
+      16
+    ]
+  },
+  "predictor.F0.1.norm2.fc.bias": {
+    "data_offsets": [
+      175662532,
+      175664580
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.F0.1.norm2.fc.biases": {
+    "data_offsets": [
+      153191524,
+      153195620
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.F0.1.norm2.fc.scales": {
+    "data_offsets": [
+      175668676,
+      175672772
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.F0.1.norm2.fc.weight": {
+    "data_offsets": [
+      175672772,
+      175705540
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "predictor.F0.1.pool.bias": {
+    "data_offsets": [
+      213066600,
+      213068648
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.F0.1.pool.weight_g": {
+    "data_offsets": [
+      156896868,
+      156898916
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "predictor.F0.1.pool.weight_v": {
+    "data_offsets": [
+      262627340,
+      262633484
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      3,
+      1
+    ]
+  },
+  "predictor.F0.2.conv1.bias": {
+    "data_offsets": [
+      216194920,
+      216195944
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "predictor.F0.2.conv1.weight_g": {
+    "data_offsets": [
+      174383524,
+      174384548
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "predictor.F0.2.conv1.weight_v": {
+    "data_offsets": [
+      173530532,
+      174316964
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "predictor.F0.2.conv2.bias": {
+    "data_offsets": [
+      161619364,
+      161620388
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "predictor.F0.2.conv2.weight_g": {
+    "data_offsets": [
+      212537192,
+      212538216
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "predictor.F0.2.conv2.weight_v": {
+    "data_offsets": [
+      178740052,
+      179526484
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "predictor.F0.2.norm1.fc.bias": {
+    "data_offsets": [
+      173200292,
+      173202340
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.F0.2.norm1.fc.biases": {
+    "data_offsets": [
+      240990392,
+      240994488
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.F0.2.norm1.fc.scales": {
+    "data_offsets": [
+      192439144,
+      192443240
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.F0.2.norm1.fc.weight": {
+    "data_offsets": [
+      173497764,
+      173530532
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "predictor.F0.2.norm2.fc.bias": {
+    "data_offsets": [
+      161620388,
+      161622436
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.F0.2.norm2.fc.biases": {
+    "data_offsets": [
+      157065124,
+      157069220
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.F0.2.norm2.fc.scales": {
+    "data_offsets": [
+      175768004,
+      175772100
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.F0.2.norm2.fc.weight": {
+    "data_offsets": [
+      168852388,
+      168885156
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "predictor.F0_proj.bias": {
+    "data_offsets": [
+      259923720,
+      259923724
+    ],
+    "dtype": "F32",
+    "shape": [
+      1
+    ]
+  },
+  "predictor.F0_proj.weight": {
+    "data_offsets": [
+      153200740,
+      153201764
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      1,
+      256
+    ]
+  },
+  "predictor.N.0.conv1.bias": {
+    "data_offsets": [
+      161991076,
+      161993124
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.N.0.conv1.weight_g": {
+    "data_offsets": [
+      167801764,
+      167803812
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "predictor.N.0.conv1.weight_v": {
+    "data_offsets": [
+      164656036,
+      167801764
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      3,
+      512
+    ]
+  },
+  "predictor.N.0.conv2.bias": {
+    "data_offsets": [
+      161687972,
+      161690020
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.N.0.conv2.weight_g": {
+    "data_offsets": [
+      161993636,
+      161995684
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "predictor.N.0.conv2.weight_v": {
+    "data_offsets": [
+      279469208,
+      282614936
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      3,
+      512
+    ]
+  },
+  "predictor.N.0.norm1.fc.bias": {
+    "data_offsets": [
+      191376744,
+      191380840
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.N.0.norm1.fc.biases": {
+    "data_offsets": [
+      161602980,
+      161611172
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.N.0.norm1.fc.scales": {
+    "data_offsets": [
+      282645704,
+      282653896
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.N.0.norm1.fc.weight": {
+    "data_offsets": [
+      161622436,
+      161687972
+    ],
+    "dtype": "U32",
+    "shape": [
+      1024,
+      16
+    ]
+  },
+  "predictor.N.0.norm2.fc.bias": {
+    "data_offsets": [
+      262638604,
+      262642700
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.N.0.norm2.fc.biases": {
+    "data_offsets": [
+      158904228,
+      158912420
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.N.0.norm2.fc.scales": {
+    "data_offsets": [
+      184669344,
+      184677536
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.N.0.norm2.fc.weight": {
+    "data_offsets": [
+      158912420,
+      158977956
+    ],
+    "dtype": "U32",
+    "shape": [
+      1024,
+      16
+    ]
+  },
+  "predictor.N.1.conv1.bias": {
+    "data_offsets": [
+      156891748,
+      156892772
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "predictor.N.1.conv1.weight_g": {
+    "data_offsets": [
+      175661508,
+      175662532
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "predictor.N.1.conv1.weight_v": {
+    "data_offsets": [
+      157331364,
+      158904228
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      512
+    ]
+  },
+  "predictor.N.1.conv1x1.weight_g": {
+    "data_offsets": [
+      179564372,
+      179565396
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "predictor.N.1.conv1x1.weight_v": {
+    "data_offsets": [
+      212538216,
+      213062504
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      512
+    ]
+  },
+  "predictor.N.1.conv2.bias": {
+    "data_offsets": [
+      218852200,
+      218853224
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "predictor.N.1.conv2.weight_g": {
+    "data_offsets": [
+      175738308,
+      175739332
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "predictor.N.1.conv2.weight_v": {
+    "data_offsets": [
+      243987128,
+      244773560
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "predictor.N.1.norm1.fc.bias": {
+    "data_offsets": [
+      157125028,
+      157129124
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.N.1.norm1.fc.biases": {
+    "data_offsets": [
+      240969912,
+      240978104
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.N.1.norm1.fc.scales": {
+    "data_offsets": [
+      136912420,
+      136920612
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.N.1.norm1.fc.weight": {
+    "data_offsets": [
+      157195684,
+      157261220
+    ],
+    "dtype": "U32",
+    "shape": [
+      1024,
+      16
+    ]
+  },
+  "predictor.N.1.norm2.fc.bias": {
+    "data_offsets": [
+      156915812,
+      156917860
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.N.1.norm2.fc.biases": {
+    "data_offsets": [
+      180616024,
+      180620120
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.N.1.norm2.fc.scales": {
+    "data_offsets": [
+      157102500,
+      157106596
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.N.1.norm2.fc.weight": {
+    "data_offsets": [
+      184681632,
+      184714400
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "predictor.N.1.pool.bias": {
+    "data_offsets": [
+      41361528,
+      41363576
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.N.1.pool.weight_g": {
+    "data_offsets": [
+      258480824,
+      258482872
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "predictor.N.1.pool.weight_v": {
+    "data_offsets": [
+      157114788,
+      157120932
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      3,
+      1
+    ]
+  },
+  "predictor.N.2.conv1.bias": {
+    "data_offsets": [
+      174316964,
+      174317988
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "predictor.N.2.conv1.weight_g": {
+    "data_offsets": [
+      156914788,
+      156915812
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "predictor.N.2.conv1.weight_v": {
+    "data_offsets": [
+      278682776,
+      279469208
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "predictor.N.2.conv2.bias": {
+    "data_offsets": [
+      155833956,
+      155834980
+    ],
+    "dtype": "F32",
+    "shape": [
+      256
+    ]
+  },
+  "predictor.N.2.conv2.weight_g": {
+    "data_offsets": [
+      156905060,
+      156906084
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      1,
+      1
+    ]
+  },
+  "predictor.N.2.conv2.weight_v": {
+    "data_offsets": [
+      26721368,
+      27507800
+    ],
+    "dtype": "F32",
+    "shape": [
+      256,
+      3,
+      256
+    ]
+  },
+  "predictor.N.2.norm1.fc.bias": {
+    "data_offsets": [
+      155056228,
+      155058276
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.N.2.norm1.fc.biases": {
+    "data_offsets": [
+      161615268,
+      161619364
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.N.2.norm1.fc.scales": {
+    "data_offsets": [
+      155797092,
+      155801188
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.N.2.norm1.fc.weight": {
+    "data_offsets": [
+      155801188,
+      155833956
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "predictor.N.2.norm2.fc.bias": {
+    "data_offsets": [
+      155045988,
+      155048036
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "predictor.N.2.norm2.fc.biases": {
+    "data_offsets": [
+      155048036,
+      155052132
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.N.2.norm2.fc.scales": {
+    "data_offsets": [
+      155052132,
+      155056228
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      2
+    ]
+  },
+  "predictor.N.2.norm2.fc.weight": {
+    "data_offsets": [
+      157069220,
+      157101988
+    ],
+    "dtype": "U32",
+    "shape": [
+      512,
+      16
+    ]
+  },
+  "predictor.N_proj.bias": {
+    "data_offsets": [
+      153191392,
+      153191396
+    ],
+    "dtype": "F32",
+    "shape": [
+      1
+    ]
+  },
+  "predictor.N_proj.weight": {
+    "data_offsets": [
+      155779684,
+      155780708
+    ],
+    "dtype": "F32",
+    "shape": [
+      1,
+      1,
+      256
+    ]
+  },
+  "predictor.duration_proj.linear_layer.bias": {
+    "data_offsets": [
+      184718496,
+      184718696
+    ],
+    "dtype": "F32",
+    "shape": [
+      50
+    ]
+  },
+  "predictor.duration_proj.linear_layer.biases": {
+    "data_offsets": [
+      157063524,
+      157065124
+    ],
+    "dtype": "F32",
+    "shape": [
+      50,
+      8
+    ]
+  },
+  "predictor.duration_proj.linear_layer.scales": {
+    "data_offsets": [
+      259871944,
+      259873544
+    ],
+    "dtype": "F32",
+    "shape": [
+      50,
+      8
+    ]
+  },
+  "predictor.duration_proj.linear_layer.weight": {
+    "data_offsets": [
+      216211816,
+      216224616
+    ],
+    "dtype": "U32",
+    "shape": [
+      50,
+      64
+    ]
+  },
+  "predictor.lstm.Wh_backward": {
+    "data_offsets": [
+      215049064,
+      216097640
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "predictor.lstm.Wh_forward": {
+    "data_offsets": [
+      191380840,
+      192429416
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "predictor.lstm.Wx_backward": {
+    "data_offsets": [
+      168885156,
+      171506596
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      640
+    ]
+  },
+  "predictor.lstm.Wx_forward": {
+    "data_offsets": [
+      100951460,
+      103572900
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      640
+    ]
+  },
+  "predictor.lstm.bias_hh_backward": {
+    "data_offsets": [
+      259918600,
+      259922696
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.lstm.bias_hh_forward": {
+    "data_offsets": [
+      258956984,
+      258961080
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.lstm.bias_ih_backward": {
+    "data_offsets": [
+      185019752,
+      185023848
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.lstm.bias_ih_forward": {
+    "data_offsets": [
+      184677536,
+      184681632
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.shared.Wh_backward": {
+    "data_offsets": [
+      211481448,
+      212530024
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "predictor.shared.Wh_forward": {
+    "data_offsets": [
+      155834980,
+      156883556
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "predictor.shared.Wx_backward": {
+    "data_offsets": [
+      28563032,
+      31184472
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      640
+    ]
+  },
+  "predictor.shared.Wx_forward": {
+    "data_offsets": [
+      259929868,
+      262551308
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      640
+    ]
+  },
+  "predictor.shared.bias_hh_backward": {
+    "data_offsets": [
+      111211972,
+      111216068
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.shared.bias_hh_forward": {
+    "data_offsets": [
+      175657412,
+      175661508
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.shared.bias_ih_backward": {
+    "data_offsets": [
+      183940256,
+      183944352
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.shared.bias_ih_forward": {
+    "data_offsets": [
+      73740656,
+      73744752
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.0.Wh_backward": {
+    "data_offsets": [
+      244847288,
+      245895864
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "predictor.text_encoder.lstms.0.Wh_forward": {
+    "data_offsets": [
+      236818280,
+      237866856
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "predictor.text_encoder.lstms.0.Wx_backward": {
+    "data_offsets": [
+      231444328,
+      234065768
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      640
+    ]
+  },
+  "predictor.text_encoder.lstms.0.Wx_forward": {
+    "data_offsets": [
+      216224616,
+      218846056
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      640
+    ]
+  },
+  "predictor.text_encoder.lstms.0.bias_hh_backward": {
+    "data_offsets": [
+      216196456,
+      216200552
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.0.bias_hh_forward": {
+    "data_offsets": [
+      184719720,
+      184723816
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.0.bias_ih_backward": {
+    "data_offsets": [
+      111765444,
+      111769540
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.0.bias_ih_forward": {
+    "data_offsets": [
+      282664136,
+      282668232
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.1.fc.bias": {
+    "data_offsets": [
+      244773560,
+      244777656
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.1.fc.biases": {
+    "data_offsets": [
+      178730836,
+      178739028
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.text_encoder.lstms.1.fc.scales": {
+    "data_offsets": [
+      216158056,
+      216166248
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.text_encoder.lstms.1.fc.weight": {
+    "data_offsets": [
+      157130148,
+      157195684
+    ],
+    "dtype": "U32",
+    "shape": [
+      1024,
+      16
+    ]
+  },
+  "predictor.text_encoder.lstms.2.Wh_backward": {
+    "data_offsets": [
+      213207912,
+      214256488
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "predictor.text_encoder.lstms.2.Wh_forward": {
+    "data_offsets": [
+      179567448,
+      180616024
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "predictor.text_encoder.lstms.2.Wx_backward": {
+    "data_offsets": [
+      276051084,
+      278672524
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      640
+    ]
+  },
+  "predictor.text_encoder.lstms.2.Wx_forward": {
+    "data_offsets": [
+      238167464,
+      240788904
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      640
+    ]
+  },
+  "predictor.text_encoder.lstms.2.bias_hh_backward": {
+    "data_offsets": [
+      192429416,
+      192433512
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.2.bias_hh_forward": {
+    "data_offsets": [
+      216203624,
+      216207720
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.2.bias_ih_backward": {
+    "data_offsets": [
+      41356408,
+      41360504
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.2.bias_ih_forward": {
+    "data_offsets": [
+      216166248,
+      216170344
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.3.fc.bias": {
+    "data_offsets": [
+      213062504,
+      213066600
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.3.fc.biases": {
+    "data_offsets": [
+      282653896,
+      282662088
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.text_encoder.lstms.3.fc.scales": {
+    "data_offsets": [
+      41340536,
+      41348728
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.text_encoder.lstms.3.fc.weight": {
+    "data_offsets": [
+      111979764,
+      112045300
+    ],
+    "dtype": "U32",
+    "shape": [
+      1024,
+      16
+    ]
+  },
+  "predictor.text_encoder.lstms.4.Wh_backward": {
+    "data_offsets": [
+      206821224,
+      207869800
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "predictor.text_encoder.lstms.4.Wh_forward": {
+    "data_offsets": [
+      167803812,
+      168852388
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "predictor.text_encoder.lstms.4.Wx_backward": {
+    "data_offsets": [
+      234196840,
+      236818280
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      640
+    ]
+  },
+  "predictor.text_encoder.lstms.4.Wx_forward": {
+    "data_offsets": [
+      162034596,
+      164656036
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      640
+    ]
+  },
+  "predictor.text_encoder.lstms.4.bias_hh_backward": {
+    "data_offsets": [
+      258592440,
+      258596536
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.4.bias_hh_forward": {
+    "data_offsets": [
+      57296704,
+      57300800
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.4.bias_ih_backward": {
+    "data_offsets": [
+      208593256,
+      208597352
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.4.bias_ih_forward": {
+    "data_offsets": [
+      175664580,
+      175668676
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.5.fc.bias": {
+    "data_offsets": [
+      258588344,
+      258592440
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "predictor.text_encoder.lstms.5.fc.biases": {
+    "data_offsets": [
+      156883556,
+      156891748
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.text_encoder.lstms.5.fc.scales": {
+    "data_offsets": [
+      259000520,
+      259008712
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      2
+    ]
+  },
+  "predictor.text_encoder.lstms.5.fc.weight": {
+    "data_offsets": [
+      262557708,
+      262623244
+    ],
+    "dtype": "U32",
+    "shape": [
+      1024,
+      16
+    ]
+  },
+  "text_encoder.cnn.0.0.bias": {
+    "data_offsets": [
+      142694816,
+      142696864
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "text_encoder.cnn.0.0.weight_g": {
+    "data_offsets": [
+      100947364,
+      100949412
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "text_encoder.cnn.0.0.weight_v": {
+    "data_offsets": [
+      142696864,
+      147939744
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      5,
+      512
+    ]
+  },
+  "text_encoder.cnn.0.1.bias": {
+    "data_offsets": [
+      142485376,
+      142487424
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "text_encoder.cnn.0.1.weight": {
+    "data_offsets": [
+      28463704,
+      28465752
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "text_encoder.cnn.1.0.bias": {
+    "data_offsets": [
+      142483240,
+      142485288
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "text_encoder.cnn.1.0.weight_g": {
+    "data_offsets": [
+      74515824,
+      74517872
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "text_encoder.cnn.1.0.weight_v": {
+    "data_offsets": [
+      147942816,
+      153185696
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      5,
+      512
+    ]
+  },
+  "text_encoder.cnn.1.1.bias": {
+    "data_offsets": [
+      142357284,
+      142359332
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "text_encoder.cnn.1.1.weight": {
+    "data_offsets": [
+      142396196,
+      142398244
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "text_encoder.cnn.2.0.bias": {
+    "data_offsets": [
+      278674572,
+      278676620
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "text_encoder.cnn.2.0.weight_g": {
+    "data_offsets": [
+      142463784,
+      142465832
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      1,
+      1
+    ]
+  },
+  "text_encoder.cnn.2.0.weight_v": {
+    "data_offsets": [
+      137092900,
+      142335780
+    ],
+    "dtype": "F32",
+    "shape": [
+      512,
+      5,
+      512
+    ]
+  },
+  "text_encoder.cnn.2.1.bias": {
+    "data_offsets": [
+      136908324,
+      136910372
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "text_encoder.cnn.2.1.weight": {
+    "data_offsets": [
+      136910372,
+      136912420
+    ],
+    "dtype": "F32",
+    "shape": [
+      512
+    ]
+  },
+  "text_encoder.embedding.biases": {
+    "data_offsets": [
+      153185696,
+      153191392
+    ],
+    "dtype": "F32",
+    "shape": [
+      178,
+      8
+    ]
+  },
+  "text_encoder.embedding.scales": {
+    "data_offsets": [
+      238161768,
+      238167464
+    ],
+    "dtype": "F32",
+    "shape": [
+      178,
+      8
+    ]
+  },
+  "text_encoder.embedding.weight": {
+    "data_offsets": [
+      39459960,
+      39505528
+    ],
+    "dtype": "U32",
+    "shape": [
+      178,
+      64
+    ]
+  },
+  "text_encoder.lstm.Wh_backward": {
+    "data_offsets": [
+      133759524,
+      134808100
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "text_encoder.lstm.Wh_forward": {
+    "data_offsets": [
+      242833080,
+      243881656
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      256
+    ]
+  },
+  "text_encoder.lstm.Wx_backward": {
+    "data_offsets": [
+      134811172,
+      136908324
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      512
+    ]
+  },
+  "text_encoder.lstm.Wx_forward": {
+    "data_offsets": [
+      67176304,
+      69273456
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024,
+      512
+    ]
+  },
+  "text_encoder.lstm.bias_hh_backward": {
+    "data_offsets": [
+      175772100,
+      175776196
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "text_encoder.lstm.bias_hh_forward": {
+    "data_offsets": [
+      212530024,
+      212534120
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "text_encoder.lstm.bias_ih_backward": {
+    "data_offsets": [
+      41363576,
+      41367672
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  },
+  "text_encoder.lstm.bias_ih_forward": {
+    "data_offsets": [
+      259914504,
+      259918600
+    ],
+    "dtype": "F32",
+    "shape": [
+      1024
+    ]
+  }
+}

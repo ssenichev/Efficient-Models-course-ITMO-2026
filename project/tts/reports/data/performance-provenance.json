@@ -1,0 +1,319 @@
+{
+  "sourceSnapshotScope": "Working-tree files at collection, not a binary build receipt; measured binary hashes are in performance-build-info.json",
+  "indexes": {
+    "artifacts/performance-v2-mac/index.json": [
+      {
+        "preset": "mlx-bf16",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:20:47.427691+00:00",
+        "finishedAt": "2026-12-04T13:23:44.896284+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/mlx-bf16-00.log",
+        "report": "artifacts/native-mac/2026-12-04T13-20-47Z-DD779F/results.json"
+      },
+      {
+        "preset": "et-fp32",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:23:54.907156+00:00",
+        "finishedAt": "2026-12-04T13:28:24.928289+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/et-fp32-01.log",
+        "report": "artifacts/native-mac/2026-12-04T13-23-55Z-B8FE4B/results.json"
+      },
+      {
+        "preset": "mlx-fp16",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:28:34.939483+00:00",
+        "finishedAt": "2026-12-04T13:31:54.407469+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/mlx-fp16-02.log",
+        "report": "artifacts/native-mac/2026-12-04T13-28-35Z-6D68CC/results.json"
+      },
+      {
+        "preset": "et-int8",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:32:04.418356+00:00",
+        "finishedAt": "2026-12-04T13:36:08.488499+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/et-int8-03.log",
+        "report": "artifacts/native-mac/2026-12-04T13-32-04Z-D1763E/results.json"
+      },
+      {
+        "preset": "mlx-8bit",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:36:18.499535+00:00",
+        "finishedAt": "2026-12-04T13:39:19.762443+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/mlx-8bit-04.log",
+        "report": "artifacts/native-mac/2026-12-04T13-36-18Z-7E3610/results.json"
+      },
+      {
+        "preset": "mlx-4bit",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:39:29.768871+00:00",
+        "finishedAt": "2026-12-04T13:42:34.952968+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/mlx-4bit-05.log",
+        "report": "artifacts/native-mac/2026-12-04T13-39-29Z-377538/results.json"
+      }
+    ],
+    "artifacts/performance-v1-ios/index.json": [
+      {
+        "preset": "mlx-bf16",
+        "platform": "ios",
+        "startedAt": "2026-12-04T12:51:12.675784+00:00",
+        "finishedAt": "2026-12-04T12:51:23.153386+00:00",
+        "exitCode": 1,
+        "log": "artifacts/performance-v1-ios/mlx-bf16-00.log",
+        "report": null
+      },
+      {
+        "preset": "et-fp32",
+        "platform": "ios",
+        "startedAt": "2026-12-04T12:51:53.161861+00:00",
+        "finishedAt": "2026-12-04T12:52:03.543084+00:00",
+        "exitCode": 1,
+        "log": "artifacts/performance-v1-ios/et-fp32-01.log",
+        "report": null
+      },
+      {
+        "preset": "mlx-bf16",
+        "platform": "ios",
+        "startedAt": "2026-12-04T13:14:42.006914+00:00",
+        "finishedAt": "2026-12-04T13:21:25.065355+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/mlx-bf16-02.log",
+        "report": "artifacts/native-ios/2026-12-04T13-14-42Z-DE4E7D/results.json"
+      },
+      {
+        "preset": "et-fp32",
+        "platform": "ios",
+        "startedAt": "2026-12-04T13:21:35.072366+00:00",
+        "finishedAt": "2026-12-04T13:32:47.185348+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/et-fp32-03.log",
+        "report": "artifacts/native-ios/2026-12-04T13-21-35Z-DCD0F2/results.json"
+      },
+      {
+        "preset": "mlx-fp16",
+        "platform": "ios",
+        "startedAt": "2026-12-04T13:32:57.196315+00:00",
+        "finishedAt": "2026-12-04T13:42:37.243379+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/mlx-fp16-04.log",
+        "report": "artifacts/native-ios/2026-12-04T13-32-57Z-FC42F2/results.json"
+      },
+      {
+        "preset": "et-int8",
+        "platform": "ios",
+        "startedAt": "2026-12-04T13:42:47.249263+00:00",
+        "finishedAt": "2026-12-04T13:54:49.365683+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/et-int8-05.log",
+        "report": "artifacts/native-ios/2026-12-04T13-42-47Z-7D6285/results.json"
+      },
+      {
+        "preset": "mlx-8bit",
+        "platform": "ios",
+        "startedAt": "2026-12-04T13:54:59.376641+00:00",
+        "finishedAt": "2026-12-04T14:05:06.550010+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/mlx-8bit-06.log",
+        "report": "artifacts/native-ios/2026-12-04T13-54-59Z-BBCA6F/results.json"
+      },
+      {
+        "preset": "mlx-4bit",
+        "platform": "ios",
+        "startedAt": "2026-12-04T14:05:16.560944+00:00",
+        "finishedAt": "2026-12-04T14:17:13.925398+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/mlx-4bit-07.log",
+        "report": "artifacts/native-ios/2026-12-04T14-05-16Z-728257/results.json"
+      }
+    ]
+  },
+  "reports": [
+    {
+      "file": "mac-mlx-bf16.json",
+      "sessionID": "2026-12-04T13-20-47Z-DD779F",
+      "sha256": "67079a52011211426776ebee4492c81c3c28196a4774a08517bd146340bc8115",
+      "job": {
+        "preset": "mlx-bf16",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:20:47.427691+00:00",
+        "finishedAt": "2026-12-04T13:23:44.896284+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/mlx-bf16-00.log",
+        "report": "artifacts/native-mac/2026-12-04T13-20-47Z-DD779F/results.json"
+      }
+    },
+    {
+      "file": "mac-et-fp32.json",
+      "sessionID": "2026-12-04T13-23-55Z-B8FE4B",
+      "sha256": "04844dd453ee60f3a05d320ff71cc3b486dff83439e6bf76e6ce4d12fb94fc54",
+      "job": {
+        "preset": "et-fp32",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:23:54.907156+00:00",
+        "finishedAt": "2026-12-04T13:28:24.928289+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/et-fp32-01.log",
+        "report": "artifacts/native-mac/2026-12-04T13-23-55Z-B8FE4B/results.json"
+      }
+    },
+    {
+      "file": "mac-mlx-fp16.json",
+      "sessionID": "2026-12-04T13-28-35Z-6D68CC",
+      "sha256": "7354a1c31f5f58f9bf012ee137a24c807103f66cbfc11dd803f29b95d392a306",
+      "job": {
+        "preset": "mlx-fp16",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:28:34.939483+00:00",
+        "finishedAt": "2026-12-04T13:31:54.407469+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/mlx-fp16-02.log",
+        "report": "artifacts/native-mac/2026-12-04T13-28-35Z-6D68CC/results.json"
+      }
+    },
+    {
+      "file": "mac-et-int8.json",
+      "sessionID": "2026-12-04T13-32-04Z-D1763E",
+      "sha256": "95b2814643e7f59486574583c397eaa0245049141104b7e05a7094223dc2c158",
+      "job": {
+        "preset": "et-int8",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:32:04.418356+00:00",
+        "finishedAt": "2026-12-04T13:36:08.488499+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/et-int8-03.log",
+        "report": "artifacts/native-mac/2026-12-04T13-32-04Z-D1763E/results.json"
+      }
+    },
+    {
+      "file": "mac-mlx-8bit.json",
+      "sessionID": "2026-12-04T13-36-18Z-7E3610",
+      "sha256": "4f7d416d12bb8373fc1331203540d6bde3a797361e1c67929b707b7fecac2d71",
+      "job": {
+        "preset": "mlx-8bit",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:36:18.499535+00:00",
+        "finishedAt": "2026-12-04T13:39:19.762443+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/mlx-8bit-04.log",
+        "report": "artifacts/native-mac/2026-12-04T13-36-18Z-7E3610/results.json"
+      }
+    },
+    {
+      "file": "mac-mlx-4bit.json",
+      "sessionID": "2026-12-04T13-39-29Z-377538",
+      "sha256": "922941193dd0007e099648e6ab9d2f697f19ce97c6935c876cb2179e1036fc75",
+      "job": {
+        "preset": "mlx-4bit",
+        "platform": "mac",
+        "startedAt": "2026-12-04T13:39:29.768871+00:00",
+        "finishedAt": "2026-12-04T13:42:34.952968+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v2-mac/mlx-4bit-05.log",
+        "report": "artifacts/native-mac/2026-12-04T13-39-29Z-377538/results.json"
+      }
+    },
+    {
+      "file": "ios-mlx-bf16.json",
+      "sessionID": "2026-12-04T13-14-42Z-DE4E7D",
+      "sha256": "00a7fb853d82dc1b268ebbbd369470f2bdd8fcfe01ea3b0f9328c25c68162f26",
+      "job": {
+        "preset": "mlx-bf16",
+        "platform": "ios",
+        "startedAt": "2026-12-04T13:14:42.006914+00:00",
+        "finishedAt": "2026-12-04T13:21:25.065355+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/mlx-bf16-02.log",
+        "report": "artifacts/native-ios/2026-12-04T13-14-42Z-DE4E7D/results.json"
+      }
+    },
+    {
+      "file": "ios-et-fp32.json",
+      "sessionID": "2026-12-04T13-21-35Z-DCD0F2",
+      "sha256": "48a720c83fe10452d0abe4da1855f2f724d14c80e5099258499920a4f6dbeb8c",
+      "job": {
+        "preset": "et-fp32",
+        "platform": "ios",
+        "startedAt": "2026-12-04T13:21:35.072366+00:00",
+        "finishedAt": "2026-12-04T13:32:47.185348+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/et-fp32-03.log",
+        "report": "artifacts/native-ios/2026-12-04T13-21-35Z-DCD0F2/results.json"
+      }
+    },
+    {
+      "file": "ios-mlx-fp16.json",
+      "sessionID": "2026-12-04T13-32-57Z-FC42F2",
+      "sha256": "949b313eb30bc4dca0c27675aa6030c653da5ffeed10a665f0a6e6930792fc68",
+      "job": {
+        "preset": "mlx-fp16",
+        "platform": "ios",
+        "startedAt": "2026-12-04T13:32:57.196315+00:00",
+        "finishedAt": "2026-12-04T13:42:37.243379+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/mlx-fp16-04.log",
+        "report": "artifacts/native-ios/2026-12-04T13-32-57Z-FC42F2/results.json"
+      }
+    },
+    {
+      "file": "ios-et-int8.json",
+      "sessionID": "2026-12-04T13-42-47Z-7D6285",
+      "sha256": "81762a0e8d3d0d1f7c133478b33d8368d791ac75d2ea1f8a9fcaec9eeb2c5356",
+      "job": {
+        "preset": "et-int8",
+        "platform": "ios",
+        "startedAt": "2026-12-04T13:42:47.249263+00:00",
+        "finishedAt": "2026-12-04T13:54:49.365683+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/et-int8-05.log",
+        "report": "artifacts/native-ios/2026-12-04T13-42-47Z-7D6285/results.json"
+      }
+    },
+    {
+      "file": "ios-mlx-8bit.json",
+      "sessionID": "2026-12-04T13-54-59Z-BBCA6F",
+      "sha256": "d4e942ff5821fb7b274e8a666a31c015ea1638be5c21b77dd50feb21287bc1f5",
+      "job": {
+        "preset": "mlx-8bit",
+        "platform": "ios",
+        "startedAt": "2026-12-04T13:54:59.376641+00:00",
+        "finishedAt": "2026-12-04T14:05:06.550010+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/mlx-8bit-06.log",
+        "report": "artifacts/native-ios/2026-12-04T13-54-59Z-BBCA6F/results.json"
+      }
+    },
+    {
+      "file": "ios-mlx-4bit.json",
+      "sessionID": "2026-12-04T14-05-16Z-728257",
+      "sha256": "4efa22f97be37bf0e5a183f9cb8a287b2db5d76dde7a05e9001d2d7a30dced38",
+      "job": {
+        "preset": "mlx-4bit",
+        "platform": "ios",
+        "startedAt": "2026-12-04T14:05:16.560944+00:00",
+        "finishedAt": "2026-12-04T14:17:13.925398+00:00",
+        "exitCode": 0,
+        "log": "artifacts/performance-v1-ios/mlx-4bit-07.log",
+        "report": "artifacts/native-ios/2026-12-04T14-05-16Z-728257/results.json"
+      }
+    }
+  ],
+  "sourceSHA256": {
+    "apple/VoiceLab/BenchmarkLaunch.swift": "cbec2c9604a115430627bbb7e30fc3e9b96d47dd23af3a489ee9a3dff9dcbcf7",
+    "apple/VoiceLab/ContentView.swift": "e0b132335b9c1822dff3e00ec94dfbf4d9a914a318dcc0495c348cf48f78c7c5",
+    "apple/VoiceLab/ETKokoro.swift": "254034ddfd7f8c77502bdc4798089e8250cfd0a0fa7921dc11d5b55b6c370513",
+    "apple/VoiceLab/Experiment.swift": "7db01fbab08bcbbc070e53adac40fa0a9e8acd5317525fb4ecd544881fae0c90",
+    "apple/VoiceLab/PerformanceStats.swift": "a5d0cb010d623b0a39e2f8db1665ef559310613c548d309b3fd59f9187e501f5",
+    "apple/VoiceLab/ReportStore.swift": "0abc529013341dc0900d4e11c5bc1472bc57eb36bbd0bb2e67e83915f9990064",
+    "apple/VoiceLab/SpeechEngine.swift": "6cd7b93dcc69546662fb2cd2e3532bb3a0463a5a4b956240b2e51c187b2ad765",
+    "apple/VoiceLab/VoiceController.swift": "09156d245ead439336c47fec7be77586742eea6f9a3c30a7fbf74e7bf8522d1f",
+    "apple/VoiceLab/VoiceLabApp.swift": "4d8660d090821683ae8bdc97237987dddc02d4596cef6586d5ee26d3934f4c56",
+    "apple/project.yml": "1c900676ae0867657c71bd8b4703f64d691e1af36c5c989f738c9500a18b82d8",
+    "apple/Dependencies/Package.resolved": "64725c7dfb7672df7e22d391a71121ddce685573a637a98a9b1b074a84bf8bb1",
+    "data/performance_prompts.json": "9c74aa629a1838fbea4c05be9fda267fb55defed6696294f673715234bb32b14"
+  }
+}

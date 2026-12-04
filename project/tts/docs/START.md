@@ -1,29 +1,21 @@
 # Запуск VoiceLab на Mac и iPhone
 
-Mac и физический iPhone уже проверены: получены реальные WAV/JSON/CSV.
-Инструкции ниже позволяют повторить запуск с нуля. Batch original/8-bit на Mac
-и 8-bit на iPhone уже получены. При наличии времени полезно повторить оба Mac
-checkpoint ещё 2–3 раза с теми же шестью фразами.
-Разбор имеющихся результатов: [LOCAL_ANALYSIS.md](../reports/LOCAL_ANALYSIS.md).
+Основной сценарий — локальная английская TTS Kokoro-82M. Один app содержит
+MLX F32 / F16 / mixed W8 / mixed W4 и ExecuTorch FP32 / mixed INT8.
+Актуальные измерения и ограничения: [PERFORMANCE.md](PERFORMANCE.md),
+[отчёт](../reports/PERFORMANCE_RESULTS.md). Ранние сессии из 6 фраз сохранены
+отдельно; для нового benchmark используется корпус из 90 текстов.
 
-На Mac используйте **«Сохранить результаты в папку…»**: выбрать, например,
-Downloads, затем «Сохранить сюда». В выбранном месте появится папка
-`VoiceLab-<session>` с `results.json`, `results.csv` и WAV. Кнопка
-«Открыть папку результатов» показывает также прежние сессии после перезапуска.
-Эти кнопки входят в исправление экспорта v0.2.1.
+## Mac
 
-Актуальная ветка работы — **MLX, Mac и iPhone**. Старый `mac_smoke.sh` с CPU больше
-не нужен. У текущей сессии Linux; собрать Apple app здесь невозможно.
+Нужны Apple Silicon, macOS 15+, полный Xcode 26+ со Swift 6.2 и Metal Toolchain,
+XcodeGen и сеть для подготовки ресурсов. `brew install xcodegen` устанавливает
+генератор проекта; сам Xcode устанавливается отдельно из App Store / Apple Developer.
+После установки открыть Xcode и завершить первоначальную настройку. В
+Xcode → Settings → Locations выбрать установленный Xcode для Command Line Tools.
+Metal Toolchain находится в Xcode → Settings → Components.
 
-## 1. Подготовить Mac
-
-Установить/открыть полный Xcode 26+ и завершить установку его компонентов. В
-Xcode → Settings → Locations выбрать этот Xcode для Command Line Tools.
-Нужен нативный arm64 terminal, macOS 15+, несколько GB для сборки/весов.
-
-Распаковать новый архив `efficient-tts-mlx.zip` в корень своего репозитория.
-Он добавляет/обновляет только `project/tts/`. Если вы уже меняли эти файлы,
-сначала сохраните изменения.
+Из корня репозитория:
 
 ```bash
 cd project/tts
@@ -31,78 +23,68 @@ brew install xcodegen
 bash scripts/mlx_mac.sh
 ```
 
-Откроется VoiceLab. Оставить BF16, нажать «Озвучить», дождаться первой загрузки
-и услышать фразу. Далее нажать «Запустить 6 фраз» и экспортировать результаты.
-Первый проход обычно медленнее из-за подготовки GPU. Для первой проверки нам
-достаточно работающего BF16 на Mac, не нужно запускать все варианты сразу.
-
-Если скрипт сообщает о недоступном Xcode, сначала проверить `xcode-select -p`
-и `xcodebuild -version`. `/Library/Developer/CommandLineTools` означает отдельный
-пакет инструментов; для приложения нужен полный Xcode. Если он установлен как
-`/Applications/Xcode.app`, можно выбрать его только для одной сборки:
+Если активен только `/Library/Developer/CommandLineTools`, можно выбрать полный
+Xcode для одной команды:
 
 ```bash
 DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer bash scripts/mlx_mac.sh
 ```
 
-Открыть Xcode и завершить запрошенную первоначальную настройку. Для MLX также
-нужен Metal Toolchain в Xcode → Settings → Components. Источник:
-[Apple: выбор Xcode](https://developer.apple.com/documentation/xcode/configuring-command-line-tools-settings).
+Выбрать MLX original F32 и нажать «Озвучить». Сначала загружаются ресурсы;
+следующие синтезы выполняются локально. F16 один раз сохраняется из original
+в отдельный checkpoint; W8/W4 — отдельные готовые модели. Для CPU сначала
+установить FP32/INT8 bundle и пересобрать app: [EXECUTORCH.md](EXECUTORCH.md).
 
-Вернуть в диалог: **«собралось, речь есть»** и JSON/WAV либо текст ошибки.
-При проблеме сборки приложить `artifacts/mlx-mac-build.log` и версии Xcode/macOS.
-Apple Account, Hugging Face token и GitHub PAT для этого шага не нужны.
+Для точного повторения версии весов перед первым benchmark:
 
-## 2. После Mac — iPhone
+```bash
+python3 scripts/prefetch_mlx.py
+bash scripts/native_benchmark_mac.sh mlx-bf16,mlx-fp16,mlx-8bit,mlx-4bit 1 \
+  --benchmark-performance --benchmark-limit 3 --benchmark-no-wav
+```
+
+Это подготовка и короткий smoke, его не включать в итоговую статистику.
+
+## iPhone
 
 ```bash
 bash scripts/mlx_open_xcode.sh
 ```
 
-1. Подключить iPhone по USB, подтвердить доверие и включить Developer Mode.
-2. В Xcode → Settings → Apple Accounts (в некоторых версиях Accounts) войти
-   в свой Apple Account, если ещё не вошли.
-3. В target VoiceLab → Signing & Capabilities выбрать Team и уникальный Bundle ID.
-4. Выбрать iPhone как Run Destination; выполнить Run. Scheme использует Release.
-5. На iPhone выбрать BF16 → «Озвучить» → «6 фраз» → экспорт через AirDrop.
-6. Когда это работает, повторить с 8-bit. Для офлайн-демо сначала скачать ресурсы
-   и получить одну фразу, затем проверить новый синтез в авиарежиме.
+1. Подключить iPhone по USB, разблокировать и подтвердить доверие Mac.
+2. На **iPhone** включить Settings → Privacy & Security → Developer Mode.
+3. На **Mac**, Xcode → Settings → Apple Accounts, добавить свой Apple Account.
+4. В левом Project Navigator выбрать верхний синий значок VoiceLab.
+   В открывшейся панели TARGETS выбрать VoiceLab → Signing & Capabilities.
+5. Включить Automatically manage signing, выбрать Team и уникальный Bundle ID.
+   Локальная подпись сохраняется в игнорируемом `apple/Config/Local.xcconfig`.
+6. В верхней панели Xcode выбрать подключённый iPhone и нажать ▶ Run.
+7. Если сертификат не доверен: **на iPhone** открыть Settings → General →
+   VPN & Device Management → Developer App → свой Apple Account → Trust.
 
-Если Developer Mode отсутствует: сначала выбрать подключённый iPhone в Xcode,
-дождаться pairing, затем на телефоне открыть Settings → Privacy & Security →
-Developer Mode. Включение потребует перезапуска и подтверждения. Инструкция:
-[Apple Developer Mode](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device).
+При ошибке «Your team has no devices» сначала дождаться появления реального
+разблокированного телефона в Xcode → Window → Devices and Simulators.
+При ошибке SSH-подписи открыть `scripts/build_ios.command` на Mac в Terminal;
+пароль связки ключей вводится только локально и не сохраняется в проекте.
 
-Если Signing сообщает `Your team has no devices` и provisioning profile не
-создаётся: подключить разблокированный iPhone кабелем, подтвердить доверие,
-дождаться pairing в Devices and Simulators / Device Hub и выбрать именно этот
-iPhone как run destination. Далее проверить Automatically manage signing и Team,
-при наличии нажать Register Device / Try Again.
-
-Проверка видимости устройства в терминале:
+Для большой серии подготовить модели на Mac, затем скопировать их в cache
+нашего app и запустить benchmark:
 
 ```bash
-DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcrun devicectl list devices
+bash scripts/prepare_performance_iphone.sh YOUR_IPHONE_NAME
 ```
 
-Если после установки появляется `Developer App Certificate is not trusted`,
-действия выполняются **на iPhone**: Настройки → Основные → VPN и управление
-устройством → Приложение разработчика / Developer App → свой Apple Account →
-«Доверять» и подтверждение. Во время проверки сертификата телефон должен иметь
-доступ к интернету. Если система попросит перезапуск, выполнить его. Затем на
-Mac повторить Run (⌘R) в Xcode. Это отдельный шаг от Developer Mode и доверия Mac.
+Телефон должен быть разблокирован при старте каждого процесса. Во время
+синтеза app отключает auto-lock. После первого provisioning повторный запуск
+с готовыми ресурсами описан в [PERFORMANCE.md](PERFORMANCE.md).
 
-Пароль Apple Account и 2FA вы вводите сами в Xcode. Для личного устройства
-достаточно бесплатной учётной записи. Симулятор не заменяет реальный iPhone.
+## Сохранение
 
-## 3. Перед защитой
+При обычном использовании каждый синтез сохраняет WAV / JSON / CSV.
+На Mac кнопка «Сохранить результаты в папку…» копирует сессию в выбранную
+папку; «Открыть папку результатов» показывает её в Finder. На iPhone доступны
+Share / AirDrop. Performance CLI работает без записи WAV; JSON содержит
+материализованный размер аудио, latency, CPU time, память и thermal state.
 
-Обе CPU-точности и MLX уже исполнены в Release на Mac и физическом iPhone.
-Автоматические команды и актуальные результаты: [EXECUTORCH.md](EXECUTORCH.md)
-и [EXECUTORCH_APPLE_RESULTS.md](../reports/EXECUTORCH_APPLE_RESULTS.md).
-Авторская A/B-проверка выявила шумы и искажения INT8; для демонстрации
-выбирать FP32 CPU или MLX. Отзывы: [EXPERT_LISTENING.md](../reports/EXPERT_LISTENING.md).
-
-Короткое видео синтеза / воспроизведения и проверка новой фразы после подготовки
-кэша без сети остаются дополнительными материалами. Имя BF16 в UI повторяет
-repository; аудит конкретных весов обнаружил F32 storage.
+Публичные checkpoint не требуют Hugging Face token. Для локальной сборки
+не нужен GitHub PAT. Для iPhone нужна настроенная локальная Apple Team.

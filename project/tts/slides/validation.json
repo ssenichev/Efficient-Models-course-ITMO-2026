@@ -1,16 +1,17 @@
 {
   "renderer": "Google Chrome / Chromium 146.0.7680.76",
   "pdfRasterizer": "PyMuPDF 1.26.7",
-  "sourceSlides": 40,
-  "pdfPages": 40,
-  "referencePPTXContentPreserved": true,
+  "sourceSlides": 42,
+  "pdfPages": 42,
+  "referencePPTXContentPreserved": null,
   "htmlTextNotesLinksImagesPreserved": true,
   "offlineLocalOpeningPassed": true,
+  "htmlAndPDFTableCellsPreserved": true,
   "keyboardButtonsOverviewAndChartDialogPassed": true,
   "javascriptErrors": [],
-  "contentSHA256": "d99e40fbe19edac6c4b93a22a6112914deb5c995fea1927e0cece6e0776783e9",
-  "htmlSHA256": "cef13c98334f5621b093e34ef81c5777fa9f682869a1284b7c6b13642580ef08",
-  "pdfSHA256": "ad32699508ae3d222d7b3f86710765194758229aaa387298644df2b35549824f",
+  "contentSHA256": "511fdda50bb5a89f406dc5218bc37c06b9d82a1f51d6bff12883cbe73b562a14",
+  "htmlSHA256": "8554d7b09a8c09c614cd83604d4b5e905dd7c5fd7efac2a632cc7b28b82b0b88",
+  "pdfSHA256": "6abaf344cb0a23c5d6b8d1c4872c56e46ad22de0eb35ebd00bed2b1cf2c67baa",
   "layout": [
     {
       "slide": 1,
@@ -32,7 +33,7 @@
     },
     {
       "slide": 4,
-      "bodyFontPx": 30,
+      "bodyFontPx": 25,
       "titleFontPx": 52,
       "errors": []
     },
@@ -68,92 +69,92 @@
     },
     {
       "slide": 10,
-      "bodyFontPx": 30,
+      "bodyFontPx": 25,
       "titleFontPx": 52,
       "errors": []
     },
     {
       "slide": 11,
-      "bodyFontPx": 30,
+      "bodyFontPx": 25,
       "titleFontPx": 52,
       "errors": []
     },
     {
       "slide": 12,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 13,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 14,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 15,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 16,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 17,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 18,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 19,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 20,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 21,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 22,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 23,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 24,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
@@ -164,26 +165,26 @@
     },
     {
       "slide": 26,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 27,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 28,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 29,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
@@ -194,26 +195,26 @@
     },
     {
       "slide": 31,
-      "bodyFontPx": 30,
+      "bodyFontPx": 25,
       "titleFontPx": 52,
       "errors": []
     },
     {
       "slide": 32,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 33,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
       "slide": 34,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
+      "bodyFontPx": null,
+      "titleFontPx": 43,
       "errors": []
     },
     {
@@ -248,6 +249,18 @@
     },
     {
       "slide": 40,
+      "bodyFontPx": 30,
+      "titleFontPx": 52,
+      "errors": []
+    },
+    {
+      "slide": 41,
+      "bodyFontPx": 30,
+      "titleFontPx": 52,
+      "errors": []
+    },
+    {
+      "slide": 42,
       "bodyFontPx": 30,
       "titleFontPx": 52,
       "errors": []
@@ -287,49 +300,49 @@
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 1
+      "links": 2
     },
     {
       "slide": 6,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 2
+      "links": 3
     },
     {
       "slide": 7,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 1
+      "links": 0
     },
     {
       "slide": 8,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 1
+      "links": 0
     },
     {
       "slide": 9,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 1
+      "links": 0
     },
     {
       "slide": 10,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 1
+      "links": 0
     },
     {
       "slide": 11,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 1
+      "links": 0
     },
     {
       "slide": 12,
@@ -343,84 +356,84 @@
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 2
+      "links": 1
     },
     {
       "slide": 14,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 15,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 16,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 17,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 18,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 19,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 20,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 21,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 22,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 23,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 24,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 25,
@@ -434,28 +447,28 @@
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 27,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 28,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 29,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 30,
@@ -476,21 +489,21 @@
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 33,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 34,
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 35,
@@ -525,7 +538,7 @@
       "widthPt": 1200.0,
       "heightPt": 675.1199951171875,
       "textPreserved": true,
-      "links": 0
+      "links": 1
     },
     {
       "slide": 40,
@@ -533,10 +546,25 @@
       "heightPt": 675.1199951171875,
       "textPreserved": true,
       "links": 0
+    },
+    {
+      "slide": 41,
+      "widthPt": 1200.0,
+      "heightPt": 675.1199951171875,
+      "textPreserved": true,
+      "links": 0
+    },
+    {
+      "slide": 42,
+      "widthPt": 1200.0,
+      "heightPt": 675.1199951171875,
+      "textPreserved": true,
+      "links": 4
     }
   ],
   "visualReview": {
-    "reviewedPDFPages": [
+    "allPagesInspected": true,
+    "pages": [
       1,
       2,
       3,
@@ -576,10 +604,11 @@
       37,
       38,
       39,
-      40
+      40,
+      41,
+      42
     ],
-    "reviewMethod": "Every final PDF page reviewed in 2×2 contact sheets at readable scale; dense chart/commands inspected separately.",
-    "findings": "No clipping or overlapping text. Dense chart remains vector; historical source notes documented separately.",
-    "sourceContentRemarks": "REVIEW_NOTES.md"
+    "method": "All 11 four-page contact sheets inspected; final edits on pages 1/42 inspected individually. Raster SHA confirms pages 2–41 unchanged after final edits.",
+    "issuesRemaining": []
   }
 }

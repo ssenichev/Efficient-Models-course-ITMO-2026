@@ -9,6 +9,7 @@ fi
 app_path="${VOICELAB_APP_PATH:-$project_root/artifacts/DerivedData/Build/Products/Release/VoiceLab.app}"
 presets="${1:-et-fp32,et-int8}"
 repeats="${2:-3}"
+extra_args=("${@:3}")
 mkdir -p artifacts
 stdout_file="$project_root/artifacts/native-mac-stdout.log"
 stderr_file="$project_root/artifacts/native-mac-stderr.log"
@@ -17,8 +18,8 @@ pkill -x VoiceLab 2>/dev/null || true
 # Launch Services appends to these files; each invocation needs fresh markers.
 : > "$stdout_file"
 : > "$stderr_file"
-open -n -W --stdout "$stdout_file" --stderr "$stderr_file" "$app_path" \
-  --args --benchmark-presets "$presets" --benchmark-repeats "$repeats" --benchmark-exit
+caffeinate -i open -n -W --stdout "$stdout_file" --stderr "$stderr_file" "$app_path" \
+  --args --benchmark-presets "$presets" --benchmark-repeats "$repeats" "${extra_args[@]}" --benchmark-exit
 python3 - "$stdout_file" "$project_root/artifacts/native-mac" <<'PY'
 from pathlib import Path
 import json

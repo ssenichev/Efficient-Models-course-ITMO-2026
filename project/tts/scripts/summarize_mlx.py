@@ -20,7 +20,7 @@ def summarize(paths, include_custom=False):
     seen = set()
     for path in paths:
         report = json.loads(Path(path).read_text())
-        if report.get("schemaVersion") not in (1, 2):
+        if report.get("schemaVersion") not in (1, 2, 3):
             raise ValueError("Unsupported report schema: " + str(path))
         for row in report["measurements"]:
             key_id = (report["sessionID"], row["id"])

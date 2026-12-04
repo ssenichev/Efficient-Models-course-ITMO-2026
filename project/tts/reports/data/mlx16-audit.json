@@ -1,0 +1,15 @@
+{
+  "derivation": "Every floating tensor of original mlx-community/Kokoro-82M-bf16 cast to float16 and saved with MLX Swift 0.33.0",
+  "sourceRevision": "a71e4d38b236d968966a2002c4c895dbd12b1c3c",
+  "sourceWeightSHA256": "4e9ecdf03b8b6cf906070390237feda473dc13327cb8d56a43deaa374c02acd8",
+  "weightFileBytes": 163587689,
+  "sha256": "81ebbda9999c16b19881113583aedc7a8657db375796273fd1da08f0a37c86c5",
+  "tensorDTypes": {
+    "F16": 548
+  },
+  "tensorPayloadBytes": 163526820,
+  "registeredRuntimeParameterDTypeElements": {
+    "float16": 81763410
+  },
+  "scope": "weight storage and registered parameters; not all intermediate operation dtypes"
+}

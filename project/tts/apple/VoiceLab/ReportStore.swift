@@ -101,7 +101,7 @@ enum ReportStore {
         }
         let table = root.appendingPathComponent("results.csv")
         try (lines.joined(separator: "\n") + "\n").write(to: table, atomically: true, encoding: .utf8)
-        return [json, table] + measurements.map { root.appendingPathComponent($0.wavFilename) }
+        return [json, table] + measurements.filter { $0.audioSaved != false }.map { root.appendingPathComponent($0.wavFilename) }
     }
 
     private static func csv(_ value: String) -> String {

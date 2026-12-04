@@ -1,5 +1,7 @@
 # Дизайн нативного эксперимента
 
+> Это прежний протокол / план. Актуальная серия из 90 фраз и пять проходов описана в [PERFORMANCE.md](PERFORMANCE.md); текущие результаты — в [PERFORMANCE_RESULTS.md](../reports/PERFORMANCE_RESULTS.md).
+
 4 декабря 2026: Release, 6 английских фраз × 3 повтора, af_heart, speed 1,
 seed 42, один warmup на условие. Mac17,2: MLX original / 8-bit и ExecuTorch
 FP32 / mixed INT8; iPhone18,3: MLX 8-bit и оба CPU-варианта.

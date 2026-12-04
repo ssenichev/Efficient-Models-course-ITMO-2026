@@ -1,8 +1,10 @@
 import Foundation
 import Darwin
+import CryptoKit
 
 enum ModelPreset: String, CaseIterable, Identifiable, Codable, Sendable {
     case bf16 = "mlx-community/Kokoro-82M-bf16"
+    case fp16 = "voicelab/Kokoro-82M-fp16"
     case eightBit = "mlx-community/Kokoro-82M-8bit"
     case fourBit = "mlx-community/Kokoro-82M-4bit"
     case etFP32 = "executorch/xnnpack/fp32"
@@ -11,14 +13,16 @@ enum ModelPreset: String, CaseIterable, Identifiable, Codable, Sendable {
     var id: String { rawValue }
     var label: String {
         switch self {
-        case .bf16: "BF16"
-        case .eightBit: "8-bit"
-        case .fourBit: "4-bit (experimental)"
+        case .bf16: "MLX original F32"
+        case .fp16: "MLX FP16 (derived weights)"
+        case .eightBit: "MLX mixed 8-bit"
+        case .fourBit: "MLX mixed 4-bit"
         case .etFP32: "ExecuTorch FP32 · CPU"
         case .etINT8: "ExecuTorch INT8 · CPU"
         }
     }
     var isExecuTorch: Bool { self == .etFP32 || self == .etINT8 }
+    var modelRepository: String { self == .fp16 ? ModelPreset.bf16.rawValue : rawValue }
 }
 
 struct ModelInfo: Codable, Sendable {
@@ -26,7 +30,7 @@ struct ModelInfo: Codable, Sendable {
     let checkpointLabel: String
     let revision: String?
     let configSHA256: String?
-    let quantizationConfig: String?
+    var quantizationConfig: String?
     let modelFilesBytes: Int64
     var loadSeconds: Double
     let sampleRate: Int
@@ -34,6 +38,9 @@ struct ModelInfo: Codable, Sendable {
     var backend: String? = nil
     var runtimeVersion: String? = nil
     var artifactSHA256: String? = nil
+    var parameterDTypeElements: [String: Int]? = nil
+    var parameterBytes: Int64? = nil
+    var processAfterLoad: ProcessSnapshot? = nil
 }
 
 struct Measurement: Codable, Identifiable, Sendable {
@@ -58,6 +65,8 @@ struct Measurement: Codable, Identifiable, Sendable {
     let wavFilename: String
     var chunkCount: Int? = nil
     var noiseAlgorithm: String? = nil
+    var performance: PerformanceSample? = nil
+    var audioSaved: Bool? = nil
 
     var rtf: Double { synthesisSeconds / audioSeconds }
 }
@@ -83,6 +92,7 @@ struct SessionReport: Codable, Sendable {
     let timingScope: String
     let memoryDefinition: String
     let measurements: [Measurement]
+    var benchmark: BenchmarkMetadata? = nil
 }
 
 enum Experiment {
@@ -140,15 +150,25 @@ enum Experiment {
         #else
         let configuration = "Release"
         #endif
-        return SessionReport(
-            schemaVersion: 2, sessionID: sessionID, createdAt: Date(),
+        var report = SessionReport(
+            schemaVersion: measurements.contains(where: { $0.performance != nil }) ? 3 : 2,
+            sessionID: sessionID, createdAt: Date(),
             platform: platform, hardware: hardware(),
             operatingSystem: ProcessInfo.processInfo.operatingSystemVersionString,
             physicalMemoryBytes: ProcessInfo.processInfo.physicalMemory,
             buildConfiguration: configuration, runtime: "see measurement.model.runtime", backend: "see measurement.model.backend",
             mlxAudioRevision: audioRevision, mlxVersion: mlxVersion,
             timingScope: "text -> fully materialized host Float32 samples; excludes model loading, WAV writing, playback",
-            memoryDefinition: "MLX allocator metrics only apply to MLX and are null for ExecuTorch; not total process RAM",
+            memoryDefinition: "MLX allocator counters apply only to MLX; performance.footprint* and resident* are boundary samples from TASK_VM_INFO; lifetimePeakRSSBytes is Darwin getrusage.ru_maxrss including load/warmup",
             measurements: measurements)
+        if let plan = try? BenchmarkLaunch.parse(CommandLine.arguments), plan.performanceCorpus,
+           let data = try? PerformanceCorpus.data() {
+            report.benchmark = BenchmarkMetadata(corpus: "performance-v1",
+                corpusSHA256: SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined(),
+                uniquePrompts: min(plan.limit ?? 90, 90), repeats: plan.repeats, audioSaved: plan.saveAudio,
+                ordering: "deterministic Fisher-Yates, seed 20261204 + pass",
+                warmup: "one first prompt from each length bucket; excluded")
+        }
+        return report
     }
 }

@@ -1,215 +1,210 @@
-# VoiceLab — Kokoro через MLX и ExecuTorch на Mac и iPhone
+# VoiceLab — Kokoro на Mac и iPhone: MLX и ExecuTorch
 
-Текущая цель: рабочий MVP к 5 декабря 2026 — ввести английский текст, получить
-локальную речь на Mac и iPhone, сохранить аудио и замеры. MLX-запуски уже
-проверены на обоих устройствах. **ExecuTorch/XNNPACK CPU с FP32 и INT8**
-проверен в Linux и в нативных Release-сборках Mac и iPhone. Обе программы экспортированы
-из закреплённого исходного checkpoint; INT8 использует PT2E dynamic W8A8.
+Учебный проект Efficient NN: локальная английская TTS в одном SwiftUI app,
+MLX / Metal GPU и ExecuTorch / XNNPACK CPU, несколько форматов весов,
+экспорт моделей и воспроизводимое сравнение производительности.
+ExecuTorch согласован как актуальная замена PyTorch Mobile.
 
-**Новый запуск CPU-версии:** [docs/EXECUTORCH.md](docs/EXECUTORCH.md).
-Готовые FP32/INT8 модели можно установить без повторного экспорта.
+**Результаты основной серии, 4 декабря 2026:** 90 фраз × 5 проходов, 14 условий, **6300 запросов**. Три warmup на условие исключены.
 
-**Актуальный Mac-прогон, 4 декабря:** 6 фраз × 3 повтора для каждого варианта,
-76 WAV с прогревами. Все файлы проверены; thermal state `nominal`.
+| Устройство | Условие | N | p50, ms | p99, ms | RTF | Footprint, MiB | Thermal |
+|---|---|---:|---:|---:|---:|---:|---|
+| macOS | MLX F32 GPU | 450 | 318 | 821 | 0.0518 | 1064 | nominal |
+| macOS | MLX F16 GPU | 450 | 362 | 901 | 0.0522 | 809 | nominal |
+| macOS | MLX mixed W8 GPU | 450 | 331 | 837 | 0.0530 | 1021 | nominal |
+| macOS | MLX mixed W4 GPU | 450 | 334 | 907 | 0.0540 | 1019 | nominal |
+| macOS | ExecuTorch FP32 CPU | 450 | 467 | 1363 | 0.0791 | 2227 | nominal |
+| macOS | ExecuTorch mixed W8A8 CPU | 450 | 427 | 1228 | 0.0716 | 1781 | nominal |
+| macOS | PyTorch FP32 CPU | 450 | 513 | 1427 | 0.0854 | 3037 | не измерен |
+| macOS | PyTorch FP32 MPS* | 450 | 360 | 1353 | 0.0664 | 6084 | не измерен |
+| iOS | MLX F32 GPU | 450 | 724 | 1958 | 0.1161 | 914 | nominal/fair |
+| iOS | MLX F16 GPU | 450 | 1046 | 2664 | 0.1518 | 733 | serious |
+| iOS | MLX mixed W8 GPU | 450 | 1112 | 2866 | 0.1764 | 879 | serious |
+| iOS | MLX mixed W4 GPU | 450 | 1302 | 3385 | 0.2080 | 862 | serious |
+| iOS | ExecuTorch FP32 CPU | 450 | 1213 | 3272 | 0.1952 | 1577 | fair/serious |
+| iOS | ExecuTorch mixed W8A8 CPU | 450 | 1315 | 3505 | 0.2100 | 1322 | serious |
 
-| Конфигурация | Фиксированные запросы | Аудио / время синтеза | Aggregate RTF | Latency p50 |
-|---|---:|---:|---:|---:|
-| Mac17,2, MLX original checkpoint | 18 | 87.90 / 4.942 s | 0.0562 | 192 ms |
-| Mac17,2, MLX mixed 8-bit | 18 | 88.05 / 5.125 s | 0.0582 | 195 ms |
-| Mac17,2, ExecuTorch FP32 CPU | 18 | 87.68 / 6.697 s | 0.0764 | 264 ms |
-| Mac17,2, ExecuTorch mixed INT8 CPU | 18 | 87.68 / 6.282 s | 0.0716 | 256 ms |
-| iPhone18,3, ExecuTorch FP32 CPU | 18 | 88.20 / 11.091 s | 0.1258 | 418 ms |
-| iPhone18,3, ExecuTorch mixed INT8 CPU | 18 | 87.90 / 12.527 s | 0.1425 | 469 ms |
-| iPhone18,3, MLX mixed 8-bit | 18 | 88.35 / 10.176 s | 0.1152 | 413 ms |
+На Mac MLX F32 даёт **1.49×** по paired RTF к ExecuTorch FP32 CPU и **1.07×** к PyTorch MPS. p99 MLX / MPS: **821 / 1353 ms**; median endpoint footprint меньше в **5.7×**. По CPU time MPS лучше; энергия не измерялась. Политики cache различаются: MLX recycled buffers ограничены 128 MiB, MPS — defaults.
 
-Первый синтез, warmup и произвольные запросы исключены. Все строки — нативные
-прогоны 4 декабря. На Mac CPU
-aggregate RTF INT8 ниже на 6.2%, размер `.pte` — 310.3 → 106.6 MiB (−65.6%).
-На iPhone INT8 RTF, напротив, выше на 13.3%: уменьшение программы не гарантирует
-ускорения. Обе CPU-версии работают быстрее real time. Это небольшой фиксированный набор;
-результаты не гарантируют ускорения других
-нагрузок. Сравнение MLX и ExecuTorch включает разные реализации/адаптации графа.
-Строгое сравнение с неизменённым eager PyTorch остаётся отдельным экспериментом.
-В качественной A/B-проверке одного слушателя FP32 предпочли во всех 3 парах:
-текущий INT8 заметно искажает голос. ASR WER 0 этого не выявил.
-Для демонстрации рекомендуются FP32 CPU или MLX; подробности:
-[EXPERT_LISTENING.md](reports/EXPERT_LISTENING.md).
-Таблицы и ограничения:
-[NATIVE_RESULTS.md](reports/NATIVE_RESULTS.md),
-[ранний пилот MLX](reports/LOCAL_ANALYSIS.md),
-[презентация PDF](slides/project-report.pdf) · [автономный HTML](slides/project-report.html).
+**iPhone:** F32 запускался в nominal/fair, поздние варианты — в serious. Эти строки описывают последовательную нагрузку и не изолируют влияние битности/backend от нагрева. Повтор того же F32 в конце серии оказался в 1.69× медленнее по парному RTF. Поэтому чистое преимущество backend / битности на iPhone не установлено.
 
-## Что используем
+*MPS использует штатный real STFT Kokoro (`disable_complex=True`), CPU — original complex STFT. PyTorch CPU: 4 intra-op threads; ExecuTorch — стандартный pool. Footprint — медиана на границах запросов, не peak. Paired RTF сравнивает медианы одинаковых текстов, а aggregate RTF в таблице — сумма времени / сумма аудио.
 
-Один SwiftUI app target для macOS и iOS, общий engine и UI. Синтез:
-`MLX Audio Swift → Kokoro → MLX/Metal GPU → WAV → AVAudioPlayer`.
-Второй путь: `Kokoro → ExecuTorch 1.5.0 → XNNPACK CPU + portable kernels → WAV`.
-Он запускает настоящие FP32/INT8 `.pte`; MLX не выполняет его нейросетевую часть.
-Сеть нужна для первой загрузки MLX-весов и английского G2P. CPU-веса включаются
-в app из проверенного bundle. После подготовки ресурсов
-проверяем повторный запуск в авиарежиме. Текст не отправляется в TTS API.
+Отчёты: [основная серия](reports/PERFORMANCE_RESULTS.md), [исходная PyTorch CPU/MPS](reports/PYTORCH_REFERENCE.md), [thermal-контроль](reports/THERMAL_RECHECK.md). Полные JSON и CSV находятся в `reports/data/`.
 
-Модели: `mlx-community/Kokoro-82M-bf16` и готовый `Kokoro-82M-8bit`,
-голос `af_heart`, 24 kHz. `4bit` доступен как непроверенный экспериментальный
-вариант. Для MLX используются готовые квантизованные веса. ExecuTorch-расширение
-отдельно выполняет PT2E dynamic W8A8. Аудит точных MLX snapshots показал:
-repository с именем `bf16` хранит все тензоры в F32; 8-bit упаковывает веса,
-соответствующие 16.1% элементов baseline. Tensor payload сокращён на 11.6%.
-Это сведения о хранении весов; точность всех операций отдельно не профилирована.
+## Что реализовано
 
-MLX Audio Swift зафиксирован на commit
-`df2a2546705f50ca267037702a34cd63aa6e35a6` (v0.1.8), MLX Swift — `0.33.0`.
-Это сторонняя реализация модели; наш вклад — приложение, интеграция, сборка,
-сохранение результатов и оценка работы на имеющихся устройствах.
-Проверенное полное дерево Swift-зависимостей сохранено в
-`apple/Dependencies/Package.resolved`; скрипты восстанавливают его после XcodeGen.
-Пакет ExecuTorch 1.5.0 закреплён отдельно в `apple/Packages/ExecuTorch/UPSTREAM.json`.
+- Общий macOS/iOS app: ввод текста, выбор модели, речь, JSON/CSV/WAV export.
+- MLX original F32, сохранённый F16, готовые mixed W8 и W4 checkpoint.
+- Собственный `torch.export` / PT2E экспорт Kokoro в FP32 и dynamic W8A8 `.pte`;
+  predictor/vocoder выполняются в ExecuTorch, поддержанные узлы — в XNNPACK.
+- Автоматический native benchmark: 90 фраз × 5 проходов, fresh process на условие,
+  p50/p95/p99, RTF, CPU time, process memory, load time и thermal state.
+- Raw данные, анализ, графики и автономная [HTML-презентация](slides/project-report.html)
+  / [PDF](slides/project-report.pdf). Статьи и архитектура: [docs/PAPERS.md](docs/PAPERS.md).
 
-## Первый запуск на Mac
+**Граница CPU/GPU.** Подписи относятся к акустической модели. Общий Swift G2P
+использует lexicon/rules и MLX BART fallback для неизвестных слов; device этого
+fallback отдельно не фиксировался. Timing включает frontend, поэтому CPU не
+означает доказанное отсутствие GPU во всём приложении. MLX acoustic path
+использует Metal GPU; использование ANE не заявляется.
 
-Нужны Apple Silicon Mac, macOS 15+, **Xcode 26+ со Swift 6.2**, полноценный
-установленный Metal toolchain и сеть. Swift 6.2 требуется зависимостям проекта;
-сам app target использует language mode Swift 5 для совместимости concurrency.
+## Модели и версии
+
+Kokoro-82M / Apache-2.0, голос `af_heart`, speed 1, seed 42, выход 24 kHz.
+Original MLX repository с именем `bf16` фактически хранит **F32**. F16 создаётся
+кастом всех floating tensors и сохраняется отдельным safetensors; это утверждение
+о весах, не о dtype всех промежуточных операций. MLX W8/W4 — mixed quantization:
+W8 упаковывает веса, соответствующие 16,1% baseline elements. Схема ExecuTorch
+W8A8 охватывает другие части графа, поэтому эти INT8 не являются одинаковыми.
+
+MLX Audio Swift v0.1.8 / commit `df2a2546705f50ca267037702a34cd63aa6e35a6`,
+MLX Swift 0.33.0; PyTorch 2.14.0 / ExecuTorch 1.5.0 / TorchAO 0.18.0.
+Swift-зависимости: `apple/Dependencies/Package.resolved`; exporter: `executorch/uv.lock`.
+Native Release: Xcode 27.2, Mac17,2 (M5, 16 GiB), iPhone18,3 (iPhone 17).
+Ревизии / SHA: [checkpoint audit](reports/data/checkpoint-audit.json),
+[F16](reports/data/mlx16-audit.json), [W4](reports/data/mlx4-audit.json),
+[CPU manifest](reports/data/executorch-bundle-manifest.json).
+
+## Сборка и демо
+
+Нужны Apple Silicon Mac, macOS 15+, полный Xcode 26+ / Swift 6.2 и Metal Toolchain.
+Публичные веса не требуют HF token; для сборки Mac не нужен GitHub PAT.
+Для iPhone нужна локальная Apple Team / подпись. Пароли и private keys не входят
+в репозиторий. Подробно, включая Xcode, provisioning и доверие сертификату:
+[docs/START.md](docs/START.md).
 
 Из корня репозитория:
 
 ```bash
 cd project/tts
-brew install xcodegen
+brew install xcodegen uv
 bash scripts/mlx_mac.sh
 ```
 
-Скрипт генерирует Xcode-проект, собирает Release macOS app и открывает его.
-Если Xcode выбран неверно, выберите установленный Xcode в Settings → Locations →
-Command Line Tools. Для локального Mac-запуска Apple Account не требуется.
-Первое разрешение Swift Packages и сборка MLX могут занять несколько минут.
-
-В приложении оставить **BF16**, нажать **«Озвучить»**. Первый запуск скачивает веса
-и G2P-ресурсы. Затем нажать **«Запустить 6 фраз»** и экспортировать JSON/CSV/WAV.
-Повторить для **8-bit**, если BF16 уже работает. 4-bit — дополнительная проверка.
-
-Если сборка остановилась, вернуть `artifacts/mlx-mac-build.log`; если приложение
-показало ошибку, вернуть её текст. Не менять версии зависимостей вслепую.
-
-## iPhone
+В app выбрать MLX original F32, нажать «Озвучить». Сначала скачиваются ресурсы;
+после подготовки текст озвучивается локально. Для CPU установить готовый bundle
+или воспроизвести экспорт:
 
 ```bash
-bash scripts/mlx_open_xcode.sh
+# Если artifacts/VoiceLabET уже получен, первый шаг пропустить.
+bash scripts/prepare_executorch.sh
+bash scripts/install_et_assets.sh
+bash scripts/mlx_mac.sh
 ```
 
-В Xcode выбрать target `VoiceLab`, Signing & Capabilities → свою Team, уникальный
-Bundle Identifier, затем подключённый **реальный iPhone** и Run. Нужны iOS 18+,
-Developer Mode и доверие Mac. Scheme запускает Release. На iPhone повторить BF16
-и короткий прогон, затем 8-bit. Во время синтеза держать приложение на экране.
-Подробные шаги: [docs/START.md](docs/START.md).
+Exporter имеет отдельный frozen lockfile; его версия должна совпадать с Apple
+runtime. Полная инструкция: [docs/EXECUTORCH.md](docs/EXECUTORCH.md).
+Для iPhone: `bash scripts/mlx_open_xcode.sh`, выбрать Team, Bundle ID и устройство,
+собрать Release и доверить Developer App на телефоне.
 
-## Что сохраняется
+## Воспроизвести большую серию
 
-Каждый синтез создаёт Float32 WAV, обновляет `results.json` и `results.csv` в
-Documents/VoiceLab/<session>. На Mac кнопка **«Сохранить результаты в папку…»**
-открывает выбор папки и копирует туда отдельную папку с JSON, CSV и WAV.
-Кнопка **«Открыть папку результатов»** показывает все сессии в Finder, включая
-запуски до перезапуска приложения. Если в текущем запуске ещё нет измерений,
-сохранение выбирает последнюю сессию с `results.json`. Существующие копии
-не перезаписываются. На iPhone файлы передаются через меню «Поделиться»/AirDrop.
-JSON включает:
-
-- устройство, ОС, build configuration и версии MLX;
-- repository и snapshot revision модели, config hash, размер model resources;
-- фразу, голос, seed, длину аудио, время синтеза и thermal state;
-- активную/кэшированную память MLX и peak active allocation.
-
-RTF = время синтеза / длительность аудио. RTF < 1 — быстрее реального времени.
-Таймер включает G2P, GPU и готовность host samples; загрузка, WAV I/O и playback
-исключены. Первый синтез помечается отдельно; batch делает один прогрев.
-Память MLX allocator отличается от RAM всего приложения. Энергия и TTFA реального
-потокового аудио пока не измеряются: текущий Kokoro API возвращает целую фразу.
-
-Сводка из выгрузок, без сторонних Python-зависимостей:
+Сначала подготовить закреплённые MLX snapshots, F16 и G2P:
 
 ```bash
-python3 scripts/summarize_mlx.py /path/mac/results.json /path/iphone/results.json
+python3 scripts/prefetch_mlx.py
+bash scripts/native_benchmark_mac.sh mlx-bf16,mlx-fp16,mlx-8bit,mlx-4bit 1 \
+  --benchmark-performance --benchmark-limit 3 --benchmark-no-wav
 ```
 
-Результат: `reports/MLX_RESULTS.md`. Не объединяются разные модели, snapshots,
-устройства и Debug/Release. Для listening validation прослушать 3–6 сохранённых
-фраз и записать заметные ошибки. Подготовлены 3 пары A/B; оценки пока не получены.
-Первый синтез на iPhone занимает 16.415 s плюс отдельная подготовка модели
-12.427 s, которая может включать сетевую загрузку. Для демонстрации полезен
-предварительный синтез. Прогретые batch original/8-bit на Mac получены;
-[CHECKPOINT_COMPARISON.md](reports/CHECKPOINT_COMPARISON.md) сопоставляет
-медианы одинаковых фраз при разном числе повторов.
-
-## Воспроизвести анализ и презентацию
-
-Основной формат презентации — [HTML](slides/project-report.html) и
-[PDF](slides/project-report.pdf), 40 слайдов / страниц. Шрифты и график встроены
-в HTML; сеть для просмотра не нужна. PDF экспортирован через Chrome и проверен
-по всем страницам. Архивный PPTX сохранён как исходный материал.
+Проверить речь при обычном запуске; короткий smoke не включать в итоговую статистику.
+Затем запускать последовательно на каждом устройстве:
 
 ```bash
+python3 scripts/performance_matrix.py mac --tag performance-v2 --cooldown 10
+bash scripts/prepare_performance_iphone.sh YOUR_IPHONE_NAME
+```
+
+Mac должен оставаться включённым, iPhone — разблокированным при старте процесса.
+App защищает активную работу от auto-lock / App Nap, Mac wrapper использует
+`caffeinate -i`. В performance mode WAV не записываются; waveform материализуется
+и проверяется на непустой конечный массив. Каждые 10 запросов сохраняется JSON.
+Во время обычного использования сохраняются JSON/CSV/WAV; на Mac для копирования
+есть кнопка «Сохранить результаты в папку…», на iPhone — Share / AirDrop.
+
+Протокол и определения: [docs/PERFORMANCE.md](docs/PERFORMANCE.md).
+Логи попыток и ссылки на полные сессии — в `artifacts/performance-*-*/index.json`.
+Для переноса результатов:
+
+```bash
+python3 scripts/collect_performance.py \
+  --index artifacts/performance-v2-mac/index.json \
+  --index artifacts/performance-v1-ios/index.json
+```
+
+## Анализ сохранённых данных и презентация
+
+Для анализа / пересборки HTML достаточно Linux или Mac с Python 3.11 и uv;
+Xcode не нужен. Полные JSON уже находятся в репозитории, веса и WAV не нужны.
+
+```bash
+uv sync --frozen --extra analysis --extra dev
+uv run --frozen --extra analysis python scripts/analyze_performance.py \
+  reports/data/performance-macOS-mlx32.json reports/data/performance-macOS-mlx16.json \
+  reports/data/performance-macOS-mlx8.json reports/data/performance-macOS-mlx4.json \
+  reports/data/performance-macOS-et32.json reports/data/performance-macOS-et8.json \
+  reports/data/performance-iOS-mlx32.json reports/data/performance-iOS-mlx16.json \
+  reports/data/performance-iOS-mlx8.json reports/data/performance-iOS-mlx4.json \
+  reports/data/performance-iOS-et32.json reports/data/performance-iOS-et8.json
+python3 scripts/build_performance_deck.py
 python3 scripts/build_html_slides.py
+uv run --frozen --extra analysis --extra dev pytest -q
 ```
 
-Экспорт PDF и автоматические проверки: [slides/README.md](slides/README.md).
-Текст, порядок, данные и заметки исходника сохранены; замечания к историческим
-заметкам — в [slides/REVIEW_NOTES.md](slides/REVIEW_NOTES.md).
+HTML автономный: шрифты, SVG, CSS и JavaScript встроены. PDF экспортируется из
+HTML через Chrome. Установка renderer, команды и проверки всех страниц:
+[slides/README.md](slides/README.md). Старый PPTX оставлен как архив прежнего отчёта;
+актуальные материалы — HTML/PDF.
 
-Ниже команды для воспроизведения раннего MLX-анализа и архивного PPTX.
+## Границы выводов
 
-Для анализа нужен Python 3.11 и uv; Xcode не требуется. Исходные ZIP с WAV
-передаются отдельно и не включены в репозиторий. Их имена и SHA256 находятся
-в `reports/data/provenance.json`. JSON/CSV и результаты проверки включены.
+Одна сессия на конфигурацию, один Mac и один iPhone, фиксированный порядок условий;
+это не независимые аппаратные повторы. p99 по 450 наблюдениям эмпирический.
+Bootstrap переотбирает тексты, не сессии устройства. На iPhone начальный F32
+измерен в nominal/fair, поздние варианты — преимущественно в serious:
+backend и битность не отделены от нагрева / порядка. Отдельный контроль
+F32 в конце серии: [THERMAL_RECHECK.md](reports/THERMAL_RECHECK.md). Latency включает G2P, alignment,
+RNG и готовность host samples; загрузка, SHA, WAV и playback исключены. RTF учитывает
+изменения длительности речи. Footprint снят на границах запросов и отличается от
+lifetime peak RSS; CPU time не является энергией. MLX recycled-buffer cache ограничен 128 MiB;
+это не лимит всей памяти, а у MPS действует стандартная cache policy.
+
+Качество повторно не оценивалось по запросу пользователя. Ранее один слушатель
+предпочёл FP32 во всех трёх A/B-парах с INT8; у INT8 были слышимые артефакты:
+[экспертная проверка](reports/EXPERT_LISTENING.md). Performance не доказывает
+сохранение качества. Streaming TTFA, энергия и совместная нагрузка с LLM — продолжение.
+
+История ранних измерений: [NATIVE_RESULTS.md](reports/NATIVE_RESULTS.md),
+[EXECUTORCH_APPLE_RESULTS.md](reports/EXECUTORCH_APPLE_RESULTS.md),
+[LOCAL_ANALYSIS.md](reports/LOCAL_ANALYSIS.md). Их таблицы из 6 фраз не смешиваются
+с новой серией. Root Dockerfile предназначен для прежнего Linux CPU baseline;
+Metal и iOS собираются нативно на Mac.
+
+## Исходная PyTorch на Mac
+
+Дополнительный FP32 baseline использует исходные `KModel` / `KPipeline` Kokoro:
+CPU и MPS/GPU. Запускать **после завершения Mac native-матрицы**, чтобы процессы
+не конкурировали за ресурсы:
 
 ```bash
-uv sync --frozen --extra analysis --extra slides --extra dev
-uv run --frozen --extra analysis python scripts/analyze_exports.py /path/mac-original.zip /path/local.zip /path/mac-8bit.zip
-uv run --frozen --extra slides python scripts/build_slides.py --results reports/data/macOS-2026-12-03T20-32-16Z-0F2E67.json reports/data/iOS-2026-12-03T21-25-54Z-8F4027.json reports/data/macOS-2026-12-03T21-01-40Z-7332C2.json --output slides/project-report.pptx
-uv run --frozen --extra dev pytest -q
+bash scripts/run_pytorch_references_mac.sh
 ```
 
-Скрипт анализа проверяет WAV, исключает первый синтез/warmup/custom, обновляет
-таблицы и графики PNG/PDF. Заголовки safetensors уже сохранены. Для повторного
-получения только заголовков точных snapshots из Hugging Face без токена:
+Runner устанавливает pinned direct dependencies, сохраняет полный environment,
+подготавливает исходный checkpoint и выполняет smoke / 450 запросов в отдельных
+процессах. PyTorch CPU: 4 intra-op / 1 inter-op threads. MPS использует штатный
+`disable_complex=True` / real STFT, автоматический CPU fallback отключён.
+Python Misaki отличается от Swift G2P; сравнение относится к целым pipeline.
+
+Повторный анализ опубликованных данных:
 
 ```bash
-python3 scripts/inspect_checkpoint_headers.py
+uv run --frozen --extra analysis python scripts/analyze_pytorch_references.py \
+  reports/data/pytorch-reference-ptmps.json reports/data/pytorch-reference-ptcpu.json
 ```
 
-## Структура
-
-| Путь | Содержание |
-|---|---|
-| `apple/VoiceLab/` | Общий SwiftUI app, actor engine, WAV/JSON/CSV export |
-| `apple/project.yml` | XcodeGen specification и pins зависимостей |
-| `scripts/mlx_mac.sh` | Сборка и запуск Mac Release |
-| `scripts/mlx_open_xcode.sh` | Открытие проекта для iPhone |
-| `scripts/summarize_mlx.py` | Таблица по реальным JSON exports |
-| `scripts/analyze_exports.py` | Проверка ZIP/WAV, таблицы и графики |
-| `scripts/inspect_checkpoint_headers.py` | Аудит хранения весов по точным snapshots |
-| `docs/START.md` | Короткая инструкция для пользователя |
-| `docs/EXECUTORCH.md` | FP32/INT8 CPU: экспорт, установка, запуск, ограничения |
-| `executorch/` | Pinned exporter, CPU runner, проверки и lockfile |
-| `docs/PLAN.md` | Актуальный план MVP |
-| `slides/project-report.html` | Автономная презентация, 40 слайдов |
-| `slides/project-report.pdf` | Проверенный PDF, 40 страниц |
-| `slides/README.md` | Сборка, экспорт и проверка презентации |
-| `slides/project-report.pptx` | Архив исходного PPTX |
-| `reports/LOCAL_ANALYSIS.md` | Основной отчёт по Mac и iPhone |
-| `reports/STATUS.md` | Проверено / осталось сделать |
-| `docs/archive-cpu/` | Прежний план для продолжения после MVP |
-
-Прежний Python desktop runner и Dockerfile сохранены отдельно. Для MLX-режима
-экспорт Python не требуется. Для ExecuTorch-режимов нужен готовый bundle,
-установленный через scripts/install_et_assets.sh. Собственный экспорт использует
-изолированное Python-окружение executorch/; на телефоне Python не запускается.
-
-## Источники
-
-[MLX](https://ml-explore.github.io/mlx/),
-[MLX Audio Swift v0.1.8](https://github.com/Neywa-Labs/mlx-audio-swift/tree/df2a2546705f50ca267037702a34cd63aa6e35a6),
-[Kokoro BF16](https://huggingface.co/mlx-community/Kokoro-82M-bf16),
-[Kokoro 8-bit](https://huggingface.co/mlx-community/Kokoro-82M-8bit).
-Веса сохраняют Apache-2.0 license; сторонние библиотеки — свои лицензии.
-Фактическую эффективность показываем измерениями. Превосходство над другими
-backend, использование ANE и полное выполнение исходных CPU-критериев пока не заявляются.
+Результаты: [PYTORCH_REFERENCE.md](reports/PYTORCH_REFERENCE.md).
+Все разрешённые версии Python packages сохранены в
+`reports/data/pytorch-reference-environment.txt`; для точного повторения можно
+установить этот файл в отдельное Mac venv вместо direct requirements.

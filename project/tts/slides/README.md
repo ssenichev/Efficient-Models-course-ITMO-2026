@@ -1,44 +1,40 @@
-# Презентация VoiceLab: HTML и PDF
+# Презентация VoiceLab: производительность
 
-Основные файлы: [project-report.html](project-report.html) и
-[project-report.pdf](project-report.pdf), по 40 слайдов / страниц.
-HTML автономный: CSS, JavaScript, шрифты и график встроены в один файл.
-Сеть для просмотра не нужна. PDF получен из этого HTML через Google Chrome,
-не через PowerPoint или Keynote.
+Основные файлы — [project-report.html](project-report.html) и
+[project-report.pdf](project-report.pdf): 42 слайдов / страниц.
+Пять прежних слайдов 7–11 с обзорами отдельных статей убраны. Материал
+перестроен вокруг измерений; подробный обзор литературы остался в
+[docs/PAPERS.md](../docs/PAPERS.md).
 
-Содержание и порядок сохранены из прежнего PPTX. Изменена вёрстка; заметки
-исходника вынесены в нижнюю полосу для самостоятельного чтения. Все тексты,
-заметки, источники и изображение автоматически сверяются с `content.json`
-и ранее выданным PPTX. Исходный PPTX оставлен как архив, не как основной формат.
-Замечания к сохранившимся историческим заметкам: [REVIEW_NOTES.md](REVIEW_NOTES.md).
+В презентации 21 график(ов): p50/p95/p99 в таблицах, latency/RTF,
+распределения, длины фраз, paired speedup, веса, process memory, CPU time,
+load time, проходы корпуса, thermal state и исходная PyTorch CPU/MPS.
+Основная серия: 5 400 native + 900 eager запросов. Поздний iPhone F32-контроль
+из 90 запросов показан отдельно; он не смешивается с основной матрицей.
 
 ## Просмотр
 
-Открыть HTML двойным кликом в браузере. Стрелки / PageUp / PageDown листают
-слайды, Home / End переходят к началу / концу. Кнопка «Обзор» или O включает
-монтаж слайдов. График на слайде 25 увеличивается по клику; Escape закрывает
-его. Для показа есть кнопка «На весь экран». Кнопка «Печать / PDF» использует
-тот же print CSS: одна страница на слайд, 16:9.
+HTML открыть двойным кликом. Сеть не нужна: CSS, JavaScript, WOFF2 и SVG
+встроены в один файл. Стрелки / PageUp / PageDown листают, Home / End
+переходят к началу / концу, O / «Обзор» показывает монтаж. График увеличивается
+по клику; Escape закрывает его. Есть полноэкранный режим и печать в PDF.
+PDF получен из этого HTML через Chrome; на каждый слайд — одна страница 16:9.
+Графики в PDF векторные. Старый PPTX — архив прежней версии, он не обновлялся.
 
-PDF предназначен для отправки и печати, HTML — для локального просмотра.
-График сохранён в векторном виде: подписи остаются чёткими при увеличении PDF.
-Оригинальное PNG также встроено в HTML. Вне браузера PDF не содержит JavaScript.
+## Сборка
 
-## Сборка HTML
-
-Из `project/tts`, Python 3.11+, без сторонних зависимостей:
+Из `project/tts` после анализа данных:
 
 ```bash
+python3 scripts/build_performance_deck.py
 python3 scripts/build_html_slides.py
 ```
 
-Редактируемые исходники: `content.json`, `deck.css`, `deck.js`.
-Шрифты DejaVu встроены из локальных WOFF2; лицензия и SHA находятся в `assets/`.
-SVG графика получен из `reports/figures/native-results.pdf` без изменения данных.
-
-## Экспорт и проверка PDF
-
-На Mac с установленным Google Chrome:
+Первый скрипт читает `reports/data/performance-summary.json` и требует полные
+12 native условий по 450 запросов. При наличии добавляет реальный eager
+baseline и поздний thermal-контроль из их summary. Числа / тексты / таблицы
+записываются в `slides/content.json`. Визуалы — из `reports/figures/`.
+HTML builder использует стандартную библиотеку Python; renderer требует:
 
 ```bash
 uv venv artifacts/slides-venv --python 3.11
@@ -46,21 +42,20 @@ uv pip install --python artifacts/slides-venv/bin/python -r slides/requirements-
 artifacts/slides-venv/bin/python scripts/render_html_slides.py
 ```
 
-На Linux, если Chromium ещё не установлен:
+На Mac автоматически используется установленный Google Chrome. На Linux:
+`artifacts/slides-venv/bin/python -m playwright install chromium`.
+Также поддержан `--chrome /path/to/chrome`. `--cdp` / `--browser-url` нужны
+только для удалённого изолированного renderer; обычный browser profile не используется.
+`--reference-pptx` не задавать: содержание этой деки намеренно изменено.
 
-```bash
-artifacts/slides-venv/bin/python -m playwright install chromium
-artifacts/slides-venv/bin/python scripts/render_html_slides.py
-```
+## Приёмка
 
-Можно указать собственный Chrome через `--chrome /path/to/chrome`. Для удалённого
-изолированного renderer предусмотрены `--cdp` и `--browser-url`; они не нужны
-для обычной локальной сборки. Обычный browser profile пользователя не используется.
+Автоматически сверяются HTML и PDF: все тексты, числа, таблицы, заметки,
+источники, число страниц, 16:9, границы блоков, offline opening, навигация,
+обзор и увеличение графиков. Каждая страница PDF рендерится в PNG для
+обязательного визуального просмотра. Шрифты DejaVu и их лицензия — в `assets/`.
 
-Результат: `project-report.pdf`. Проверки и PNG каждой PDF-страницы сохраняются
-в `artifacts/slides-html/`; компактный проверенный протокол — `validation.json`.
-Проверяются 40 страниц, текст и заметки каждой страницы, источники, границы
-элементов, офлайн-открытие HTML, клавиатура, кнопки, обзор и увеличение графика.
-После автоматических проверок требуется просмотреть все страницы PDF: правильные
-координаты сами по себе не доказывают читаемость. Для текущей версии все страницы
-просмотрены после рендеринга Chrome 146.0.7680.76 / PyMuPDF 1.26.7.
+Текущая версия проверена через Chrome 146.0.7680.76 и PyMuPDF 1.26.7.
+Все 42 страниц просмотрены в конечном PDF. Протокол с SHA:
+[validation.json](validation.json). QA-изображения остаются в
+`artifacts/slides-performance/` на рабочей машине.

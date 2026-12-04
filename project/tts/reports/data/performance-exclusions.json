@@ -1,0 +1,20 @@
+{
+  "excludedMacPilot": [
+    {
+      "file": "reports/data/excluded-performance-pilot/interrupted-et32.json",
+      "sha256": "5ee4c6559ccfa73c36ee1ab71fe2e96ecf0619ef31ca4327eaf877f8dd10d18d",
+      "sessionID": "2026-12-04T13-05-21Z-22A4B5",
+      "measuredRequests": 237,
+      "reason": "Entire initial Mac protocol excluded after sleep interruption / severe drift; replaced with all six conditions under sleep/App Nap protection; no latency-based row filtering"
+    },
+    {
+      "file": "reports/data/excluded-performance-pilot/mlx32.json",
+      "sha256": "d56a7d9929714d63a16bb0aa33c0f25b3e87dd9db6441aee202203360d87636c",
+      "sessionID": "2026-12-04T12-52-42Z-CD6AFF",
+      "measuredRequests": 450,
+      "reason": "Entire initial Mac protocol excluded after sleep interruption / severe drift; replaced with all six conditions under sleep/App Nap protection; no latency-based row filtering"
+    }
+  ],
+  "iOSInfrastructureFailures": "First two matrix attempts failed before inference because device was locked. Kept in provenance index; not counted as zero latency.",
+  "smokes": "Three-text functional runs and warmups excluded from all main statistics."
+}

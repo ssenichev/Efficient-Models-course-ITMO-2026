@@ -1,4 +1,10 @@
-# Точка продолжения: VoiceLab
+# Точка продолжения: расширенный performance benchmark
+
+Актуальный протокол: [PERFORMANCE.md](PERFORMANCE.md). Новая серия и графики:
+[PERFORMANCE_RESULTS.md](../reports/PERFORMANCE_RESULTS.md).
+
+Ниже сохранена история первого CPU-запуска; это прежний набор из 6 фраз.
+
 
 Нативный путь текст → Kokoro → ExecuTorch → XNNPACK CPU → речь проверен
 на Mac и физическом iPhone в FP32 и mixed INT8. Это уже не блокер.
