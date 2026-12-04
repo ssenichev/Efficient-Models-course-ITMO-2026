@@ -5,6 +5,19 @@ MLX / Metal GPU и ExecuTorch / XNNPACK CPU, несколько форматов
 экспорт моделей и воспроизводимое сравнение производительности.
 ExecuTorch согласован как актуальная замена PyTorch Mobile.
 
+## Мотивация и задача
+
+Локальному голосовому ассистенту нужна TTS, которая озвучивает ответ без
+облачного speech API. На телефоне важны задержка и память: в дальнейшем эти
+ресурсы придётся делить с локальной LLM. Сам LLM-агент в проект не входит.
+
+Задача — запустить Kokoro на Mac и физическом iPhone, сравнить несколько
+форматов весов и runtime, проверить реальное ускорение и расход памяти.
+Меньший checkpoint не гарантирует меньшую latency или сохранение звучания,
+поэтому размер, скорость и экспертная оценка рассматриваются отдельно.
+
+## Результаты эксперимента
+
 **Результаты основной серии, 4 декабря 2026:** 90 фраз × 5 проходов, 14 условий, **6300 запросов**. Три warmup на условие исключены.
 
 | Устройство | Условие | N | p50, ms | p99, ms | RTF | Footprint, MiB | Thermal |
@@ -32,7 +45,10 @@ ExecuTorch согласован как актуальная замена PyTorch
 
 Отчёты: [основная серия](reports/PERFORMANCE_RESULTS.md), [исходная PyTorch CPU/MPS](reports/PYTORCH_REFERENCE.md), [thermal-контроль](reports/THERMAL_RECHECK.md). Полные JSON и CSV находятся в `reports/data/`.
 
-## Что реализовано
+## Выполненные работы
+
+Последовательность: запуск исходной модели → интеграция MLX и ExecuTorch →
+экспорт / подготовка вариантов весов → измерения на устройствах → анализ и отчёт.
 
 - Общий macOS/iOS app: ввод текста, выбор модели, речь, JSON/CSV/WAV export.
 - MLX original F32, сохранённый F16, готовые mixed W8 и W4 checkpoint.
@@ -65,6 +81,30 @@ Native Release: Xcode 27.2, Mac17,2 (M5, 16 GiB), iPhone18,3 (iPhone 17).
 Ревизии / SHA: [checkpoint audit](reports/data/checkpoint-audit.json),
 [F16](reports/data/mlx16-audit.json), [W4](reports/data/mlx4-audit.json),
 [CPU manifest](reports/data/executorch-bundle-manifest.json).
+
+## Модель, архитектура и использованные работы
+
+Логическая цепочка Kokoro: текст → английский G2P → predictor длительностей
+и признаков → alignment → vocoder → waveform. В CPU-экспорте predictor и
+vocoder — два метода `.pte`; alignment и генерация noise выполняются на host.
+Для переносимого графа адаптированы recurrent и STFT-операции. Поэтому
+сравниваются полные реализации, а не один неизменный граф в разных runtime.
+
+- **[StyleTTS 2](https://arxiv.org/abs/2306.07691)** даёт архитектурный контекст
+  style conditioning и duration modeling. Kokoro использует производную
+  архитектуру; ему не приписываются все блоки и результаты StyleTTS 2.
+- **[iSTFTNet](https://arxiv.org/abs/2203.02395)** использует inverse STFT при
+  восстановлении waveform. Для мобильного переноса важна поддержка таких
+  операций: CPU-граф адаптирован, а eager MPS запускается со штатным real STFT.
+- **[Jacob et al.](https://arxiv.org/abs/1712.05877)** описывают целочисленное
+  представление через scale / zero point. Для проекта это основа понимания
+  quantization; ускорение требует подходящих kernels, а качество TTS необходимо
+  проверять отдельно. MLX weight-only и ExecuTorch dynamic W8A8 — разные схемы.
+
+Подробный обзор, ограничения переноса выводов статей и инженерные источники:
+[docs/PAPERS.md](docs/PAPERS.md). Мы используем открытые веса / реализации;
+собственный вклад — интеграция, exportable CPU-граф, INT8-экспорт, F16-конверсия,
+автоматизация измерений и анализ результатов.
 
 ## Сборка и демо
 
@@ -157,6 +197,29 @@ HTML через Chrome. Установка renderer, команды и пров�
 [slides/README.md](slides/README.md). Старый PPTX оставлен как архив прежнего отчёта;
 актуальные материалы — HTML/PDF.
 
+## Итоговые выводы
+
+1. **MLX F32 оказался самым быстрым native-вариантом на Mac в этой серии.**
+   Его RTF 0,0518 близок к F16 (0,0522); у F16 суммарная речь на 12% длиннее.
+   F16 уменьшил tensor payload с 312 до 156 MiB и endpoint footprint с 1064
+   до 809 MiB. Каст весов не доказывает полностью FP16-вычисления всего графа.
+2. **Готовые mixed W8/W4 не дали ускорения на Mac.** Большая часть параметров
+   остаётся F32; размер payload снизился до 276 / 270 MiB. Меньшая битность
+   части весов сама по себе не определяет скорость всего pipeline.
+3. **Преимущество MLX над PyTorch MPS зависит от метрики.** В этой серии paired
+   RTF лучше примерно на 7%, p99 — 821 против 1353 ms, endpoint footprint —
+   1064 против 6084 MiB. У MPS меньше CPU time. Cache policy и frontend различаются,
+   поэтому это результат конкретных конфигураций, без изолированной оценки framework.
+4. **ExecuTorch INT8 уменьшает PTE на 65,6%.** На Mac paired RTF улучшился
+   в 1,11× к ET FP32 и в 1,22× к исходной eager CPU. Frontend / graph / threadpool
+   различаются. В прежней экспертной проверке INT8 имел слышимые артефакты;
+   этот вариант не объявляется сохраняющим качество.
+5. **iPhone-серия выявила существенный drift.** Начальный F32 был nominal/fair,
+   поздние условия — serious; повтор того же F32 в конце медленнее в 1,69×.
+   Чистое влияние backend / битности не установлено. Следующие эксперименты:
+   охлаждение и сбалансированный порядок, профиль dtype / operators, streaming
+   TTFA, энергопотребление и совместный запуск с LLM.
+
 ## Границы выводов
 
 Одна сессия на конфигурацию, один Mac и один iPhone, фиксированный порядок условий;
@@ -170,7 +233,7 @@ RNG и готовность host samples; загрузка, SHA, WAV и playback
 lifetime peak RSS; CPU time не является энергией. MLX recycled-buffer cache ограничен 128 MiB;
 это не лимит всей памяти, а у MPS действует стандартная cache policy.
 
-Качество повторно не оценивалось по запросу пользователя. Ранее один слушатель
+В расширенной performance-серии качество повторно не оценивалось. Ранее один слушатель
 предпочёл FP32 во всех трёх A/B-парах с INT8; у INT8 были слышимые артефакты:
 [экспертная проверка](reports/EXPERT_LISTENING.md). Performance не доказывает
 сохранение качества. Streaming TTFA, энергия и совместная нагрузка с LLM — продолжение.
@@ -180,6 +243,17 @@ lifetime peak RSS; CPU time не является энергией. MLX recycled
 [LOCAL_ANALYSIS.md](reports/LOCAL_ANALYSIS.md). Их таблицы из 6 фраз не смешиваются
 с новой серией. Root Dockerfile предназначен для прежнего Linux CPU baseline;
 Metal и iOS собираются нативно на Mac.
+
+## Зависимости и Docker
+
+Основные воспроизводимые окружения: `apple/Dependencies/Package.resolved`,
+`executorch/uv.lock`, корневой `uv.lock` и полный
+`reports/data/pytorch-reference-environment.txt` для eager baseline.
+Ревизии моделей / SHA и исходные измерения сохранены в `reports/data/`.
+
+Нативные Metal / iOS-сборки требуют Apple Silicon и Xcode. Опубликованного
+DockerHub image для них нет. Имеющийся [Dockerfile](Dockerfile) предназначен
+для прежнего Linux CPU baseline, а не для воспроизведения Apple-измерений.
 
 ## Исходная PyTorch на Mac
 
