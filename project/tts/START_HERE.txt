@@ -1,0 +1,17 @@
+VoiceLab: Kokoro / MLX GPU и ExecuTorch CPU FP32/INT8.
+
+Оба CPU-варианта уже проверены на Mac и физическом iPhone.
+Результаты: reports/EXECUTORCH_APPLE_RESULTS.md.
+
+Из project/tts:
+bash scripts/install_et_assets.sh
+bash scripts/mlx_mac.sh
+
+Готовые .pte берутся из artifacts/VoiceLabET (отдельный архив моделей)
+или экспортируются: bash scripts/prepare_executorch.sh
+
+Для повторных Mac-замеров:
+bash scripts/native_benchmark_mac.sh mlx-bf16,mlx-8bit,et-fp32,et-int8 3
+
+iPhone, сборка и автоэкспорт: docs/EXECUTORCH.md.
+Презентация: slides/project-report.pptx.

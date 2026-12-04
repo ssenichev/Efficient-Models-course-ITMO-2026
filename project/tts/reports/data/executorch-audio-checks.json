@@ -1,0 +1,114 @@
+[
+  {
+    "id": "47DFF7A5-E344-4AFF-9E29-B9CC81E2619C",
+    "precision": "fp32",
+    "frames": 57000,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "B16D26D5-5E2D-4FB6-B771-339153039DF9",
+    "precision": "fp32",
+    "frames": 69000,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "B970C066-979F-416F-B5CA-48AA36D41F95",
+    "precision": "fp32",
+    "frames": 61800,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "1E05EBDE-B310-4999-8001-4926F8C048EB",
+    "precision": "fp32",
+    "frames": 85800,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "0873E863-E711-4805-8436-923F6F949277",
+    "precision": "fp32",
+    "frames": 82200,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "0993CC85-3D4B-49A0-A34C-BED3A146F211",
+    "precision": "fp32",
+    "frames": 163800,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "537F4AEA-9BEC-4CB4-A4EF-C2E3AFC44A27",
+    "precision": "fp32",
+    "frames": 238800,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "902366B2-AA86-4219-A314-EE47187F3909",
+    "precision": "int8",
+    "frames": 58200,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "6A6396F3-991C-4EA9-9B3B-F6721E916C73",
+    "precision": "int8",
+    "frames": 69600,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "6FB28B80-8DFC-4701-9A78-BF9B6EEA007C",
+    "precision": "int8",
+    "frames": 61200,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "340D7987-3A66-4509-843A-7F572EB1C657",
+    "precision": "int8",
+    "frames": 85800,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "0B0CDF1A-9DA8-49FF-BF89-FA53A94CB655",
+    "precision": "int8",
+    "frames": 81600,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "B89BF84F-E597-4DE8-B9CF-260B30C15E48",
+    "precision": "int8",
+    "frames": 162600,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  },
+  {
+    "id": "60FB378D-BE12-4027-AF45-EC44B77C9D19",
+    "precision": "int8",
+    "frames": 238200,
+    "sampleRate": 24000,
+    "valid": true,
+    "clippedFraction": 0.0
+  }
+]

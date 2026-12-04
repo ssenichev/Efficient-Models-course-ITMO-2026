@@ -1,0 +1,17 @@
+{
+  "baselineTensorDtypes": {
+    "F32": 548
+  },
+  "quantizedTensorDtypes": {
+    "F32": 635,
+    "U32": 87
+  },
+  "packedWeightTensors": 87,
+  "matchedBaselineTensors": 87,
+  "baselineElements": 81763410,
+  "elementsInPackedWeightTensors": 13151232,
+  "packedWeightElementFraction": 0.16084495497435833,
+  "baselinePayloadBytes": 327053640,
+  "quantizedPayloadBytes": 289243848,
+  "note": "Storage inspection, not a profile of runtime arithmetic or FLOPs. U32 stores packed quantized values."
+}

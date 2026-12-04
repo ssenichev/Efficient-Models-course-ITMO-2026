@@ -1,0 +1,38 @@
+[
+  {
+    "pair": 1,
+    "label": "A",
+    "condition": "iPhone/8-bit",
+    "sourceID": "DA1C9E73-0ACC-4CAC-8987-191BB0466360"
+  },
+  {
+    "pair": 1,
+    "label": "B",
+    "condition": "Mac/original checkpoint",
+    "sourceID": "BE20E7E2-0C53-4F31-91B9-45294975D5AD"
+  },
+  {
+    "pair": 2,
+    "label": "A",
+    "condition": "iPhone/8-bit",
+    "sourceID": "74031248-4DDB-490C-AB0D-C7AD1446592A"
+  },
+  {
+    "pair": 2,
+    "label": "B",
+    "condition": "Mac/original checkpoint",
+    "sourceID": "C348DB34-9CCD-413F-BA97-0D43CCEE7D99"
+  },
+  {
+    "pair": 3,
+    "label": "A",
+    "condition": "Mac/original checkpoint",
+    "sourceID": "EDF3E5D4-0601-4ED4-95D0-F27687001553"
+  },
+  {
+    "pair": 3,
+    "label": "B",
+    "condition": "iPhone/8-bit",
+    "sourceID": "57C1CC4C-FFDC-4610-AC14-DE33223C5E0C"
+  }
+]

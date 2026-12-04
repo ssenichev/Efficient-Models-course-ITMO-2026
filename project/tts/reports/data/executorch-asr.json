@@ -1,0 +1,132 @@
+{
+  "model": "facebook/wav2vec2-base-960h",
+  "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+  "sourceSession": "2026-12-03T22-33-23Z-c52665",
+  "reportSHA256": "a168a12e0af048c32ae6b2cd0abdf8ccb3c765d04ad338a6ed59dfa0f062a650",
+  "normalization": "lowercase ASCII words; punctuation removed",
+  "scope": "ASR proxy on a small English set, not naturalness, MOS or human expert evaluation",
+  "totals": {
+    "ExecuTorch FP32 · CPU": {
+      "errors": 0,
+      "words": 81,
+      "utterances": 6,
+      "wer": 0.0
+    },
+    "ExecuTorch INT8 · CPU": {
+      "errors": 0,
+      "words": 81,
+      "utterances": 6,
+      "wer": 0.0
+    }
+  },
+  "rows": [
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "B16D26D5-5E2D-4FB6-B771-339153039DF9",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "B970C066-979F-416F-B5CA-48AA36D41F95",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "1E05EBDE-B310-4999-8001-4926F8C048EB",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "0873E863-E711-4805-8436-923F6F949277",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "0993CC85-3D4B-49A0-A34C-BED3A146F211",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "537F4AEA-9BEC-4CB4-A4EF-C2E3AFC44A27",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "6A6396F3-991C-4EA9-9B3B-F6721E916C73",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "6FB28B80-8DFC-4701-9A78-BF9B6EEA007C",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "340D7987-3A66-4509-843A-7F572EB1C657",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "0B0CDF1A-9DA8-49FF-BF89-FA53A94CB655",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "B89BF84F-E597-4DE8-B9CF-260B30C15E48",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "60FB378D-BE12-4027-AF45-EC44B77C9D19",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31
+    }
+  ]
+}

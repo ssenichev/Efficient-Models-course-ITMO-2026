@@ -1,0 +1,20 @@
+[
+  {
+    "sessionID": "2026-12-04T11-16-10Z-25215F",
+    "reportSHA256": "0f883714ad396b69760798baa5d6e70477cdf578d1127a7f158087c5eaddcf81",
+    "platform": "macOS",
+    "hardware": "Mac17,2"
+  },
+  {
+    "sessionID": "2026-12-04T11-23-37Z-B8E5FC",
+    "reportSHA256": "d393fd34cc26167ff0b332c647371eb697492c7ced58ac7f46b9923b71ea5f42",
+    "platform": "iOS",
+    "hardware": "iPhone18,3"
+  },
+  {
+    "sessionID": "2026-12-04T11-25-17Z-0C0E73",
+    "reportSHA256": "4d2086a51526acfc785a6cf62b9c966cde97d3fb6ccb24bbc6a4865b8a2a4995",
+    "platform": "iOS",
+    "hardware": "iPhone18,3"
+  }
+]

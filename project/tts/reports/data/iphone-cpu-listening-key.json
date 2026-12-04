@@ -1,0 +1,38 @@
+{
+  "pair-1-A.wav": {
+    "model": "ExecuTorch INT8 · CPU",
+    "measurementID": "A22375CB-C17C-471B-9CCB-DA000BBABB3D",
+    "sessionID": "2026-12-04T11-23-37Z-B8E5FC",
+    "platform": "iOS"
+  },
+  "pair-1-B.wav": {
+    "model": "ExecuTorch FP32 · CPU",
+    "measurementID": "7801D8FA-1E74-4B3D-8CE9-75633068B65F",
+    "sessionID": "2026-12-04T11-23-37Z-B8E5FC",
+    "platform": "iOS"
+  },
+  "pair-2-A.wav": {
+    "model": "ExecuTorch INT8 · CPU",
+    "measurementID": "728841DE-6DDC-43BB-9AC3-A8DE02BD107B",
+    "sessionID": "2026-12-04T11-23-37Z-B8E5FC",
+    "platform": "iOS"
+  },
+  "pair-2-B.wav": {
+    "model": "ExecuTorch FP32 · CPU",
+    "measurementID": "30911272-BD48-4BFD-B7EC-9B056BD21467",
+    "sessionID": "2026-12-04T11-23-37Z-B8E5FC",
+    "platform": "iOS"
+  },
+  "pair-3-A.wav": {
+    "model": "ExecuTorch FP32 · CPU",
+    "measurementID": "5EFEA7B6-B882-44D1-AC84-E0BBE35A2443",
+    "sessionID": "2026-12-04T11-23-37Z-B8E5FC",
+    "platform": "iOS"
+  },
+  "pair-3-B.wav": {
+    "model": "ExecuTorch INT8 · CPU",
+    "measurementID": "448E4B62-A4E2-4E53-870C-838A582043A2",
+    "sessionID": "2026-12-04T11-23-37Z-B8E5FC",
+    "platform": "iOS"
+  }
+}

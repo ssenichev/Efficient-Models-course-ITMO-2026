@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/pytorch/executorch",
+  "revision": "56cc93a96d5fb8d21554ec5f00fbad5a5b228bc4",
+  "branchAtPin": "swiftpm-1.5.0",
+  "archiveSHA256": "bd71ccde4580e15d8ec33b82947d23a19e1466ca1b234bf1b4b3bc2cb5bfc025",
+  "note": "SwiftPM manifest restricted to release CPU targets; original manifest retained as Package.upstream.swift.txt. Upstream binary checksums and linker settings preserved.",
+  "upstreamManifestSHA256": "800f51b92756a229ab3bfd1a3682d4f15ed8c409b9d0cf640ec0851bf18459f4",
+  "selectedTargets": [
+    "executorch",
+    "backend_xnnpack",
+    "kernels_optimized",
+    "kernels_quantized",
+    "threadpool"
+  ]
+}

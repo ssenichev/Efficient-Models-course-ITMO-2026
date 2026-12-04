@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-04",
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "swift": "swift-driver version: 1.168.6 Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)\nTarget: arm64-apple-macosx26.0",
+  "macOS": "ProductName:\t\tmacOS\nProductVersion:\t\t26.6.2\nBuildVersion:\t\t25G83",
+  "macReleaseBuildPassed": true,
+  "iOSReleaseBuildPassed": true,
+  "iosSigningContext": "local GUI Terminal; benchmark launched via devicectl over SSH",
+  "swiftPackageLockSHA256": "64725c7dfb7672df7e22d391a71121ddce685573a637a98a9b1b074a84bf8bb1",
+  "macOSExecutableSHA256": "48d8dc3a15f5b3024277d3538eb97a3d4a2143952ba8df3dd6e6c4b2569980bd",
+  "iOSExecutableSHA256": "31d16d5950edb13a34237adceb87afe7a1ff062b1a89581a1dff0dad96f95573",
+  "swiftSourceSHA256": {
+    "apple/VoiceLab/BenchmarkLaunch.swift": "164513920385441de15be91c129ab1c3cab0900d9b6396d85efe1946c8d597d3",
+    "apple/VoiceLab/ContentView.swift": "e0b132335b9c1822dff3e00ec94dfbf4d9a914a318dcc0495c348cf48f78c7c5",
+    "apple/VoiceLab/ETKokoro.swift": "254034ddfd7f8c77502bdc4798089e8250cfd0a0fa7921dc11d5b55b6c370513",
+    "apple/VoiceLab/Experiment.swift": "99cf8e5114bc26350136b6a70263283458e861b3f0beaa59f8e755270f5386e8",
+    "apple/VoiceLab/ReportStore.swift": "e7a133d45401d67ec81db529c295aa5697f7247c36812aa46455ad630863bde1",
+    "apple/VoiceLab/SpeechEngine.swift": "3200596e9a4be9bf807193c25da679c01bcdf18a812ad4d0bd2c6f412719cd8d",
+    "apple/VoiceLab/VoiceController.swift": "c36dfecae666d2c2c68c36fecd96b54d40205437e8699c15c10e255a1ce039f6",
+    "apple/VoiceLab/VoiceLabApp.swift": "4d8660d090821683ae8bdc97237987dddc02d4596cef6586d5ee26d3934f4c56"
+  }
+}

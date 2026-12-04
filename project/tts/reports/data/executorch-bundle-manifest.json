@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "runtime": "ExecuTorch",
+  "runtimeVersion": "1.5.0",
+  "torchVersion": "2.14.0",
+  "backend": "XNNPACK CPU",
+  "source": {
+    "repository": "hexgrad/Kokoro-82M",
+    "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+    "sha256": {
+      "config.json": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f",
+      "kokoro-v1_0.pth": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4",
+      "voices/af_heart.pt": "0ab5709b8ffab19bfd849cd11d98f75b60af7733253ad0d67b12382a102cb4ff"
+    }
+  },
+  "sampleRate": 24000,
+  "samplesPerFrame": 600,
+  "maxPhonemes": 256,
+  "maxFrames": 800,
+  "styleDim": 256,
+  "styleRows": 510,
+  "voice": "af_heart",
+  "variants": {
+    "fp32": {
+      "path": "fp32/kokoro.pte",
+      "sha256": "3fe0c7a36cfa91a0118e308958fd3c2d0e8d4aee0ca1301a95c79e646f9f4771",
+      "bytes": 325398000,
+      "quantization": {
+        "scheme": "FP32",
+        "rolledLSTMs": 6,
+        "bakedWeightNorms": 89,
+        "equivalentRewrites": {
+          "gelu": 1,
+          "instance_norm": 70,
+          "adain": 73,
+          "snake": 8
+        },
+        "delegation": {
+          "predict": {
+            "delegatedNodes": 476,
+            "portableNodes": 520,
+            "subgraphs": 107,
+            "portableOps": {
+              "scalar_tensor": 1,
+              "aten_full_default": 11,
+              "sym_size": 1,
+              "aten_embedding_default": 4,
+              "aten_slice_copy_tensor": 2,
+              "aten_unsqueeze_copy_default": 8,
+              "aten_expand_copy_default": 51,
+              "getitem": 190,
+              "aten_native_layer_norm_default": 31,
+              "aten_view_copy_default": 90,
+              "aten_mul_scalar": 24,
+              "dim_order_ops__to_dim_order_copy_default": 2,
+              "aten_where_self": 13,
+              "aten_eq_scalar": 12,
+              "aten_full_like_default": 12,
+              "aten_logical_not_default": 24,
+              "aten_any_dim": 12,
+              "aten_select_copy_int": 15,
+              "aten_flip_default": 10,
+              "scan": 5,
+              "aten_sum_dim_int_list": 1,
+              "aten_round_default": 1
+            },
+            "scope": "top-level graph; recurrent scan loop kernels remain FP32 portable"
+          },
+          "vocode": {
+            "delegatedNodes": 1749,
+            "portableNodes": 515,
+            "subgraphs": 64,
+            "portableOps": {
+              "aten_full_default": 2,
+              "aten_arange_start_step": 10,
+              "dim_order_ops__to_dim_order_copy_default": 20,
+              "sym_size": 2,
+              "aten_permute_copy_default": 11,
+              "mul": 6,
+              "truediv": 4,
+              "scalar_tensor": 8,
+              "sub": 3,
+              "add": 2,
+              "aten_ne_scalar": 1,
+              "aten_expand_copy_default": 4,
+              "sym_float": 2,
+              "aten_view_copy_default": 149,
+              "aten_eq_scalar": 2,
+              "aten_clamp_default": 3,
+              "aten_abs_default": 2,
+              "aten_sub_tensor": 2,
+              "getitem": 243,
+              "aten_unsqueeze_copy_default": 7,
+              "aten_select_copy_int": 3,
+              "aten_flip_default": 2,
+              "scan": 1,
+              "aten_slice_copy_tensor": 3,
+              "aten_add_tensor": 2,
+              "aten_index_tensor": 10,
+              "aten_squeeze_copy_dims": 3,
+              "aten_gt_scalar": 1,
+              "aten_remainder_scalar": 1,
+              "aten_cumsum_default": 1,
+              "aten_lt_scalar": 1,
+              "aten_atan2_default": 1,
+              "aten_bitwise_and_tensor": 1,
+              "aten_full_like_default": 1,
+              "aten_where_self": 1
+            },
+            "scope": "top-level graph; recurrent scan loop kernels remain FP32 portable"
+          }
+        },
+        "remainingQuantizedOpsOutsideXNNPACK": [],
+        "validation": {
+          "status": "passed",
+          "cases": [
+            {
+              "text": "Hello! Your local assistant is ready.",
+              "phonemes": 40,
+              "frames": 115,
+              "durationsEqualAdaptedEager": true,
+              "vocoderRelativeL2": 0.016914907842874527,
+              "rms": 0.05257238820195198,
+              "peak": 0.3713344931602478,
+              "samples": 69000
+            },
+            {
+              "text": "Your meeting starts at three thirty in room twenty four.",
+              "phonemes": 58,
+              "frames": 143,
+              "durationsEqualAdaptedEager": true,
+              "vocoderRelativeL2": 0.018100716173648834,
+              "rms": 0.057108938694000244,
+              "peak": 0.473429411649704,
+              "samples": 85800
+            }
+          ],
+          "scope": "FP32: adapted-eager conversion parity. INT8: technical checks and recorded error; human quality is not established."
+        }
+      }
+    },
+    "int8": {
+      "path": "int8/kokoro.pte",
+      "sha256": "e904304b06fc804a450a966f5ef7d326ff70628f635e56bf2ea659b649fd3c97",
+      "bytes": 111804528,
+      "quantization": {
+        "scheme": "W8A8 dynamic per-channel RTN (mixed)",
+        "rolledLSTMs": 6,
+        "bakedWeightNorms": 89,
+        "equivalentRewrites": {
+          "gelu": 1,
+          "instance_norm": 70,
+          "adain": 73,
+          "snake": 8
+        },
+        "floatStyleProjections": 73,
+        "convolutionsAs2D": 90,
+        "predictInt8WeightTensors": 88,
+        "vocodeInt8WeightTensors": 88,
+        "delegation": {
+          "predict": {
+            "delegatedNodes": 859,
+            "portableNodes": 626,
+            "subgraphs": 169,
+            "portableOps": {
+              "scalar_tensor": 1,
+              "aten_full_default": 11,
+              "getitem": 290,
+              "sym_size": 1,
+              "aten_embedding_default": 4,
+              "aten_slice_copy_tensor": 2,
+              "aten_unsqueeze_copy_default": 8,
+              "aten_expand_copy_default": 51,
+              "aten_native_layer_norm_default": 31,
+              "aten_view_copy_default": 96,
+              "aten_mul_scalar": 24,
+              "dim_order_ops__to_dim_order_copy_default": 2,
+              "aten_where_self": 13,
+              "aten_eq_scalar": 12,
+              "aten_full_like_default": 12,
+              "aten_logical_not_default": 24,
+              "aten_any_dim": 12,
+              "aten_select_copy_int": 15,
+              "aten_flip_default": 10,
+              "scan": 5,
+              "aten_sum_dim_int_list": 1,
+              "aten_round_default": 1
+            },
+            "scope": "top-level graph; recurrent scan loop kernels remain FP32 portable"
+          },
+          "vocode": {
+            "delegatedNodes": 2272,
+            "portableNodes": 885,
+            "subgraphs": 123,
+            "portableOps": {
+              "aten_full_default": 2,
+              "aten_arange_start_step": 10,
+              "getitem": 441,
+              "dim_order_ops__to_dim_order_copy_default": 18,
+              "sym_size": 2,
+              "aten_permute_copy_default": 11,
+              "mul": 6,
+              "sub": 3,
+              "scalar_tensor": 8,
+              "add": 2,
+              "truediv": 4,
+              "aten_ne_scalar": 1,
+              "aten_expand_copy_default": 4,
+              "sym_float": 2,
+              "aten_view_copy_default": 323,
+              "aten_abs_default": 2,
+              "aten_eq_scalar": 2,
+              "aten_clamp_default": 3,
+              "aten_slice_copy_tensor": 3,
+              "aten_sub_tensor": 2,
+              "aten_unsqueeze_copy_default": 7,
+              "aten_select_copy_int": 3,
+              "aten_flip_default": 2,
+              "scan": 1,
+              "aten_add_tensor": 2,
+              "aten_index_tensor": 10,
+              "aten_squeeze_copy_dims": 3,
+              "aten_gt_scalar": 1,
+              "aten_remainder_scalar": 1,
+              "aten_cumsum_default": 1,
+              "aten_lt_scalar": 1,
+              "aten_atan2_default": 1,
+              "aten_bitwise_and_tensor": 1,
+              "aten_full_like_default": 1,
+              "aten_where_self": 1
+            },
+            "scope": "top-level graph; recurrent scan loop kernels remain FP32 portable"
+          }
+        },
+        "remainingQuantizedOpsOutsideXNNPACK": [],
+        "validation": {
+          "status": "passed",
+          "cases": [
+            {
+              "text": "Hello! Your local assistant is ready.",
+              "phonemes": 40,
+              "frames": 116,
+              "durationsEqualAdaptedEager": false,
+              "vocoderRelativeL2": 1.333318829536438,
+              "rms": 0.051246143877506256,
+              "peak": 0.34609800577163696,
+              "samples": 69600
+            },
+            {
+              "text": "Your meeting starts at three thirty in room twenty four.",
+              "phonemes": 58,
+              "frames": 143,
+              "durationsEqualAdaptedEager": false,
+              "vocoderRelativeL2": 1.3329734802246094,
+              "rms": 0.054128240793943405,
+              "peak": 0.35869210958480835,
+              "samples": 85800
+            }
+          ],
+          "scope": "FP32: adapted-eager conversion parity. INT8: technical checks and recorded error; human quality is not established."
+        }
+      }
+    }
+  },
+  "files": {
+    "config.json": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f",
+    "voices/af_heart.bin": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b"
+  }
+}

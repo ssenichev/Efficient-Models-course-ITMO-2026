@@ -1,0 +1,20 @@
+[
+  {
+    "archive": "2026-12-03T20-32-16Z-0F2E67.zip",
+    "archiveSHA256": "0bcf649fe91691c28c7d681821470751736441660c484c864c76be7ae1a1791e",
+    "sessionID": "2026-12-03T20-32-16Z-0F2E67",
+    "reportSHA256": "8921523c3fce7f77ec903f949151388943071df8212c6ed6c9f27b4e26a860ff"
+  },
+  {
+    "archive": "local.zip",
+    "archiveSHA256": "3b8b8907ba8789c6028029946c7868fa44ac75aa1de5daba914fac4916ca36ce",
+    "sessionID": "2026-12-03T21-25-54Z-8F4027",
+    "reportSHA256": "380271d84456b0951fe16bcb643330fa04b3c13ee42bba1ff76e28cfb2443534"
+  },
+  {
+    "archive": "2026-12-03T21-01-40Z-7332C2.zip",
+    "archiveSHA256": "e0d202025856372db88c945e49098f7cc0ecb7a3b95a751177590a928eb44774",
+    "sessionID": "2026-12-03T21-01-40Z-7332C2",
+    "reportSHA256": "100a34e20e39e4ab66ade65aa08719925c9a65880a0031ef18c6364649699126"
+  }
+]

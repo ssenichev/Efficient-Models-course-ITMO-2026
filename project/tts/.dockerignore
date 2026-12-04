@@ -1,0 +1,9 @@
+.venv
+artifacts
+runs
+vendor
+reports
+slides
+tests
+__pycache__
+.env*

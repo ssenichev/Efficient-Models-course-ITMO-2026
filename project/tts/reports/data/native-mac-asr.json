@@ -1,0 +1,757 @@
+{
+  "model": "facebook/wav2vec2-base-960h",
+  "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+  "sourceSession": "2026-12-04T11-16-10Z-25215F",
+  "reportSHA256": "0f883714ad396b69760798baa5d6e70477cdf578d1127a7f158087c5eaddcf81",
+  "normalization": "lowercase ASCII words; punctuation removed",
+  "scope": "ASR proxy on a small English set, not naturalness, MOS or human expert evaluation",
+  "distinctAudioFiles": 24,
+  "totals": {
+    "BF16": {
+      "errors": 0,
+      "words": 243,
+      "utterances": 18,
+      "wer": 0.0
+    },
+    "8-bit": {
+      "errors": 0,
+      "words": 243,
+      "utterances": 18,
+      "wer": 0.0
+    },
+    "ExecuTorch FP32 · CPU": {
+      "errors": 0,
+      "words": 243,
+      "utterances": 18,
+      "wer": 0.0
+    },
+    "ExecuTorch INT8 · CPU": {
+      "errors": 0,
+      "words": 243,
+      "utterances": 18,
+      "wer": 0.0
+    }
+  },
+  "rows": [
+    {
+      "condition": "BF16",
+      "id": "5FF37E25-40D8-4AFC-85CC-DBD467616064",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "919f5ce468b6b0cb8be158e7192bbc8a0e9099d84cd4801149f128b6edc9948b"
+    },
+    {
+      "condition": "BF16",
+      "id": "589638A7-C7BE-4749-94A4-6FB9F9C0C8AA",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "43f3fce891b3ebe14a3a1d4f7e0479d0aac671096a4024d6c74426b5e4bf3293"
+    },
+    {
+      "condition": "BF16",
+      "id": "DEFA13DD-74D0-4B22-A609-A8273AEC2400",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "de692d8ddd064439e0658db81f7f1891704193afede1c626028610f97ead90a3"
+    },
+    {
+      "condition": "BF16",
+      "id": "B30FE30D-81D7-4FB9-A51E-0882467B5C39",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "4ed86408543547ccdd12acd93b7ebbefe4f3af932b32b80fa984e0976bcd94ed"
+    },
+    {
+      "condition": "BF16",
+      "id": "8270AD42-85FD-42BB-8912-7C073D09A597",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "42ea91ac62c67639cf0aaa2c044a8637556fa833e37ae5950d9780172e03af23"
+    },
+    {
+      "condition": "BF16",
+      "id": "27ABC8F3-CADB-4888-B401-CE7C13755D8F",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "b2dfc31bba2842f7eedb7ddab339057b0e06443de5d52bf572fa36771b562fe1"
+    },
+    {
+      "condition": "BF16",
+      "id": "8EA71466-FD19-446E-8734-9E75DFFD96F7",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "919f5ce468b6b0cb8be158e7192bbc8a0e9099d84cd4801149f128b6edc9948b"
+    },
+    {
+      "condition": "BF16",
+      "id": "EC5F33CC-EC6F-4399-A22D-8EE385E1FCA6",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "43f3fce891b3ebe14a3a1d4f7e0479d0aac671096a4024d6c74426b5e4bf3293"
+    },
+    {
+      "condition": "BF16",
+      "id": "A0644AD9-190E-47B7-8845-48B452EA3603",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "de692d8ddd064439e0658db81f7f1891704193afede1c626028610f97ead90a3"
+    },
+    {
+      "condition": "BF16",
+      "id": "065F20A8-DCA8-4787-A7B3-A377C9203487",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "4ed86408543547ccdd12acd93b7ebbefe4f3af932b32b80fa984e0976bcd94ed"
+    },
+    {
+      "condition": "BF16",
+      "id": "74457C1B-E180-45C1-8438-C537CBBD4C07",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "42ea91ac62c67639cf0aaa2c044a8637556fa833e37ae5950d9780172e03af23"
+    },
+    {
+      "condition": "BF16",
+      "id": "060A91EC-5DA5-4A11-AAE9-63D9D91758AC",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "b2dfc31bba2842f7eedb7ddab339057b0e06443de5d52bf572fa36771b562fe1"
+    },
+    {
+      "condition": "BF16",
+      "id": "7B669F75-284E-4C3A-B255-CFAD55FEC56F",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "919f5ce468b6b0cb8be158e7192bbc8a0e9099d84cd4801149f128b6edc9948b"
+    },
+    {
+      "condition": "BF16",
+      "id": "12A7E42C-FCB2-47F8-8184-58ADAB1A09B1",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "43f3fce891b3ebe14a3a1d4f7e0479d0aac671096a4024d6c74426b5e4bf3293"
+    },
+    {
+      "condition": "BF16",
+      "id": "74F0B69C-9242-4C29-88D5-283DBB059D9B",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "de692d8ddd064439e0658db81f7f1891704193afede1c626028610f97ead90a3"
+    },
+    {
+      "condition": "BF16",
+      "id": "94FF1F39-8E55-46FE-A34A-32EF6AA6B43D",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "4ed86408543547ccdd12acd93b7ebbefe4f3af932b32b80fa984e0976bcd94ed"
+    },
+    {
+      "condition": "BF16",
+      "id": "E43F0D26-B447-4617-A226-C30DC7701C12",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "42ea91ac62c67639cf0aaa2c044a8637556fa833e37ae5950d9780172e03af23"
+    },
+    {
+      "condition": "BF16",
+      "id": "4CC47A00-1340-43FE-B02E-6FE42CB44BBB",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "b2dfc31bba2842f7eedb7ddab339057b0e06443de5d52bf572fa36771b562fe1"
+    },
+    {
+      "condition": "8-bit",
+      "id": "FE2AF8B0-F0A7-4206-9758-AC42D9DFC87D",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "3ab5a09015cde6708a78a1fc08deae703a7af7da2121ed3d6a68a436bba01ce4"
+    },
+    {
+      "condition": "8-bit",
+      "id": "3638B58E-F2D6-4C82-904D-2C0B74B2123F",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "9adac6969dc8dd3821ec90c7258ba2f467da99f420f00570e1998026c8a31add"
+    },
+    {
+      "condition": "8-bit",
+      "id": "DD08FD10-6041-4DFD-99DB-30DF259F3FB0",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "71480071d629a072ec1b7634a99bb9cc290d54e4b656e523bd8a6a0c35e4c279"
+    },
+    {
+      "condition": "8-bit",
+      "id": "D03922A5-FF11-45E2-9A99-1A32FF2346BE",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "3eeafd0883fb1c11c4870e2505b0335564f0419d6c94718f4bb1e0e09b43b054"
+    },
+    {
+      "condition": "8-bit",
+      "id": "440B40A3-F7CE-4788-B690-D301DA1686BE",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "bac1c1827b072303116e45c32cb4ebd70d609d0eff63072dd6a471b0cf638ea5"
+    },
+    {
+      "condition": "8-bit",
+      "id": "33E28981-5E19-42D5-85C6-A21A26873CEE",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "818a222455eac19db39470bb5ddcb704984fef5cfb8b9e2b05a521f151f0c796"
+    },
+    {
+      "condition": "8-bit",
+      "id": "B2D5145E-B60C-47E3-937F-8F9A60D15C7B",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "3ab5a09015cde6708a78a1fc08deae703a7af7da2121ed3d6a68a436bba01ce4"
+    },
+    {
+      "condition": "8-bit",
+      "id": "A30472F3-B418-4334-8BE6-E60E2FA01A09",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "9adac6969dc8dd3821ec90c7258ba2f467da99f420f00570e1998026c8a31add"
+    },
+    {
+      "condition": "8-bit",
+      "id": "45D45BA1-4A30-4441-AAD6-FAFF2DC65EC1",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "71480071d629a072ec1b7634a99bb9cc290d54e4b656e523bd8a6a0c35e4c279"
+    },
+    {
+      "condition": "8-bit",
+      "id": "453BBDCA-7F46-4C35-ADBB-14B5222B5909",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "3eeafd0883fb1c11c4870e2505b0335564f0419d6c94718f4bb1e0e09b43b054"
+    },
+    {
+      "condition": "8-bit",
+      "id": "2264CA84-3712-41C0-98BE-717ABF388DE6",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "bac1c1827b072303116e45c32cb4ebd70d609d0eff63072dd6a471b0cf638ea5"
+    },
+    {
+      "condition": "8-bit",
+      "id": "03AAE2FE-3CC1-49C1-BFC7-3C4744178CB4",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "818a222455eac19db39470bb5ddcb704984fef5cfb8b9e2b05a521f151f0c796"
+    },
+    {
+      "condition": "8-bit",
+      "id": "BE2EEBFA-4CCD-4DD6-B6D3-7A1B931F38F4",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "3ab5a09015cde6708a78a1fc08deae703a7af7da2121ed3d6a68a436bba01ce4"
+    },
+    {
+      "condition": "8-bit",
+      "id": "0D41CAF7-0871-47EA-A372-B161BC4DE0C9",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "9adac6969dc8dd3821ec90c7258ba2f467da99f420f00570e1998026c8a31add"
+    },
+    {
+      "condition": "8-bit",
+      "id": "12E54657-15D7-402C-8AA9-3ED075C0900F",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "71480071d629a072ec1b7634a99bb9cc290d54e4b656e523bd8a6a0c35e4c279"
+    },
+    {
+      "condition": "8-bit",
+      "id": "CCA7C0C9-6A41-40A0-889A-73939312E40D",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "3eeafd0883fb1c11c4870e2505b0335564f0419d6c94718f4bb1e0e09b43b054"
+    },
+    {
+      "condition": "8-bit",
+      "id": "FE8A31C0-86EB-4B8C-9659-1CE79D0122CE",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "bac1c1827b072303116e45c32cb4ebd70d609d0eff63072dd6a471b0cf638ea5"
+    },
+    {
+      "condition": "8-bit",
+      "id": "7E1C652E-6B17-48A3-AB06-5718FB1F3CC5",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "818a222455eac19db39470bb5ddcb704984fef5cfb8b9e2b05a521f151f0c796"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "FEA2D5F9-40A8-48C5-BA14-1DF10980A369",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "ec592d16762b82dd1e9e7121c7d7ef9ffc7cad2d34550b010e7439245c4121fb"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "AF8230B0-0CDB-4AA8-9799-14627B565CE4",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "0c9f198d0bf41a28dcf41a7abc10947a8013e4089d3df49a181cd3da25e7e09b"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "BA6CB935-9E89-49EC-B7FF-85448D297AA5",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "163f1a3c29f1cedce0a96c3268f9ecf819d11677b53c3a33fab8b4b541a15fbe"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "879CC609-ABB8-437D-A218-533777A8D0B5",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "3748acfcb823a78d11a1e056f84e1168bf8864aec14901debfd2ca8302bca252"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "BD4C0FFA-1DEB-4A50-A40F-5DC96E5289D4",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "5ea4a6275a8df3888cb19bb1813b975bd0fe461cb8060418bfb2f03ee6845781"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "CA0DA55F-9F6B-4E3A-861A-D4CE2D59DE53",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "8fa1398b84464475816639ac476f32f56a635a92d8b85d6c1addefa521c2808f"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "167CE6B9-6F17-4D3F-9151-AA862D30BC32",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "ec592d16762b82dd1e9e7121c7d7ef9ffc7cad2d34550b010e7439245c4121fb"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "662BE427-029F-4B83-B37E-34DB0E4559C6",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "0c9f198d0bf41a28dcf41a7abc10947a8013e4089d3df49a181cd3da25e7e09b"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "69D9286B-4457-4AB1-B6BD-BB9428A40979",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "163f1a3c29f1cedce0a96c3268f9ecf819d11677b53c3a33fab8b4b541a15fbe"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "94B4BD47-14CF-4EF4-BC68-CDB0E64611D8",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "3748acfcb823a78d11a1e056f84e1168bf8864aec14901debfd2ca8302bca252"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "CD7A613E-4AAF-46B0-BF35-10C561E60312",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "5ea4a6275a8df3888cb19bb1813b975bd0fe461cb8060418bfb2f03ee6845781"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "6BD93B92-0B73-4EE6-A2A9-232600FFB58F",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "8fa1398b84464475816639ac476f32f56a635a92d8b85d6c1addefa521c2808f"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "8DF2DED2-660D-498D-B3E1-8EB97C6F175D",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "ec592d16762b82dd1e9e7121c7d7ef9ffc7cad2d34550b010e7439245c4121fb"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "D2F4C58C-F645-4180-A61C-3614D909A4A7",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "0c9f198d0bf41a28dcf41a7abc10947a8013e4089d3df49a181cd3da25e7e09b"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "B0A56266-B7F3-4886-B7F9-D740F3C4B261",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "163f1a3c29f1cedce0a96c3268f9ecf819d11677b53c3a33fab8b4b541a15fbe"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "BC725229-F144-4226-8D6D-56569DE0B521",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "3748acfcb823a78d11a1e056f84e1168bf8864aec14901debfd2ca8302bca252"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "866B0585-253E-41F5-A230-501051CCA2D6",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "5ea4a6275a8df3888cb19bb1813b975bd0fe461cb8060418bfb2f03ee6845781"
+    },
+    {
+      "condition": "ExecuTorch FP32 · CPU",
+      "id": "0FB5C0B6-CC7F-4A56-B0A9-0B5254BE099D",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "8fa1398b84464475816639ac476f32f56a635a92d8b85d6c1addefa521c2808f"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "19CAB55A-4B27-4AB0-83C7-07ED2744FCEE",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "6836436acc303e384985d2f7c59a713a270f101ab2b07ef91f7c9c62f6dad511"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "02023639-D740-44E1-ACA4-BEE9F1374FE2",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "903b290a6395e7a012a14d3422ff7a6775044638228c3711620a84930dbd8cab"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "6A02B60D-4B4D-4C5E-B366-4D2DB2ADCAB4",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "26f3e326bdd1eb183518d080dacc85f84ef4579b492a38db0ae4bf2564af3266"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "C318587A-F034-4582-B6C0-C0CBC91ABDAE",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "4ebca4148de26e881f29113b7a6d783cfd69f0c2a5be306725ce824bc4ae448e"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "4F9318C1-9F3E-4F45-B0F8-9A3087C43F02",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "597f85be7579ebd6d1accc83747d5b9bb9b52f7049a4a72798c2c3832cfe8fdb"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "81CA7B6F-9F26-4769-B547-CB8566CC2272",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "0543929783ac82b19c775cd4aad6f51bc0455188c00e408092afc73d023873ec"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "236B8B7F-0F3E-4D40-ABFD-6E5B1A647CF8",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "6836436acc303e384985d2f7c59a713a270f101ab2b07ef91f7c9c62f6dad511"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "C3B6D4B2-0D3B-4172-B9BF-09B4B3F79340",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "903b290a6395e7a012a14d3422ff7a6775044638228c3711620a84930dbd8cab"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "FD0D2309-5366-479C-8D7A-99F4E0EB4960",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "26f3e326bdd1eb183518d080dacc85f84ef4579b492a38db0ae4bf2564af3266"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "9530E9BE-34A5-46F5-8AE5-FF4E6E1C5020",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "4ebca4148de26e881f29113b7a6d783cfd69f0c2a5be306725ce824bc4ae448e"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "75E82733-64C7-470F-9BBF-024D1A2F7F7B",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "597f85be7579ebd6d1accc83747d5b9bb9b52f7049a4a72798c2c3832cfe8fdb"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "BA9DDEFD-08A8-4023-81D7-7CDFF6469EAF",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "0543929783ac82b19c775cd4aad6f51bc0455188c00e408092afc73d023873ec"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "09F552E9-C642-4916-9944-1275BDCDDCFC",
+      "promptID": "short",
+      "reference": "Hello! Your local assistant is ready.",
+      "hypothesis": "HELLO YOUR LOCAL ASSISTANT IS READY",
+      "errors": 0,
+      "referenceWords": 6,
+      "audioSHA256": "6836436acc303e384985d2f7c59a713a270f101ab2b07ef91f7c9c62f6dad511"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "0F915C3E-5DCB-437B-88B2-9366FE4BD6FC",
+      "promptID": "question",
+      "reference": "Would you like me to read the next message?",
+      "hypothesis": "WOULD YOU LIKE ME TO READ THE NEXT MESSAGE",
+      "errors": 0,
+      "referenceWords": 9,
+      "audioSHA256": "903b290a6395e7a012a14d3422ff7a6775044638228c3711620a84930dbd8cab"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "5C6C75A8-FC85-46F2-885A-DA233F128864",
+      "promptID": "numbers",
+      "reference": "Your meeting starts at three thirty in room twenty four.",
+      "hypothesis": "YOUR MEETING STARTS AT THREE THIRTY IN ROOM TWENTY FOUR",
+      "errors": 0,
+      "referenceWords": 10,
+      "audioSHA256": "26f3e326bdd1eb183518d080dacc85f84ef4579b492a38db0ae4bf2564af3266"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "5256B48B-52FB-416B-9616-9B89520766CA",
+      "promptID": "names",
+      "reference": "Elizabeth and Jonathan are waiting in Cambridge.",
+      "hypothesis": "ELIZABETH AND JONATHAN ARE WAITING IN CAMBRIDGE",
+      "errors": 0,
+      "referenceWords": 7,
+      "audioSHA256": "4ebca4148de26e881f29113b7a6d783cfd69f0c2a5be306725ce824bc4ae448e"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "93D6E01E-5B16-4FEA-961B-E122D7073506",
+      "promptID": "medium",
+      "reference": "This answer was generated and spoken entirely on your device, without sending the text to a speech service.",
+      "hypothesis": "THIS ANSWER WAS GENERATED AND SPOKEN ENTIRELY ON YOUR DEVICE WITHOUT SENDING THE TEXT TO A SPEECH SERVICE",
+      "errors": 0,
+      "referenceWords": 18,
+      "audioSHA256": "597f85be7579ebd6d1accc83747d5b9bb9b52f7049a4a72798c2c3832cfe8fdb"
+    },
+    {
+      "condition": "ExecuTorch INT8 · CPU",
+      "id": "761C0D80-4C6B-41F1-A5FE-A1C56EA28975",
+      "promptID": "long",
+      "reference": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.",
+      "hypothesis": "HERE IS THE SUMMARY OF YOUR SCHEDULE START WITH THE PROJECT REVIEW IN THE MORNING LEAVE ENOUGH TIME FOR LUNCH AND FINISH THE DAY BY CHECKING THE RESULTS OF THE EXPERIMENT",
+      "errors": 0,
+      "referenceWords": 31,
+      "audioSHA256": "0543929783ac82b19c775cd4aad6f51bc0455188c00e408092afc73d023873ec"
+    }
+  ]
+}

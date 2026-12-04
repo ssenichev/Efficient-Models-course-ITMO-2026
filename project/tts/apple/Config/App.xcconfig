@@ -1,0 +1,3 @@
+// Optional local override for your Apple development team and bundle identifier.
+ENABLE_USER_SELECTED_FILES = readwrite
+#include? "Local.xcconfig"

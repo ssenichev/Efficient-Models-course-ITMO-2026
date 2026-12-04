@@ -1,0 +1,25 @@
+[project]
+name = "voicelab-executorch"
+version = "0.1.0"
+description = "Kokoro FP32 / INT8 export and inference with ExecuTorch XNNPACK"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "executorch==1.5.0",
+  "torch==2.14.0",
+  "torchao==0.18.0",
+  "kokoro==0.9.4",
+  "transformers==4.57.3",
+  "huggingface-hub==0.36.0",
+  "misaki[en]==0.9.4",
+  "numpy==2.2.6",
+  "scipy==1.15.3",
+  "soundfile==0.13.1",
+  "en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.5"]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'darwin'", "sys_platform == 'linux'"]

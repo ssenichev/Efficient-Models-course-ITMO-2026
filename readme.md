@@ -5,6 +5,12 @@
 - [ИТМО 2025](https://github.com/On-Point-RND/Efficient-Models-course-ITMO-2025)
 - [ШАД 2026](https://github.com/On-Point-RND/CEFM-2026-Computationally-Efficient-Models-YDS)
 
+## Проект: TTS на устройстве
+
+[VoiceLab: Kokoro через MLX и ExecuTorch FP32/INT8](project/tts/README.md) —
+исходники, нативные замеры Mac/iPhone и презентация.
+[Запуск CPU-версии](project/tts/docs/EXECUTORCH.md).
+
 ## Задания и оценивание
 
 | Задание | Описание | Выдаем | Сдаем | Баллы |

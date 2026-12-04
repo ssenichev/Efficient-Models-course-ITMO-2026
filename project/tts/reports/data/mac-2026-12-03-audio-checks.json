@@ -1,0 +1,146 @@
+[
+  {
+    "id": "BE3CBC20-5FC1-4A63-8AD7-733DA9E7DE0E",
+    "sample_rate": 24000,
+    "samples": 174000,
+    "peak_absolute": 0.30264362692832947,
+    "clipped_fraction": 0.0,
+    "rms": 0.04793968597491922
+  },
+  {
+    "id": "D71BB721-D32A-4120-A376-24353BB468F5",
+    "sample_rate": 24000,
+    "samples": 174000,
+    "peak_absolute": 0.30264362692832947,
+    "clipped_fraction": 0.0,
+    "rms": 0.04793968597491922
+  },
+  {
+    "id": "031382B4-3A35-41B2-8FD5-B2BEAA347EF3",
+    "sample_rate": 24000,
+    "samples": 57600,
+    "peak_absolute": 0.35331419110298157,
+    "clipped_fraction": 0.0,
+    "rms": 0.04638557225359203
+  },
+  {
+    "id": "52D75D83-979A-4101-9D7A-4DB6046355B4",
+    "sample_rate": 24000,
+    "samples": 69600,
+    "peak_absolute": 0.3099879324436188,
+    "clipped_fraction": 0.0,
+    "rms": 0.04561326316874949
+  },
+  {
+    "id": "B1EF2838-F082-4010-964A-F1CB40681014",
+    "sample_rate": 24000,
+    "samples": 61800,
+    "peak_absolute": 0.425510048866272,
+    "clipped_fraction": 0.0,
+    "rms": 0.047579618447540876
+  },
+  {
+    "id": "789FCCD1-1872-49D7-8C97-08F95C065BB1",
+    "sample_rate": 24000,
+    "samples": 86400,
+    "peak_absolute": 0.4756496250629425,
+    "clipped_fraction": 0.0,
+    "rms": 0.048190164547027035
+  },
+  {
+    "id": "3E04D3E4-3042-4CC6-861A-94FB22A50F59",
+    "sample_rate": 24000,
+    "samples": 82800,
+    "peak_absolute": 0.4431065022945404,
+    "clipped_fraction": 0.0,
+    "rms": 0.04549337132807922
+  },
+  {
+    "id": "41FB9E97-6BA1-4393-AF61-B4ED5405382C",
+    "sample_rate": 24000,
+    "samples": 163800,
+    "peak_absolute": 0.410295695066452,
+    "clipped_fraction": 0.0,
+    "rms": 0.04829597520235272
+  },
+  {
+    "id": "583F292D-771E-449A-B0D4-607544E758F3",
+    "sample_rate": 24000,
+    "samples": 238800,
+    "peak_absolute": 0.47816479206085205,
+    "clipped_fraction": 0.0,
+    "rms": 0.05068846125362203
+  },
+  {
+    "id": "3BC0210F-6735-47B8-94AD-BD23AB603AF0",
+    "sample_rate": 24000,
+    "samples": 57600,
+    "peak_absolute": 0.35331419110298157,
+    "clipped_fraction": 0.0,
+    "rms": 0.04638557225359203
+  },
+  {
+    "id": "BE20E7E2-0C53-4F31-91B9-45294975D5AD",
+    "sample_rate": 24000,
+    "samples": 69600,
+    "peak_absolute": 0.3099879324436188,
+    "clipped_fraction": 0.0,
+    "rms": 0.04561326316874949
+  },
+  {
+    "id": "7EE8EC6A-E9D4-4E7D-AAB3-AB688C16D3A7",
+    "sample_rate": 24000,
+    "samples": 61800,
+    "peak_absolute": 0.425510048866272,
+    "clipped_fraction": 0.0,
+    "rms": 0.047579618447540876
+  },
+  {
+    "id": "C348DB34-9CCD-413F-BA97-0D43CCEE7D99",
+    "sample_rate": 24000,
+    "samples": 86400,
+    "peak_absolute": 0.4756496250629425,
+    "clipped_fraction": 0.0,
+    "rms": 0.048190164547027035
+  },
+  {
+    "id": "0339D614-516F-4E61-BC29-ACC0BFE5926A",
+    "sample_rate": 24000,
+    "samples": 82800,
+    "peak_absolute": 0.4431065022945404,
+    "clipped_fraction": 0.0,
+    "rms": 0.04549337132807922
+  },
+  {
+    "id": "F07734F1-7604-41BA-96D2-5AED5BA463CC",
+    "sample_rate": 24000,
+    "samples": 163800,
+    "peak_absolute": 0.410295695066452,
+    "clipped_fraction": 0.0,
+    "rms": 0.04829597520235272
+  },
+  {
+    "id": "EDF3E5D4-0601-4ED4-95D0-F27687001553",
+    "sample_rate": 24000,
+    "samples": 238800,
+    "peak_absolute": 0.47816479206085205,
+    "clipped_fraction": 0.0,
+    "rms": 0.05068846125362203
+  },
+  {
+    "id": "9EA250CC-D4BB-4AAF-B63B-CBE291C5DB9C",
+    "sample_rate": 24000,
+    "samples": 174000,
+    "peak_absolute": 0.30264362692832947,
+    "clipped_fraction": 0.0,
+    "rms": 0.04793968597491922
+  },
+  {
+    "id": "589BAA9E-D4AF-4D0E-88C2-96F940E9C385",
+    "sample_rate": 24000,
+    "samples": 174000,
+    "peak_absolute": 0.3066672086715698,
+    "clipped_fraction": 0.0,
+    "rms": 0.04797852423362234
+  }
+]

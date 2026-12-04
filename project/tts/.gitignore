@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+artifacts/
+*.zip
+runs/
+vendor/
+.env
+.env.*
+!.env.example
+apple/*.xcodeproj/
+apple/Config/Local.xcconfig
+.DS_Store
+apple/Resources/ExecuTorch/*
+!apple/Resources/ExecuTorch/README.txt

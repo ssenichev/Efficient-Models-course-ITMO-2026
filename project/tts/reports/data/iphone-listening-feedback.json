@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-04",
+  "listener": "project_author",
+  "method": "paired A/B, labels hidden; one listener; qualitative feedback, no numerical ratings",
+  "sourceSession": "2026-12-04T11-23-37Z-B8E5FC",
+  "device": "iPhone18,3",
+  "pairs": [
+    {
+      "pair": 1,
+      "promptID": "short",
+      "preferred": "B",
+      "preferredCondition": "ExecuTorch FP32 · CPU",
+      "rejectedCondition": "ExecuTorch INT8 · CPU",
+      "intelligibilityScore": null,
+      "naturalnessScore": null,
+      "verbatimFeedback": "B > A; у A как будто низкий битрейт и слышен \"реверб\" голоса, как будто файл сжали"
+    },
+    {
+      "pair": 2,
+      "promptID": "numbers",
+      "preferred": "B",
+      "preferredCondition": "ExecuTorch FP32 · CPU",
+      "rejectedCondition": "ExecuTorch INT8 · CPU",
+      "intelligibilityScore": null,
+      "naturalnessScore": null,
+      "verbatimFeedback": "B > A; такая же суть. очень плохо и бьет по ушам, что неприятно слушать именно из-за шумов и искажений"
+    },
+    {
+      "pair": 3,
+      "promptID": "long",
+      "preferred": "A",
+      "preferredCondition": "ExecuTorch FP32 · CPU",
+      "rejectedCondition": "ExecuTorch INT8 · CPU",
+      "intelligibilityScore": null,
+      "naturalnessScore": null,
+      "verbatimFeedback": "A > B; ну опять, просто тут поменяли их местами"
+    }
+  ],
+  "conclusion": "FP32 preferred in all 3 pairs. Current INT8 has audible artifacts and is not quality-preserving.",
+  "limitations": "One author-listener, 3 English phrases, no MOS, no listener expertise or English level recorded; qualitative result only."
+}

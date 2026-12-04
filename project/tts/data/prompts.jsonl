@@ -1,0 +1,52 @@
+{"id": "smoke-01", "split": "smoke", "category": "short", "text": "Hello! Your assistant is ready.", "language": "en-us"}
+{"id": "smoke-02", "split": "smoke", "category": "numbers", "text": "The meeting starts at three thirty, and the room number is twenty four.", "language": "en-us"}
+{"id": "smoke-03", "split": "smoke", "category": "question", "text": "Would you like me to read the next message?", "language": "en-us"}
+{"id": "smoke-04", "split": "smoke", "category": "long", "text": "I have saved your notes on this device. You can listen to them again when you are offline, or ask me to read only the most important points.", "language": "en-us"}
+{"id": "calibration-01", "split": "calibration", "category": "short", "text": "Your timer is running.", "language": "en-us"}
+{"id": "calibration-02", "split": "calibration", "category": "short", "text": "Please open the window.", "language": "en-us"}
+{"id": "calibration-03", "split": "calibration", "category": "short", "text": "The weather is clear today.", "language": "en-us"}
+{"id": "calibration-04", "split": "calibration", "category": "short", "text": "I found the document you requested.", "language": "en-us"}
+{"id": "calibration-05", "split": "calibration", "category": "question", "text": "Which route would you prefer?", "language": "en-us"}
+{"id": "calibration-06", "split": "calibration", "category": "question", "text": "Should I continue with the explanation?", "language": "en-us"}
+{"id": "calibration-07", "split": "calibration", "category": "numbers", "text": "There are 12 items in the basket.", "language": "en-us"}
+{"id": "calibration-08", "split": "calibration", "category": "numbers", "text": "The total is $24.50, including tax.", "language": "en-us"}
+{"id": "calibration-09", "split": "calibration", "category": "numbers", "text": "The appointment is on March 18, 2026.", "language": "en-us"}
+{"id": "calibration-10", "split": "calibration", "category": "numbers", "text": "Set a reminder for 7:45 PM.", "language": "en-us"}
+{"id": "calibration-11", "split": "calibration", "category": "abbreviation", "text": "The CPU processes the request locally.", "language": "en-us"}
+{"id": "calibration-12", "split": "calibration", "category": "abbreviation", "text": "This PDF contains a short FAQ.", "language": "en-us"}
+{"id": "calibration-13", "split": "calibration", "category": "names", "text": "Maria called Daniel from Boston.", "language": "en-us"}
+{"id": "calibration-14", "split": "calibration", "category": "names", "text": "Alexander will meet Catherine on Thursday.", "language": "en-us"}
+{"id": "calibration-15", "split": "calibration", "category": "punctuation", "text": "Wait a moment; the next part is important.", "language": "en-us"}
+{"id": "calibration-16", "split": "calibration", "category": "punctuation", "text": "Wonderful! Everything is ready.", "language": "en-us"}
+{"id": "calibration-17", "split": "calibration", "category": "medium", "text": "You can change the reading speed in the settings menu.", "language": "en-us"}
+{"id": "calibration-18", "split": "calibration", "category": "medium", "text": "The package should arrive tomorrow before noon.", "language": "en-us"}
+{"id": "calibration-19", "split": "calibration", "category": "medium", "text": "First connect your headphones, then press the play button.", "language": "en-us"}
+{"id": "calibration-20", "split": "calibration", "category": "medium", "text": "Your messages remain available even without an internet connection.", "language": "en-us"}
+{"id": "calibration-21", "split": "calibration", "category": "long", "text": "I compared the two options and prepared a brief explanation of their advantages. The first option uses less memory, while the second offers more control over the output.", "language": "en-us"}
+{"id": "calibration-22", "split": "calibration", "category": "long", "text": "Before leaving the house, check that you have your keys, wallet, and phone. The train station is about fifteen minutes away on foot.", "language": "en-us"}
+{"id": "calibration-23", "split": "calibration", "category": "long", "text": "The experiment uses the same voice and the same sentences in every condition. We measure the time needed to create the audio and then listen for changes in pronunciation.", "language": "en-us"}
+{"id": "calibration-24", "split": "calibration", "category": "long", "text": "A helpful assistant should answer clearly and begin speaking promptly. When several tasks run at once, the device must share its computing resources without making the interface feel slow.", "language": "en-us"}
+{"id": "evaluation-01", "split": "evaluation", "category": "short", "text": "Your next task is complete.", "language": "en-us"}
+{"id": "evaluation-02", "split": "evaluation", "category": "short", "text": "The front door is locked.", "language": "en-us"}
+{"id": "evaluation-03", "split": "evaluation", "category": "short", "text": "I will remember that preference.", "language": "en-us"}
+{"id": "evaluation-04", "split": "evaluation", "category": "short", "text": "Playback has been paused.", "language": "en-us"}
+{"id": "evaluation-05", "split": "evaluation", "category": "question", "text": "Can you hear the difference between these two voices?", "language": "en-us"}
+{"id": "evaluation-06", "split": "evaluation", "category": "question", "text": "Would tomorrow morning work better for you?", "language": "en-us"}
+{"id": "evaluation-07", "split": "evaluation", "category": "numbers", "text": "The battery level is 37 percent.", "language": "en-us"}
+{"id": "evaluation-08", "split": "evaluation", "category": "numbers", "text": "Your order costs $18.75 after the discount.", "language": "en-us"}
+{"id": "evaluation-09", "split": "evaluation", "category": "numbers", "text": "The flight departs on December 5, 2026, at 10:20 AM.", "language": "en-us"}
+{"id": "evaluation-10", "split": "evaluation", "category": "numbers", "text": "Add 250 grams of flour and 150 milliliters of water.", "language": "en-us"}
+{"id": "evaluation-11", "split": "evaluation", "category": "abbreviation", "text": "The GPU baseline uses the same model as the CPU test.", "language": "en-us"}
+{"id": "evaluation-12", "split": "evaluation", "category": "abbreviation", "text": "Please check the URL in the README before installing the app.", "language": "en-us"}
+{"id": "evaluation-13", "split": "evaluation", "category": "names", "text": "Elizabeth and Jonathan are waiting in Edinburgh.", "language": "en-us"}
+{"id": "evaluation-14", "split": "evaluation", "category": "names", "text": "Sophie sent a message to Christopher in Cambridge.", "language": "en-us"}
+{"id": "evaluation-15", "split": "evaluation", "category": "punctuation", "text": "Really? I thought the answer was different!", "language": "en-us"}
+{"id": "evaluation-16", "split": "evaluation", "category": "punctuation", "text": "Take a breath, pause briefly, and begin again.", "language": "en-us"}
+{"id": "evaluation-17", "split": "evaluation", "category": "medium", "text": "I have organized the notes by topic so they are easier to review.", "language": "en-us"}
+{"id": "evaluation-18", "split": "evaluation", "category": "medium", "text": "The nearest available appointment is on Friday afternoon.", "language": "en-us"}
+{"id": "evaluation-19", "split": "evaluation", "category": "medium", "text": "This answer was generated and spoken entirely on your phone.", "language": "en-us"}
+{"id": "evaluation-20", "split": "evaluation", "category": "medium", "text": "You can stop the reading at any time and return to the previous sentence.", "language": "en-us"}
+{"id": "evaluation-21", "split": "evaluation", "category": "long", "text": "Here is the summary of your schedule. Start with the project review in the morning, leave enough time for lunch, and finish the day by checking the results of the experiment.", "language": "en-us"}
+{"id": "evaluation-22", "split": "evaluation", "category": "long", "text": "Two systems can produce audio of similar quality while using very different amounts of memory. To choose between them, we need to compare their speed on the device where they will actually run.", "language": "en-us"}
+{"id": "evaluation-23", "split": "evaluation", "category": "long", "text": "When you ask a question, the language model creates a response and the speech system reads it aloud. Short sentences can make the interaction feel faster, but frequent pauses may make the voice less natural.", "language": "en-us"}
+{"id": "evaluation-24", "split": "evaluation", "category": "long", "text": "The optimized model should be evaluated on sentences that were not used during calibration. If the voice skips a word, changes a number, or adds a distracting noise, that failure must appear in the final report.", "language": "en-us"}
