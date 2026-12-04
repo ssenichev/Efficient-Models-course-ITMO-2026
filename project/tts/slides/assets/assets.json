@@ -1,0 +1,17 @@
+{
+  "sans.woff2": {
+    "sourceFont": "DejaVuSans.ttf",
+    "sourceSHA256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+    "woff2SHA256": "dc9d3c5e1798cca72eedef5588861efab82b5e2091b631d594b148bd320e0ada"
+  },
+  "sans-bold.woff2": {
+    "sourceFont": "DejaVuSans-Bold.ttf",
+    "sourceSHA256": "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167",
+    "woff2SHA256": "94782302b4cba4f1b9cc74749b626a8afb955d0d870ef38376c568981dffb3be"
+  },
+  "mono.woff2": {
+    "sourceFont": "DejaVuSansMono.ttf",
+    "sourceSHA256": "602ec86b8948cfcd956482fe64f94c36c867770149ef2f791d4613f443bcecb3",
+    "woff2SHA256": "dbca4952a6465c99abbdf85696b61f9455988228926ba1af3604b236cd4a056a"
+  }
+}

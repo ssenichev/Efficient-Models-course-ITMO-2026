@@ -37,7 +37,7 @@ aggregate RTF INT8 ниже на 6.2%, размер `.pte` — 310.3 → 106.6 M
 Таблицы и ограничения:
 [NATIVE_RESULTS.md](reports/NATIVE_RESULTS.md),
 [ранний пилот MLX](reports/LOCAL_ANALYSIS.md),
-[презентация с результатами](slides/project-report.pptx).
+[презентация PDF](slides/project-report.pdf) · [автономный HTML](slides/project-report.html).
 
 ## Что используем
 
@@ -142,6 +142,21 @@ python3 scripts/summarize_mlx.py /path/mac/results.json /path/iphone/results.jso
 
 ## Воспроизвести анализ и презентацию
 
+Основной формат презентации — [HTML](slides/project-report.html) и
+[PDF](slides/project-report.pdf), 40 слайдов / страниц. Шрифты и график встроены
+в HTML; сеть для просмотра не нужна. PDF экспортирован через Chrome и проверен
+по всем страницам. Архивный PPTX сохранён как исходный материал.
+
+```bash
+python3 scripts/build_html_slides.py
+```
+
+Экспорт PDF и автоматические проверки: [slides/README.md](slides/README.md).
+Текст, порядок, данные и заметки исходника сохранены; замечания к историческим
+заметкам — в [slides/REVIEW_NOTES.md](slides/REVIEW_NOTES.md).
+
+Ниже команды для воспроизведения раннего MLX-анализа и архивного PPTX.
+
 Для анализа нужен Python 3.11 и uv; Xcode не требуется. Исходные ZIP с WAV
 передаются отдельно и не включены в репозиторий. Их имена и SHA256 находятся
 в `reports/data/provenance.json`. JSON/CSV и результаты проверки включены.
@@ -176,7 +191,10 @@ python3 scripts/inspect_checkpoint_headers.py
 | `docs/EXECUTORCH.md` | FP32/INT8 CPU: экспорт, установка, запуск, ограничения |
 | `executorch/` | Pinned exporter, CPU runner, проверки и lockfile |
 | `docs/PLAN.md` | Актуальный план MVP |
-| `slides/project-report.pptx` | 31 слайд с фактическими результатами |
+| `slides/project-report.html` | Автономная презентация, 40 слайдов |
+| `slides/project-report.pdf` | Проверенный PDF, 40 страниц |
+| `slides/README.md` | Сборка, экспорт и проверка презентации |
+| `slides/project-report.pptx` | Архив исходного PPTX |
 | `reports/LOCAL_ANALYSIS.md` | Основной отчёт по Mac и iPhone |
 | `reports/STATUS.md` | Проверено / осталось сделать |
 | `docs/archive-cpu/` | Прежний план для продолжения после MVP |

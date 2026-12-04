@@ -14,4 +14,5 @@ bash scripts/mlx_mac.sh
 bash scripts/native_benchmark_mac.sh mlx-bf16,mlx-8bit,et-fp32,et-int8 3
 
 iPhone, сборка и автоэкспорт: docs/EXECUTORCH.md.
-Презентация: slides/project-report.pptx.
+Презентация: slides/project-report.pdf и slides/project-report.html.
+Сборка и проверка презентации: slides/README.md.

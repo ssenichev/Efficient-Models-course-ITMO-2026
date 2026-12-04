@@ -1,7 +1,7 @@
 # Материалы к защите
 
 - Код и основной README: project/tts в ветке codex/tts-project-plan.
-- Презентация: slides/project-report.pptx, 40 слайдов; источник slides/content.json.
+- Презентация: slides/project-report.html и slides/project-report.pdf, 40 страниц; источник slides/content.json.
 - Основной отчёт: reports/EXECUTORCH_APPLE_RESULTS.md.
 - Таблица GPU / CPU / INT8 и raw JSON/CSV: reports/NATIVE_RESULTS.md и reports/data/.
 - Качественная проверка: reports/EXPERT_LISTENING.md, один слушатель и три пары.
@@ -20,6 +20,6 @@ original eager PyTorch отдельно не измерен; энергия, п�
 используется по согласованию как замена PyTorch Mobile. Это учебная качественная
 проверка, не многослушательский MOS.
 
-Перед показом открыть презентацию в Keynote / PowerPoint, проверить переносы
+Перед показом открыть PDF или HTML (вёрстка проверена через Chrome), подготовить демо
 и выбрать FP32 CPU либо MLX для слышимого демо. Прогрев исключает первую
 компиляцию из показанной latency, но не отменяет стоимость подготовки.
