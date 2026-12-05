@@ -1,565 +1,438 @@
 {
-  "renderer": "Google Chrome / Chromium 146.0.7680.76",
+  "checkedAtUTC": "2026-12-05",
+  "provenance": {
+    "kind": "author-supplied replacement",
+    "sourceFiles": [
+      "VoiceLab.html",
+      "VoiceLab.pdf"
+    ],
+    "copiedWithoutChanges": true,
+    "sourceChecksumsVerified": true,
+    "pdfReexported": false
+  },
+  "renderer": "Google Chrome 146.0.7680.76",
   "pdfRasterizer": "PyMuPDF 1.26.7",
-  "sourceSlides": 42,
-  "pdfPages": 42,
-  "referencePPTXContentPreserved": null,
-  "htmlTextNotesLinksImagesPreserved": true,
+  "htmlSections": 21,
+  "pdfPages": 21,
+  "htmlSHA256": "b23c25cd0bc72423665dbcd774794d025a4a98514b01ca410a0b89691e0ed069",
+  "pdfSHA256": "7ade94899448108081a9cc2268b365123ee4e9e198d3cd0539674a18b8a35557",
+  "historicalContentJSONDescribesCurrentDeck": false,
+  "htmlTextFragmentsPresentInPDF": true,
   "offlineLocalOpeningPassed": true,
-  "htmlAndPDFTableCellsPreserved": true,
-  "keyboardButtonsOverviewAndChartDialogPassed": true,
+  "embeddedImages": [
+    {
+      "loaded": true,
+      "width": 1344,
+      "height": 480
+    },
+    {
+      "loaded": true,
+      "width": 1344,
+      "height": 480
+    },
+    {
+      "loaded": true,
+      "width": 1344,
+      "height": 480
+    },
+    {
+      "loaded": true,
+      "width": 1344,
+      "height": 480
+    },
+    {
+      "loaded": true,
+      "width": 1344,
+      "height": 480
+    },
+    {
+      "loaded": true,
+      "width": 1344,
+      "height": 480
+    },
+    {
+      "loaded": true,
+      "width": 1344,
+      "height": 480
+    },
+    {
+      "loaded": true,
+      "width": 1344,
+      "height": 480
+    }
+  ],
+  "keyboardNavigationPassed": true,
+  "navigation": [
+    {
+      "key": "ArrowRight",
+      "expectedSlide": 2,
+      "actualSlide": 2
+    },
+    {
+      "key": "PageDown",
+      "expectedSlide": 3,
+      "actualSlide": 3
+    },
+    {
+      "key": "ArrowLeft",
+      "expectedSlide": 2,
+      "actualSlide": 2
+    },
+    {
+      "key": "PageUp",
+      "expectedSlide": 1,
+      "actualSlide": 1
+    },
+    {
+      "key": "End",
+      "expectedSlide": 21,
+      "actualSlide": 21
+    },
+    {
+      "key": "Home",
+      "expectedSlide": 1,
+      "actualSlide": 1
+    }
+  ],
   "javascriptErrors": [],
-  "contentSHA256": "511fdda50bb5a89f406dc5218bc37c06b9d82a1f51d6bff12883cbe73b562a14",
-  "htmlSHA256": "8554d7b09a8c09c614cd83604d4b5e905dd7c5fd7efac2a632cc7b28b82b0b88",
-  "pdfSHA256": "6abaf344cb0a23c5d6b8d1c4872c56e46ad22de0eb35ebd00bed2b1cf2c67baa",
   "layout": [
     {
       "slide": 1,
-      "bodyFontPx": 30,
-      "titleFontPx": 72,
-      "errors": []
+      "title": "Локальный синтез речи",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 2,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
+      "title": "Проблема и цель",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 3,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
+      "title": "План работ",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 4,
-      "bodyFontPx": 25,
-      "titleFontPx": 52,
-      "errors": []
+      "title": "Реализация синтеза",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 5,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
+      "title": "Протокол измерений",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 6,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
+      "title": "Границы измерения TTS и расчет метрик",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 7,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
+      "title": "Квантизация весов в MLX",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 8,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
+      "title": "Динамическая квантизация в ExecuTorch",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 9,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
+      "title": "Задержка на двух устройствах",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 10,
-      "bodyFontPx": 25,
-      "titleFontPx": 52,
-      "errors": []
+      "title": "MLX F32 против ExecuTorch FP32 на CPU",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 11,
-      "bodyFontPx": 25,
-      "titleFontPx": 52,
-      "errors": []
+      "title": "Распределение времени синтеза",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 12,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
+      "title": "Как длина текста влияет на задержку",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 13,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
+      "title": "Размер весов и экспортированной программы",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 14,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
+      "title": "Скорость и память процесса",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 15,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
+      "title": "Почему близкий RTF дает разную задержку",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 16,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
+      "title": "Работа CPU при синтезе",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 17,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
+      "title": "Сравнение с исходным PyTorch на Mac",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 18,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
+      "title": "RTF по пяти проходам корпуса",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 19,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
+      "title": "Контрольный повтор MLX F32 на iPhone",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 20,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
+      "title": "Качество звучания",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     },
     {
       "slide": 21,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 22,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 23,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 24,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 25,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 26,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 27,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 28,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 29,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 30,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
-    },
-    {
-      "slide": 31,
-      "bodyFontPx": 25,
-      "titleFontPx": 52,
-      "errors": []
-    },
-    {
-      "slide": 32,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 33,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 34,
-      "bodyFontPx": null,
-      "titleFontPx": 43,
-      "errors": []
-    },
-    {
-      "slide": 35,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
-    },
-    {
-      "slide": 36,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
-    },
-    {
-      "slide": 37,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
-    },
-    {
-      "slide": 38,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
-    },
-    {
-      "slide": 39,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
-    },
-    {
-      "slide": 40,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
-    },
-    {
-      "slide": 41,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
-    },
-    {
-      "slide": 42,
-      "bodyFontPx": 30,
-      "titleFontPx": 52,
-      "errors": []
+      "title": "Выводы",
+      "svgViewBox": "0 0 960 540",
+      "textOutsideViewBox": []
     }
   ],
   "pdf": [
     {
       "slide": 1,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
+      "title": "Локальный синтез речи",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 4,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 2,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
+      "title": "Проблема и цель",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 11,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 3,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
+      "title": "План работ",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 14,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 4,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
+      "title": "Реализация синтеза",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 12,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 5,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 2
+      "title": "Протокол измерений",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 19,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 6,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 3
+      "title": "Границы измерения TTS и расчет метрик",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 11,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 7,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
+      "title": "Квантизация весов в MLX",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 14,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 8,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
+      "title": "Динамическая квантизация в ExecuTorch",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 13,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 9,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
+      "title": "Задержка на двух устройствах",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 39,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 10,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
+      "title": "MLX F32 против ExecuTorch FP32 на CPU",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 31,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 11,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
+      "title": "Распределение времени синтеза",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 4,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 12,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
+      "title": "Как длина текста влияет на задержку",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 4,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 13,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
+      "title": "Размер весов и экспортированной программы",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 4,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 14,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
+      "title": "Скорость и память процесса",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 4,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 15,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
+      "title": "Почему близкий RTF дает разную задержку",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 19,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 16,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
+      "title": "Работа CPU при синтезе",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 4,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 17,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
+      "title": "Сравнение с исходным PyTorch на Mac",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 4,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 18,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
+      "title": "RTF по пяти проходам корпуса",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 4,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 19,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
+      "title": "Контрольный повтор MLX F32 на iPhone",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 4,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 20,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
+      "title": "Качество звучания",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 16,
+      "missingHTMLTextFragments": []
     },
     {
       "slide": 21,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 22,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 23,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 24,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 25,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 26,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 27,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 28,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 29,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 30,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
-    },
-    {
-      "slide": 31,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
-    },
-    {
-      "slide": 32,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 33,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 34,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 35,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
-    },
-    {
-      "slide": 36,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
-    },
-    {
-      "slide": 37,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
-    },
-    {
-      "slide": 38,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
-    },
-    {
-      "slide": 39,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 1
-    },
-    {
-      "slide": 40,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
-    },
-    {
-      "slide": 41,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 0
-    },
-    {
-      "slide": 42,
-      "widthPt": 1200.0,
-      "heightPt": 675.1199951171875,
-      "textPreserved": true,
-      "links": 4
+      "title": "Выводы",
+      "pageSizePt": [
+        960.0,
+        540.0
+      ],
+      "htmlTextFragments": 11,
+      "missingHTMLTextFragments": []
     }
   ],
   "visualReview": {
@@ -585,30 +458,9 @@
       18,
       19,
       20,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42
+      21
     ],
-    "method": "All 11 four-page contact sheets inspected; final edits on pages 1/42 inspected individually. Raster SHA confirms pages 2–41 unchanged after final edits.",
-    "issuesRemaining": []
+    "method": "PyMuPDF rasterization; all four contact sheets inspected.",
+    "layoutIssuesObserved": []
   }
 }

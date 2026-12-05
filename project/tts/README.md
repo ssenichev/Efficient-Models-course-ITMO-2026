@@ -175,7 +175,7 @@ python3 scripts/collect_performance.py \
 
 ## Анализ сохранённых данных и презентация
 
-Для анализа / пересборки HTML достаточно Linux или Mac с Python 3.11 и uv;
+Для анализа данных достаточно Linux или Mac с Python 3.11 и uv;
 Xcode не нужен. Полные JSON уже находятся в репозитории, веса и WAV не нужны.
 
 ```bash
@@ -187,15 +187,15 @@ uv run --frozen --extra analysis python scripts/analyze_performance.py \
   reports/data/performance-iOS-mlx32.json reports/data/performance-iOS-mlx16.json \
   reports/data/performance-iOS-mlx8.json reports/data/performance-iOS-mlx4.json \
   reports/data/performance-iOS-et32.json reports/data/performance-iOS-et8.json
-python3 scripts/build_performance_deck.py
-python3 scripts/build_html_slides.py
 uv run --frozen --extra analysis --extra dev pytest -q
 ```
 
-HTML автономный: шрифты, SVG, CSS и JavaScript встроены. PDF экспортируется из
-HTML через Chrome. Установка renderer, команды и проверки всех страниц:
-[slides/README.md](slides/README.md). Старый PPTX оставлен как архив прежнего отчёта;
-актуальные материалы — HTML/PDF.
+Актуальная презентация — предоставленная автором версия `VoiceLab` от
+5 декабря 2026: 21 слайд в [HTML](slides/project-report.html) и
+[PDF](slides/project-report.pdf). HTML автономный: SVG, CSS и JavaScript встроены;
+шрифт — системный Arial / sans-serif. Оба файла сохранены без изменений.
+Проверки и сборка прежней расширенной версии из данных:
+[slides/README.md](slides/README.md). Старый PPTX оставлен как архив прежнего отчёта.
 
 ## Итоговые выводы
 

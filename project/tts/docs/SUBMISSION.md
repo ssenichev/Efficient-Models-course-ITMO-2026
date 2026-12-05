@@ -4,7 +4,8 @@
 Основные материалы:
 
 - `README.md` и `docs/START.md`: запуск Mac / iPhone и воспроизведение.
-- `slides/project-report.html` / `slides/project-report.pdf`: 42 слайда, 21 график.
+- `slides/project-report.html` / `slides/project-report.pdf`: 21 слайд,
+  предоставленная автором версия VoiceLab от 5 декабря 2026.
 - `reports/PERFORMANCE_RESULTS.md`: 12 native условий, 5400 запросов.
 - `reports/PYTORCH_REFERENCE.md`: исходная eager PyTorch CPU/MPS, ещё 900 запросов.
 - `reports/THERMAL_RECHECK.md`: отдельный поздний F32-контроль iPhone, 90 запросов.
@@ -25,7 +26,8 @@ MPS first-pass drift и iPhone thermal drift. На Mac MLX F32 к MPS даёт �
 INT8 уменьшает программу, но прежняя экспертная проверка выявила артефакты;
 performance не доказывает сохранение качества.
 
-HTML автономный, PDF экспортирован через Chrome. Перед защитой открыть любой
+HTML автономный; HTML и PDF заменены на предоставленные автором файлы без изменений.
+Перед защитой открыть любой
 из них; большой benchmark повторять для показа не требуется. Для слышимого
 демо выбрать MLX либо FP32 CPU и предварительно подготовить ресурсы.
 Старый PPTX — архив прежнего отчёта, не актуальная презентация.
